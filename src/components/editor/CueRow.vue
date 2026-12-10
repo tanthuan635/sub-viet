@@ -1,8 +1,9 @@
 <script setup lang="ts">
 // Một dòng phụ đề: số thứ tự | thời gian | tiếng Anh | ô sửa tiếng Việt (tự giãn chiều cao)
-import { onMounted, useTemplateRef, watch, nextTick } from 'vue'
+import { useTemplateRef } from 'vue'
 import type { CueStatus, SubtitleCue } from '@/types/subtitle'
 import { formatDisplayTime, formatDuration } from '@/lib/utils/time'
+import { useAutosize } from '@/composables/useAutosize'
 
 const props = defineProps<{
   cue: SubtitleCue
@@ -22,29 +23,13 @@ const STATUS_LABEL: Record<CueStatus, string> = {
 }
 
 const textarea = useTemplateRef<HTMLTextAreaElement>('textarea')
-
-/** Trình duyệt hỗ trợ CSS field-sizing thì textarea tự giãn, không cần JS (tránh ép layout khi cuộn) */
-const NATIVE_AUTOSIZE = typeof CSS !== 'undefined' && CSS.supports('field-sizing', 'content')
-
-/** Giãn textarea theo nội dung (dự phòng); ResizeObserver của bảng ảo sẽ đo lại chiều cao dòng */
-function autosize(): void {
-  const el = textarea.value
-  if (!el || NATIVE_AUTOSIZE) return
-  el.style.height = 'auto'
-  el.style.height = `${el.scrollHeight}px`
-}
+// Tự giãn theo nội dung; ResizeObserver của bảng ảo sẽ đo lại chiều cao dòng
+const { resize } = useAutosize(textarea, () => props.cue.translation)
 
 function onInput(e: Event): void {
   emit('update', (e.target as HTMLTextAreaElement).value)
-  autosize()
+  resize()
 }
-
-onMounted(autosize)
-// Bản dịch thay đổi từ bên ngoài (vd job dịch) → giãn lại
-watch(
-  () => props.cue.translation,
-  () => void nextTick(autosize),
-)
 
 defineExpose({ focus: () => textarea.value?.focus() })
 </script>
