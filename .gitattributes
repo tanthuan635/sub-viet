@@ -1,0 +1,4 @@
+# Thống nhất LF trong repo
+* text=auto eol=lf
+# Giữ nguyên CRLF/BOM trong fixture để test parser
+src/lib/__fixtures__/** -text

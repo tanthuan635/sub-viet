@@ -1,0 +1,11 @@
+node_modules
+dist
+*.local
+*.tsbuildinfo
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+coverage
+
+# Cấu hình Claude Code cá nhân
+.claude/settings.local.json

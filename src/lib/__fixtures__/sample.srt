@@ -1,0 +1,26 @@
+1
+00:00:01,000 --> 00:00:03,200
+Morning, Captain. The coffee machine
+is broken again.
+
+2
+00:00:03,600 --> 00:00:05,100
+<i>Of course it is.</i>
+
+3
+00:00:05,800 --> 00:00:08,450
+We dock at the lighthouse in ten minutes.
+Get the crew ready.
+
+4
+00:00:09,000 --> 00:00:10,250
+- Aye, sir!
+- Who took my boots?
+
+5
+00:00:12,000 --> 00:00:15,999 X1:100 X2:500 Y1:40 Y2:80
+{\an8}NORTH STAR STATION
+
+6
+00:01:02,345 --> 00:01:04,000
+Nobody leaves until the fog lifts.

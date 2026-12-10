@@ -1,0 +1,23 @@
+<script setup lang="ts">
+// Placeholder – sẽ hoàn thiện ở Giai đoạn 3
+</script>
+
+<template>
+  <section class="placeholder">
+    <h1>Cài đặt</h1>
+    <p>Đang xây dựng (Giai đoạn 3).</p>
+  </section>
+</template>
+
+<style scoped>
+.placeholder {
+  max-width: 720px;
+  margin: var(--space-8) auto;
+  padding: 0 var(--space-5);
+  color: var(--text-muted);
+}
+.placeholder h1 {
+  color: var(--text);
+  margin-bottom: var(--space-2);
+}
+</style>
