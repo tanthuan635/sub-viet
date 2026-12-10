@@ -1,0 +1,2 @@
+# Giữ nguyên CRLF/BOM trong fixture để test parser
+src/lib/__fixtures__/** -text

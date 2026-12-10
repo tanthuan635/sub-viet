@@ -1,0 +1,71 @@
+/* Design tokens – light mặc định, dark qua [data-theme='dark'] hoặc theo hệ thống */
+:root {
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    sans-serif;
+  --font-mono: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 14px;
+
+  --header-h: 56px;
+
+  --bg: #f7f7f8;
+  --surface: #ffffff;
+  --surface-2: #f1f1f3;
+  --border: #e4e4e7;
+  --text: #18181b;
+  --text-muted: #6b6b76;
+  --accent: #e5484d;
+  --accent-hover: #d93d42;
+  --accent-contrast: #ffffff;
+  --success: #2f9e6b;
+  --warning: #c98a0b;
+  --danger: #d1363b;
+  --focus-ring: 0 0 0 3px color-mix(in srgb, var(--accent) 35%, transparent);
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.06);
+  --shadow: 0 4px 16px rgb(0 0 0 / 0.08);
+
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #101013;
+    --surface: #18181c;
+    --surface-2: #222228;
+    --border: #2e2e36;
+    --text: #ececf0;
+    --text-muted: #9a9aa6;
+    --accent: #ff6369;
+    --accent-hover: #ff7a7f;
+    --accent-contrast: #1a0a0b;
+    --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4);
+    --shadow: 0 4px 16px rgb(0 0 0 / 0.5);
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme='dark'] {
+  --bg: #101013;
+  --surface: #18181c;
+  --surface-2: #222228;
+  --border: #2e2e36;
+  --text: #ececf0;
+  --text-muted: #9a9aa6;
+  --accent: #ff6369;
+  --accent-hover: #ff7a7f;
+  --accent-contrast: #1a0a0b;
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4);
+  --shadow: 0 4px 16px rgb(0 0 0 / 0.5);
+  color-scheme: dark;
+}
