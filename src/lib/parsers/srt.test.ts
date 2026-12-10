@@ -182,3 +182,15 @@ describe('parsers/index', () => {
     expect(serializeSubtitle(file)).toBe(raw)
   })
 })
+
+describe('parseSrt – file dài (long-2000.srt)', () => {
+  const raw = fixture('long-2000.srt')
+
+  it('đọc đủ 2000 dòng, thời gian tăng dần, round-trip đúng từng byte', () => {
+    const { file, warnings } = parseSrt(raw)
+    expect(warnings).toEqual([])
+    expect(file.cues).toHaveLength(2000)
+    expect(file.cues.every((c, i, arr) => i === 0 || c.start >= (arr[i - 1]?.end ?? 0))).toBe(true)
+    expect(serializeSrt(file)).toBe(raw)
+  })
+})

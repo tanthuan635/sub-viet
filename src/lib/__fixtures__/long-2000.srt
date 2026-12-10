@@ -1,0 +1,8771 @@
+1
+00:00:02,613 --> 00:00:06,140
+Not now.
+
+2
+00:00:06,539 --> 00:00:08,751
+Old Tom fixed the spare key twice.
+Can you hear that?
+
+3
+00:00:09,003 --> 00:00:11,712
+The engineer found the radio near the harbor.
+Did you check the hold?
+
+4
+00:00:12,194 --> 00:00:14,907
+<i>Old Tom found my umbrella last night.</i>
+
+5
+00:00:15,149 --> 00:00:18,817
+Old Tom lost a cat in the engine room in the fog.
+Who left the door open?
+
+6
+00:00:19,563 --> 00:00:22,691
+They fixed the weather report near the harbor.
+
+7
+00:00:23,433 --> 00:00:27,355
+Okay, okay.
+
+8
+00:00:27,861 --> 00:00:31,823
+- Did you check the hold?
+- Thank you.
+
+9
+00:00:32,631 --> 00:00:36,618
+Look out!
+
+10
+00:00:37,338 --> 00:00:40,301
+Nobody lost the map last night.
+Can you hear that?
+
+11
+00:00:40,988 --> 00:00:44,654
+Okay, okay.
+
+12
+00:00:45,535 --> 00:00:48,000
+They fixed the map before dawn.
+Why is it so quiet?
+
+13
+00:00:48,625 --> 00:00:50,979
+Not now.
+
+14
+00:00:51,418 --> 00:00:54,657
+Not now.
+
+15
+00:00:55,144 --> 00:00:57,085
+Fine.
+
+16
+00:00:57,863 --> 00:00:59,226
+- Can you hear that?
+- Seriously?
+
+17
+00:00:59,493 --> 00:01:01,381
+<i>The engineer fixed the last biscuit twice.</i>
+
+18
+00:01:01,947 --> 00:01:05,429
+They heard a cat in the engine room again.
+
+19
+00:01:06,313 --> 00:01:07,863
+Everyone on deck saw the north gate by accident.
+Did you check the hold?
+
+20
+00:01:08,044 --> 00:01:10,927
+- Did you check the hold?
+- Fine.
+
+21
+00:01:11,465 --> 00:01:15,458
+- How long until sunrise?
+- Seriously?
+
+22
+00:01:15,635 --> 00:01:16,869
+- How long until sunrise?
+- Hold on.
+
+23
+00:01:17,756 --> 00:01:20,804
+- How long until sunrise?
+- Not now.
+
+24
+00:01:21,138 --> 00:01:23,970
+<i>Old Tom painted my umbrella without asking.</i>
+
+25
+00:01:24,689 --> 00:01:26,104
+They lost a strange light by accident.
+How long until sunrise?
+
+26
+00:01:26,241 --> 00:01:27,671
+Nobody forgot the old lighthouse near the harbor.
+
+27
+00:01:28,232 --> 00:01:30,541
+Mira followed the spare key near the harbor.
+
+28
+00:01:31,149 --> 00:01:34,448
+They stole my umbrella by accident.
+
+29
+00:01:34,713 --> 00:01:37,129
+<i>I found the map by accident.</i>
+
+30
+00:01:37,939 --> 00:01:41,458
+The engineer heard my umbrella near the harbor.
+Did you check the hold?
+
+31
+00:01:41,788 --> 00:01:44,072
+- Who left the door open?
+- Not now.
+
+32
+00:01:44,572 --> 00:01:46,707
+Mira followed a cat in the engine room without asking.
+
+33
+00:01:46,893 --> 00:01:49,130
+They forgot the old lighthouse near the harbor.
+
+34
+00:01:49,974 --> 00:01:52,333
+You saw the north gate in the fog.
+Can you hear that?
+
+35
+00:01:52,591 --> 00:01:55,886
+The captain found the map again.
+
+36
+00:01:56,304 --> 00:01:57,643
+Everyone on deck opened the last biscuit before dawn.
+
+37
+00:01:57,837 --> 00:02:01,526
+We saw a strange light by accident.
+Did you check the hold?
+
+38
+00:02:01,986 --> 00:02:03,999
+You lost the old lighthouse last night.
+
+39
+00:02:04,517 --> 00:02:06,763
+The captain followed the old lighthouse again.
+
+40
+00:02:07,085 --> 00:02:10,129
+You opened a cat in the engine room by accident.
+
+41
+00:02:10,634 --> 00:02:12,767
+- Who left the door open?
+- Okay, okay.
+
+42
+00:02:13,080 --> 00:02:17,106
+Nobody forgot the last biscuit without asking.
+Why is it so quiet?
+
+43
+00:02:17,756 --> 00:02:19,111
+Nobody painted the weather report twice.
+
+44
+00:02:19,841 --> 00:02:21,574
+Not now.
+
+45
+00:02:21,727 --> 00:02:24,724
+I painted the spare key yesterday.
+Can you hear that?
+
+46
+00:02:24,894 --> 00:02:26,108
+Mira found the spare key twice.
+How long until sunrise?
+
+47
+00:02:26,552 --> 00:02:28,120
+I fixed the weather report by accident.
+
+48
+00:02:28,924 --> 00:02:30,403
+The captain found the spare key without asking.
+
+49
+00:02:30,975 --> 00:02:32,587
+- Who left the door open?
+- Okay, okay.
+
+50
+00:02:33,122 --> 00:02:35,349
+I painted a strange light near the harbor.
+Can you hear that?
+
+51
+00:02:35,713 --> 00:02:39,076
+Mira stole a cat in the engine room in the fog.
+
+52
+00:02:39,661 --> 00:02:41,217
+The captain saw the weather report twice.
+
+53
+00:02:41,571 --> 00:02:42,819
+- Who left the door open?
+- Look out!
+
+54
+00:02:43,086 --> 00:02:44,784
+We painted the old lighthouse in the fog.
+Why is it so quiet?
+
+55
+00:02:44,972 --> 00:02:46,940
+Hold on.
+
+56
+00:02:47,465 --> 00:02:49,401
+- Did you check the hold?
+- What?
+
+57
+00:02:50,180 --> 00:02:52,939
+They fixed a strange light yesterday.
+
+58
+00:02:53,263 --> 00:02:56,938
+Mira heard the last biscuit for no reason.
+
+59
+00:02:57,143 --> 00:02:59,427
+Nobody stole the map near the harbor.
+Did you check the hold?
+
+60
+00:02:59,566 --> 00:03:02,492
+Mira painted the north gate by accident.
+Why is it so quiet?
+
+61
+00:03:03,300 --> 00:03:05,029
+We fixed the weather report again.
+Who left the door open?
+
+62
+00:03:05,652 --> 00:03:08,438
+Hold on.
+
+63
+00:03:09,167 --> 00:03:10,816
+Where are you going?
+
+64
+00:03:11,483 --> 00:03:14,948
+Old Tom forgot the last biscuit near the harbor.
+
+65
+00:03:15,725 --> 00:03:18,928
+You heard the weather report before dawn.
+
+66
+00:03:19,408 --> 00:03:22,266
+They found the radio near the harbor.
+
+67
+00:03:22,480 --> 00:03:25,132
+The engineer painted the spare key twice.
+
+68
+00:03:25,480 --> 00:03:27,972
+The captain stole a strange light in the fog.
+Can you hear that?
+
+69
+00:03:28,079 --> 00:03:29,527
+The engineer opened the north gate near the harbor.
+
+70
+00:03:29,632 --> 00:03:33,022
+Nobody lost my umbrella in the fog.
+
+71
+00:03:33,391 --> 00:03:34,863
+Old Tom stole the radio last night.
+Can you hear that?
+
+72
+00:03:35,346 --> 00:03:38,835
+Mira painted the north gate without asking.
+
+73
+00:03:39,064 --> 00:03:40,658
+The captain followed a cat in the engine room twice.
+
+74
+00:03:40,800 --> 00:03:42,401
+Old Tom heard the spare key by accident.
+Can you hear that?
+
+75
+00:03:43,136 --> 00:03:45,894
+- Who left the door open?
+- Fine.
+
+76
+00:03:46,743 --> 00:03:49,659
+We found the north gate by accident.
+Did you check the hold?
+
+77
+00:03:50,369 --> 00:03:51,809
+We painted the spare key in the fog.
+
+78
+00:03:52,288 --> 00:03:53,677
+Nobody found the north gate before dawn.
+
+79
+00:03:54,016 --> 00:03:56,271
+I found a strange light in the fog.
+How long until sunrise?
+
+80
+00:03:57,113 --> 00:04:00,230
+We opened the radio again.
+
+81
+00:04:00,468 --> 00:04:04,334
+They saw the old lighthouse by accident.
+
+82
+00:04:04,511 --> 00:04:07,777
+Nobody lost the weather report without asking.
+
+83
+00:04:08,139 --> 00:04:10,054
+<i>I lost my umbrella by accident.</i>
+
+84
+00:04:10,196 --> 00:04:12,988
+- Did you check the hold?
+- Seriously?
+
+85
+00:04:13,704 --> 00:04:15,055
+What?
+
+86
+00:04:15,941 --> 00:04:19,714
+Nobody heard my umbrella before dawn.
+Did you check the hold?
+
+87
+00:04:20,329 --> 00:04:21,562
+Everyone on deck fixed the radio without asking.
+Can you hear that?
+
+88
+00:04:22,105 --> 00:04:26,143
+I lost the spare key last night.
+Why is it so quiet?
+
+89
+00:04:26,550 --> 00:04:29,760
+Mira forgot the spare key in the fog.
+Who left the door open?
+
+90
+00:04:30,470 --> 00:04:32,832
+Look out!
+
+91
+00:04:33,209 --> 00:04:35,091
+- How long until sunrise?
+- Seriously?
+
+92
+00:04:35,300 --> 00:04:36,781
+Old Tom stole a strange light yesterday.
+Why is it so quiet?
+
+93
+00:04:36,935 --> 00:04:39,220
+The engineer heard my umbrella for no reason.
+How long until sunrise?
+
+94
+00:04:39,617 --> 00:04:41,599
+<i>You lost my umbrella near the harbor.</i>
+
+95
+00:04:41,825 --> 00:04:43,916
+You heard a cat in the engine room last night.
+
+96
+00:04:44,523 --> 00:04:48,490
+<i>I stole a strange light twice.</i>
+
+97
+00:04:48,832 --> 00:04:50,947
+I stole the spare key again.
+
+98
+00:04:51,173 --> 00:04:52,715
+Nobody forgot the radio by accident.
+Can you hear that?
+
+99
+00:04:52,829 --> 00:04:56,307
+Everyone on deck heard the old lighthouse for no reason.
+Can you hear that?
+
+100
+00:04:56,617 --> 00:04:57,878
+Mira saw the weather report again.
+
+101
+00:04:58,345 --> 00:05:02,442
+We fixed the old lighthouse again.
+How long until sunrise?
+
+102
+00:05:03,303 --> 00:05:05,007
+Everyone on deck opened the spare key without asking.
+Who left the door open?
+
+103
+00:05:05,111 --> 00:05:07,359
+Fine.
+
+104
+00:05:08,089 --> 00:05:09,491
+The engineer lost the weather report without asking.
+
+105
+00:05:10,055 --> 00:05:13,208
+I heard the map by accident.
+
+106
+00:05:13,753 --> 00:05:15,107
+- Why is it so quiet?
+- Okay, okay.
+
+107
+00:05:15,929 --> 00:05:18,942
+- Who left the door open?
+- Seriously?
+
+108
+00:05:19,121 --> 00:05:22,076
+Mira found the old lighthouse twice.
+Who left the door open?
+
+109
+00:05:22,622 --> 00:05:24,909
+Nobody fixed the last biscuit yesterday.
+
+110
+00:05:25,400 --> 00:05:28,064
+- How long until sunrise?
+- Thank you.
+
+111
+00:05:28,235 --> 00:05:29,528
+- Who left the door open?
+- Not now.
+
+112
+00:05:30,351 --> 00:05:34,121
+<i>You followed the old lighthouse without asking.</i>
+
+113
+00:05:34,989 --> 00:05:37,007
+You found the north gate by accident.
+
+114
+00:05:37,879 --> 00:05:39,134
+<i>We saw a cat in the engine room by accident.</i>
+
+115
+00:05:39,862 --> 00:05:42,187
+- Can you hear that?
+- Not now.
+
+116
+00:05:42,868 --> 00:05:44,139
+The engineer saw the spare key without asking.
+
+117
+00:05:44,440 --> 00:05:45,974
+You heard the last biscuit for no reason.
+Why is it so quiet?
+
+118
+00:05:46,281 --> 00:05:49,734
+<i>We heard my umbrella without asking.</i>
+
+119
+00:05:49,874 --> 00:05:53,150
+You found the radio in the fog.
+Can you hear that?
+
+120
+00:05:53,761 --> 00:05:57,747
+Old Tom forgot the north gate yesterday.
+Can you hear that?
+
+121
+00:05:58,492 --> 00:06:00,203
+Mira opened the last biscuit without asking.
+
+122
+00:06:00,881 --> 00:06:04,162
+You lost the last biscuit twice.
+
+123
+00:06:04,751 --> 00:06:07,789
+The engineer heard the old lighthouse yesterday.
+
+124
+00:06:08,100 --> 00:06:10,601
+Old Tom lost a cat in the engine room yesterday.
+
+125
+00:06:11,278 --> 00:06:12,841
+Not now.
+
+126
+00:06:13,078 --> 00:06:15,418
+You found the north gate without asking.
+
+127
+00:06:16,086 --> 00:06:17,601
+Nobody found the weather report by accident.
+
+128
+00:06:18,268 --> 00:06:19,610
+We lost the radio in the fog.
+
+129
+00:06:20,281 --> 00:06:23,560
+Mira painted the map near the harbor.
+
+130
+00:06:24,162 --> 00:06:27,842
+The captain painted the weather report for no reason.
+
+131
+00:06:28,290 --> 00:06:31,937
+- How long until sunrise?
+- Hold on.
+
+132
+00:06:32,052 --> 00:06:35,688
+Mira saw my umbrella again.
+How long until sunrise?
+
+133
+00:06:36,118 --> 00:06:38,994
+Look out!
+
+134
+00:06:39,819 --> 00:06:41,899
+<i>Old Tom saw the weather report without asking.</i>
+
+135
+00:06:42,101 --> 00:06:46,171
+Nobody stole the map again.
+
+136
+00:06:46,814 --> 00:06:49,325
+You lost the spare key yesterday.
+
+137
+00:06:49,752 --> 00:06:50,987
+Everyone on deck stole my umbrella near the harbor.
+Can you hear that?
+
+138
+00:06:51,883 --> 00:06:55,713
+The engineer lost the old lighthouse without asking.
+How long until sunrise?
+
+139
+00:06:56,000 --> 00:06:59,345
+They opened the north gate near the harbor.
+
+140
+00:07:00,014 --> 00:07:02,705
+The captain found a cat in the engine room in the fog.
+Why is it so quiet?
+
+141
+00:07:02,932 --> 00:07:04,869
+Everyone on deck opened the spare key by accident.
+
+142
+00:07:05,624 --> 00:07:07,206
+Nobody heard the map again.
+
+143
+00:07:07,983 --> 00:07:11,687
+What?
+
+144
+00:07:11,970 --> 00:07:13,307
+They opened a cat in the engine room before dawn.
+Did you check the hold?
+
+145
+00:07:14,127 --> 00:07:18,309
+Mira opened my umbrella yesterday.
+
+146
+00:07:18,755 --> 00:07:21,858
+You opened my umbrella near the harbor.
+
+147
+00:07:22,165 --> 00:07:25,617
+We followed the spare key near the harbor.
+
+148
+00:07:25,796 --> 00:07:28,079
+We heard a cat in the engine room before dawn.
+Can you hear that?
+
+149
+00:07:28,946 --> 00:07:32,764
+They heard the weather report by accident.
+Did you check the hold?
+
+150
+00:07:33,291 --> 00:07:36,574
+I saw the spare key last night.
+
+151
+00:07:36,878 --> 00:07:38,504
+Thank you.
+
+152
+00:07:38,712 --> 00:07:40,989
+Old Tom painted the spare key in the fog.
+
+153
+00:07:41,756 --> 00:07:44,924
+They lost the north gate for no reason.
+
+154
+00:07:45,567 --> 00:07:46,837
+Everyone on deck found the map last night.
+
+155
+00:07:47,301 --> 00:07:50,770
+The captain followed the old lighthouse yesterday.
+How long until sunrise?
+
+156
+00:07:51,326 --> 00:07:53,979
+The engineer found the spare key near the harbor.
+
+157
+00:07:54,402 --> 00:07:57,391
+Everyone on deck forgot a cat in the engine room before dawn.
+Who left the door open?
+
+158
+00:07:58,026 --> 00:08:02,120
+<i>The captain fixed the last biscuit near the harbor.</i>
+
+159
+00:08:02,988 --> 00:08:06,580
+They opened the map without asking.
+Did you check the hold?
+
+160
+00:08:06,809 --> 00:08:10,478
+Okay, okay.
+
+161
+00:08:11,220 --> 00:08:13,762
+- How long until sunrise?
+- Seriously?
+
+162
+00:08:14,396 --> 00:08:16,504
+- How long until sunrise?
+- Seriously?
+
+163
+00:08:17,313 --> 00:08:19,801
+Nobody fixed the spare key by accident.
+
+164
+00:08:20,322 --> 00:08:22,673
+- Can you hear that?
+- Look out!
+
+165
+00:08:23,262 --> 00:08:25,056
+Nobody forgot the weather report by accident.
+Who left the door open?
+
+166
+00:08:25,901 --> 00:08:28,587
+Run!
+
+167
+00:08:28,911 --> 00:08:32,314
+Nobody found the old lighthouse without asking.
+
+168
+00:08:32,978 --> 00:08:34,272
+Old Tom stole the map for no reason.
+Who left the door open?
+
+169
+00:08:34,584 --> 00:08:36,652
+<i>Nobody opened the last biscuit last night.</i>
+
+170
+00:08:37,049 --> 00:08:40,565
+Look out!
+
+171
+00:08:41,444 --> 00:08:43,070
+Old Tom forgot a cat in the engine room by accident.
+
+172
+00:08:43,476 --> 00:08:45,506
+What?
+
+173
+00:08:46,254 --> 00:08:49,762
+Okay, okay.
+
+174
+00:08:50,013 --> 00:08:51,373
+- Did you check the hold?
+- Hold on.
+
+175
+00:08:51,526 --> 00:08:54,351
+<i>Nobody found the weather report near the harbor.</i>
+
+176
+00:08:54,514 --> 00:08:58,626
+The engineer stole the map twice.
+
+177
+00:08:59,461 --> 00:09:03,601
+The captain followed my umbrella by accident.
+
+178
+00:09:03,750 --> 00:09:07,585
+Nobody heard the spare key again.
+How long until sunrise?
+
+179
+00:09:08,317 --> 00:09:10,056
+They saw the north gate for no reason.
+Who left the door open?
+
+180
+00:09:10,594 --> 00:09:13,965
+I followed the map for no reason.
+How long until sunrise?
+
+181
+00:09:14,589 --> 00:09:16,701
+Everyone on deck saw the weather report for no reason.
+
+182
+00:09:17,558 --> 00:09:20,241
+<i>Nobody saw the north gate near the harbor.</i>
+
+183
+00:09:20,958 --> 00:09:23,731
+The engineer heard a strange light in the fog.
+
+184
+00:09:24,076 --> 00:09:27,138
+The captain painted the map last night.
+
+185
+00:09:27,939 --> 00:09:32,097
+Okay, okay.
+
+186
+00:09:32,639 --> 00:09:35,894
+Nobody forgot the map again.
+
+187
+00:09:36,588 --> 00:09:39,531
+What?
+
+188
+00:09:39,796 --> 00:09:43,097
+<i>They heard the weather report again.</i>
+
+189
+00:09:43,364 --> 00:09:45,857
+Old Tom opened my umbrella near the harbor.
+
+190
+00:09:46,652 --> 00:09:49,312
+The engineer followed my umbrella in the fog.
+Why is it so quiet?
+
+191
+00:09:49,880 --> 00:09:53,735
+Everyone on deck stole my umbrella last night.
+Can you hear that?
+
+192
+00:09:53,930 --> 00:09:56,638
+- How long until sunrise?
+- Where are you going?
+
+193
+00:09:56,957 --> 00:09:59,604
+- Did you check the hold?
+- Run!
+
+194
+00:10:00,264 --> 00:10:04,027
+Mira heard the spare key again.
+Who left the door open?
+
+195
+00:10:04,753 --> 00:10:06,251
+Look out!
+
+196
+00:10:06,974 --> 00:10:10,346
+Nobody painted a strange light in the fog.
+
+197
+00:10:11,090 --> 00:10:13,573
+You forgot my umbrella twice.
+How long until sunrise?
+
+198
+00:10:14,161 --> 00:10:18,272
+Everyone on deck forgot the spare key for no reason.
+
+199
+00:10:18,751 --> 00:10:20,771
+<i>They stole the map in the fog.</i>
+
+200
+00:10:21,138 --> 00:10:23,941
+The engineer stole my umbrella near the harbor.
+
+201
+00:10:24,274 --> 00:10:25,699
+Hold on.
+
+202
+00:10:25,897 --> 00:10:29,644
+Old Tom saw the spare key in the fog.
+Who left the door open?
+
+203
+00:10:30,178 --> 00:10:33,658
+I found the north gate near the harbor.
+
+204
+00:10:33,780 --> 00:10:37,240
+We lost the north gate last night.
+
+205
+00:10:37,651 --> 00:10:41,839
+Seriously?
+
+206
+00:10:42,675 --> 00:10:45,737
+Nobody followed my umbrella twice.
+
+207
+00:10:46,172 --> 00:10:50,127
+Where are you going?
+
+208
+00:10:50,282 --> 00:10:53,373
+They saw my umbrella last night.
+How long until sunrise?
+
+209
+00:10:53,691 --> 00:10:55,864
+They followed the map again.
+Did you check the hold?
+
+210
+00:10:56,190 --> 00:11:00,121
+You opened the map last night.
+
+211
+00:11:00,906 --> 00:11:03,546
+Everyone on deck followed a strange light near the harbor.
+
+212
+00:11:03,787 --> 00:11:05,888
+Not now.
+
+213
+00:11:06,284 --> 00:11:10,315
+You heard the radio for no reason.
+
+214
+00:11:10,733 --> 00:11:12,514
+Mira heard a cat in the engine room by accident.
+
+215
+00:11:13,201 --> 00:11:15,029
+Old Tom lost a strange light again.
+Can you hear that?
+
+216
+00:11:15,394 --> 00:11:17,398
+Nobody fixed the spare key twice.
+How long until sunrise?
+
+217
+00:11:18,279 --> 00:11:20,138
+The captain found the north gate in the fog.
+
+218
+00:11:20,486 --> 00:11:24,520
+We opened a strange light by accident.
+Why is it so quiet?
+
+219
+00:11:25,312 --> 00:11:27,119
+You lost the map before dawn.
+Who left the door open?
+
+220
+00:11:27,588 --> 00:11:29,424
+- Did you check the hold?
+- Hold on.
+
+221
+00:11:30,166 --> 00:11:32,887
+We stole a cat in the engine room twice.
+How long until sunrise?
+
+222
+00:11:33,565 --> 00:11:35,504
+- Why is it so quiet?
+- Not now.
+
+223
+00:11:36,363 --> 00:11:38,959
+The engineer stole the north gate without asking.
+
+224
+00:11:39,402 --> 00:11:41,861
+- How long until sunrise?
+- Where are you going?
+
+225
+00:11:42,095 --> 00:11:44,451
+Old Tom fixed the radio near the harbor.
+
+226
+00:11:44,744 --> 00:11:47,428
+I saw the weather report last night.
+
+227
+00:11:47,849 --> 00:11:51,760
+I followed the north gate without asking.
+Who left the door open?
+
+228
+00:11:52,532 --> 00:11:55,741
+Everyone on deck followed the old lighthouse yesterday.
+
+229
+00:11:56,112 --> 00:11:58,634
+Everyone on deck saw the last biscuit without asking.
+Who left the door open?
+
+230
+00:11:59,175 --> 00:12:01,675
+- Can you hear that?
+- Where are you going?
+
+231
+00:12:02,144 --> 00:12:04,341
+Everyone on deck forgot the spare key again.
+Did you check the hold?
+
+232
+00:12:04,938 --> 00:12:07,202
+You followed the north gate twice.
+
+233
+00:12:07,952 --> 00:12:11,117
+Nobody lost the map yesterday.
+
+234
+00:12:11,950 --> 00:12:16,117
+You opened a cat in the engine room before dawn.
+
+235
+00:12:16,552 --> 00:12:19,342
+Nobody stole a strange light again.
+
+236
+00:12:19,707 --> 00:12:22,272
+Nobody heard the last biscuit for no reason.
+Did you check the hold?
+
+237
+00:12:22,885 --> 00:12:25,876
+Old Tom stole the last biscuit for no reason.
+Did you check the hold?
+
+238
+00:12:26,415 --> 00:12:30,170
+Nobody painted the radio again.
+
+239
+00:12:30,427 --> 00:12:33,174
+I forgot the spare key for no reason.
+Can you hear that?
+
+240
+00:12:33,455 --> 00:12:36,010
+Old Tom fixed the radio before dawn.
+
+241
+00:12:36,679 --> 00:12:40,799
+Mira opened the weather report for no reason.
+Why is it so quiet?
+
+242
+00:12:41,557 --> 00:12:43,900
+- Can you hear that?
+- Fine.
+
+243
+00:12:44,310 --> 00:12:48,258
+Okay, okay.
+
+244
+00:12:48,752 --> 00:12:52,066
+Run!
+
+245
+00:12:52,751 --> 00:12:54,466
+We painted a cat in the engine room near the harbor.
+
+246
+00:12:54,847 --> 00:12:58,620
+Thank you.
+
+247
+00:12:59,241 --> 00:13:03,397
+You heard the last biscuit without asking.
+
+248
+00:13:03,618 --> 00:13:07,746
+- Why is it so quiet?
+- Run!
+
+249
+00:13:08,186 --> 00:13:09,788
+Where are you going?
+
+250
+00:13:10,390 --> 00:13:12,824
+Old Tom painted my umbrella for no reason.
+Can you hear that?
+
+251
+00:13:13,485 --> 00:13:15,882
+We painted the radio last night.
+Did you check the hold?
+
+252
+00:13:16,029 --> 00:13:19,841
+- Who left the door open?
+- What?
+
+253
+00:13:20,678 --> 00:13:24,638
+Not now.
+
+254
+00:13:25,176 --> 00:13:27,997
+Everyone on deck opened the map yesterday.
+
+255
+00:13:28,429 --> 00:13:31,412
+Fine.
+
+256
+00:13:31,639 --> 00:13:34,319
+Old Tom opened the old lighthouse twice.
+
+257
+00:13:35,046 --> 00:13:39,224
+Nobody saw a cat in the engine room in the fog.
+
+258
+00:13:39,897 --> 00:13:41,378
+We saw the weather report twice.
+Can you hear that?
+
+259
+00:13:41,486 --> 00:13:44,169
+- Did you check the hold?
+- Seriously?
+
+260
+00:13:44,772 --> 00:13:47,231
+Old Tom followed a strange light near the harbor.
+
+261
+00:13:47,439 --> 00:13:51,348
+Where are you going?
+
+262
+00:13:52,094 --> 00:13:54,554
+- Why is it so quiet?
+- Fine.
+
+263
+00:13:54,936 --> 00:13:58,307
+The captain found the map twice.
+
+264
+00:13:58,441 --> 00:14:02,406
+Look out!
+
+265
+00:14:02,846 --> 00:14:06,761
+Everyone on deck forgot a strange light yesterday.
+Who left the door open?
+
+266
+00:14:07,492 --> 00:14:10,748
+They opened the north gate yesterday.
+
+267
+00:14:11,376 --> 00:14:15,407
+Mira painted a cat in the engine room twice.
+Can you hear that?
+
+268
+00:14:15,760 --> 00:14:19,916
+Everyone on deck forgot the old lighthouse before dawn.
+Why is it so quiet?
+
+269
+00:14:20,195 --> 00:14:23,936
+<i>Nobody fixed the radio by accident.</i>
+
+270
+00:14:24,800 --> 00:14:26,115
+Everyone on deck lost the weather report near the harbor.
+Why is it so quiet?
+
+271
+00:14:27,007 --> 00:14:29,325
+- Did you check the hold?
+- Fine.
+
+272
+00:14:30,002 --> 00:14:31,757
+Nobody saw the north gate again.
+
+273
+00:14:31,880 --> 00:14:33,751
+<i>The captain forgot the weather report yesterday.</i>
+
+274
+00:14:34,136 --> 00:14:37,103
+<i>The engineer fixed the old lighthouse yesterday.</i>
+
+275
+00:14:37,210 --> 00:14:40,162
+Mira followed the spare key last night.
+
+276
+00:14:40,947 --> 00:14:42,387
+The engineer heard the north gate before dawn.
+
+277
+00:14:43,192 --> 00:14:45,311
+- Did you check the hold?
+- Not now.
+
+278
+00:14:46,097 --> 00:14:49,626
+- Why is it so quiet?
+- Seriously?
+
+279
+00:14:50,156 --> 00:14:53,618
+The engineer found a cat in the engine room yesterday.
+Who left the door open?
+
+280
+00:14:54,368 --> 00:14:58,357
+They heard the radio in the fog.
+How long until sunrise?
+
+281
+00:14:58,579 --> 00:15:01,768
+The engineer forgot the last biscuit yesterday.
+Why is it so quiet?
+
+282
+00:15:02,014 --> 00:15:04,184
+<i>You followed the old lighthouse again.</i>
+
+283
+00:15:04,777 --> 00:15:06,136
+- How long until sunrise?
+- Okay, okay.
+
+284
+00:15:06,556 --> 00:15:10,672
+The engineer stole my umbrella without asking.
+How long until sunrise?
+
+285
+00:15:11,120 --> 00:15:13,827
+- Can you hear that?
+- Look out!
+
+286
+00:15:14,038 --> 00:15:16,848
+Hold on.
+
+287
+00:15:17,277 --> 00:15:20,908
+Everyone on deck opened the weather report twice.
+
+288
+00:15:21,665 --> 00:15:24,697
+The engineer saw the old lighthouse before dawn.
+
+289
+00:15:25,446 --> 00:15:27,976
+The captain stole the map twice.
+Did you check the hold?
+
+290
+00:15:28,865 --> 00:15:30,547
+I heard a cat in the engine room near the harbor.
+
+291
+00:15:31,031 --> 00:15:33,740
+Fine.
+
+292
+00:15:33,875 --> 00:15:35,595
+Where are you going?
+
+293
+00:15:35,910 --> 00:15:39,689
+The captain painted my umbrella for no reason.
+Did you check the hold?
+
+294
+00:15:40,556 --> 00:15:44,086
+You followed the spare key without asking.
+
+295
+00:15:44,690 --> 00:15:47,840
+<i>The engineer painted the spare key last night.</i>
+
+296
+00:15:48,418 --> 00:15:50,065
+We painted my umbrella again.
+
+297
+00:15:50,434 --> 00:15:54,221
+I found a strange light by accident.
+How long until sunrise?
+
+298
+00:15:54,876 --> 00:15:57,113
+The engineer saw the north gate last night.
+Why is it so quiet?
+
+299
+00:15:57,598 --> 00:15:59,179
+<i>Mira fixed the radio in the fog.</i>
+
+300
+00:15:59,492 --> 00:16:01,461
+Not now.
+
+301
+00:16:01,838 --> 00:16:04,456
+You fixed the last biscuit without asking.
+How long until sunrise?
+
+302
+00:16:04,804 --> 00:16:07,941
+They saw a cat in the engine room by accident.
+
+303
+00:16:08,641 --> 00:16:09,959
+<i>Nobody forgot the map in the fog.</i>
+
+304
+00:16:10,238 --> 00:16:14,175
+I fixed the last biscuit by accident.
+
+305
+00:16:14,566 --> 00:16:18,199
+Old Tom saw the last biscuit for no reason.
+
+306
+00:16:18,382 --> 00:16:21,487
+Thank you.
+
+307
+00:16:21,772 --> 00:16:23,026
+Not now.
+
+308
+00:16:23,133 --> 00:16:25,633
+We found the map for no reason.
+Did you check the hold?
+
+309
+00:16:25,839 --> 00:16:28,595
+What?
+
+310
+00:16:29,199 --> 00:16:30,980
+They followed the weather report without asking.
+Why is it so quiet?
+
+311
+00:16:31,522 --> 00:16:35,406
+Hold on.
+
+312
+00:16:36,274 --> 00:16:37,999
+<i>Everyone on deck fixed a strange light yesterday.</i>
+
+313
+00:16:38,836 --> 00:16:41,129
+Everyone on deck painted my umbrella near the harbor.
+
+314
+00:16:41,954 --> 00:16:45,741
+Everyone on deck stole the radio last night.
+
+315
+00:16:46,583 --> 00:16:49,985
+- Can you hear that?
+- Look out!
+
+316
+00:16:50,373 --> 00:16:51,824
+The captain stole the north gate yesterday.
+
+317
+00:16:52,328 --> 00:16:55,789
+You forgot the map in the fog.
+
+318
+00:16:56,216 --> 00:16:58,869
+They forgot a cat in the engine room for no reason.
+
+319
+00:16:59,185 --> 00:17:01,877
+The captain opened the north gate twice.
+Who left the door open?
+
+320
+00:17:02,563 --> 00:17:06,124
+The captain saw my umbrella before dawn.
+Why is it so quiet?
+
+321
+00:17:06,252 --> 00:17:08,997
+Everyone on deck painted the last biscuit last night.
+Can you hear that?
+
+322
+00:17:09,141 --> 00:17:13,276
+Mira heard the weather report for no reason.
+
+323
+00:17:13,627 --> 00:17:17,199
+We fixed the old lighthouse by accident.
+
+324
+00:17:18,010 --> 00:17:22,082
+Mira forgot my umbrella yesterday.
+
+325
+00:17:22,250 --> 00:17:25,641
+Old Tom stole my umbrella near the harbor.
+
+326
+00:17:26,177 --> 00:17:29,440
+Nobody heard the last biscuit without asking.
+
+327
+00:17:29,952 --> 00:17:32,185
+<i>The captain lost the weather report before dawn.</i>
+
+328
+00:17:33,017 --> 00:17:36,448
+Mira saw a cat in the engine room near the harbor.
+
+329
+00:17:36,940 --> 00:17:39,989
+Fine.
+
+330
+00:17:40,397 --> 00:17:42,244
+We heard the radio last night.
+
+331
+00:17:42,625 --> 00:17:46,771
+The captain stole the spare key in the fog.
+
+332
+00:17:47,378 --> 00:17:49,280
+Mira heard a cat in the engine room again.
+
+333
+00:17:50,162 --> 00:17:51,990
+- Did you check the hold?
+- Thank you.
+
+334
+00:17:52,180 --> 00:17:53,896
+They saw the last biscuit before dawn.
+How long until sunrise?
+
+335
+00:17:54,639 --> 00:17:55,931
+What?
+
+336
+00:17:56,040 --> 00:17:57,739
+The engineer found the last biscuit by accident.
+How long until sunrise?
+
+337
+00:17:58,193 --> 00:18:00,847
+You saw the old lighthouse again.
+
+338
+00:18:01,416 --> 00:18:04,819
+I found the map yesterday.
+Who left the door open?
+
+339
+00:18:05,369 --> 00:18:06,664
+They followed the map for no reason.
+Did you check the hold?
+
+340
+00:18:07,235 --> 00:18:09,452
+Mira painted the old lighthouse in the fog.
+
+341
+00:18:09,927 --> 00:18:12,875
+What?
+
+342
+00:18:13,340 --> 00:18:15,802
+- Why is it so quiet?
+- What?
+
+343
+00:18:16,626 --> 00:18:18,789
+Old Tom heard the old lighthouse last night.
+Can you hear that?
+
+344
+00:18:19,676 --> 00:18:21,809
+Nobody followed my umbrella again.
+
+345
+00:18:22,228 --> 00:18:25,327
+Hold on.
+
+346
+00:18:25,678 --> 00:18:29,007
+The captain stole a strange light twice.
+Why is it so quiet?
+
+347
+00:18:29,718 --> 00:18:33,289
+Nobody painted the north gate twice.
+
+348
+00:18:33,954 --> 00:18:38,128
+Where are you going?
+
+349
+00:18:38,414 --> 00:18:39,728
+Old Tom stole the weather report twice.
+
+350
+00:18:40,292 --> 00:18:41,927
+I painted the last biscuit twice.
+
+351
+00:18:42,768 --> 00:18:46,268
+The captain stole the north gate twice.
+
+352
+00:18:47,080 --> 00:18:50,124
+You stole the old lighthouse before dawn.
+
+353
+00:18:50,318 --> 00:18:52,768
+The captain heard the map by accident.
+Why is it so quiet?
+
+354
+00:18:53,606 --> 00:18:55,396
+Nobody painted the north gate by accident.
+
+355
+00:18:55,737 --> 00:18:57,949
+The engineer stole a cat in the engine room before dawn.
+Who left the door open?
+
+356
+00:18:58,399 --> 00:18:59,920
+The engineer fixed the north gate by accident.
+Why is it so quiet?
+
+357
+00:19:00,681 --> 00:19:02,737
+Mira forgot the spare key by accident.
+
+358
+00:19:02,921 --> 00:19:05,680
+You fixed the weather report before dawn.
+Who left the door open?
+
+359
+00:19:05,818 --> 00:19:07,393
+Thank you.
+
+360
+00:19:08,017 --> 00:19:11,382
+- Who left the door open?
+- Thank you.
+
+361
+00:19:12,250 --> 00:19:16,227
+We found a strange light without asking.
+
+362
+00:19:16,388 --> 00:19:20,150
+The engineer lost the map before dawn.
+
+363
+00:19:20,959 --> 00:19:23,012
+- Can you hear that?
+- Look out!
+
+364
+00:19:23,434 --> 00:19:26,325
+The engineer heard a cat in the engine room without asking.
+
+365
+00:19:27,045 --> 00:19:30,628
+We found a cat in the engine room again.
+
+366
+00:19:30,918 --> 00:19:32,534
+You heard the old lighthouse last night.
+
+367
+00:19:32,897 --> 00:19:34,919
+Everyone on deck found the last biscuit in the fog.
+
+368
+00:19:35,453 --> 00:19:37,432
+Mira forgot the radio last night.
+
+369
+00:19:38,308 --> 00:19:42,134
+I painted the weather report yesterday.
+
+370
+00:19:42,325 --> 00:19:44,159
+The engineer forgot the map before dawn.
+
+371
+00:19:44,745 --> 00:19:47,321
+Old Tom forgot the old lighthouse by accident.
+
+372
+00:19:48,031 --> 00:19:49,471
+We followed a strange light near the harbor.
+Who left the door open?
+
+373
+00:19:50,054 --> 00:19:51,951
+What?
+
+374
+00:19:52,413 --> 00:19:54,493
+What?
+
+375
+00:19:54,963 --> 00:19:58,609
+The engineer found the last biscuit near the harbor.
+
+376
+00:19:58,914 --> 00:20:01,426
+Nobody heard the spare key before dawn.
+Why is it so quiet?
+
+377
+00:20:01,829 --> 00:20:03,581
+Okay, okay.
+
+378
+00:20:04,104 --> 00:20:06,737
+Where are you going?
+
+379
+00:20:07,625 --> 00:20:10,082
+Nobody found a cat in the engine room before dawn.
+
+380
+00:20:10,208 --> 00:20:12,994
+Mira found a cat in the engine room before dawn.
+
+381
+00:20:13,770 --> 00:20:15,749
+I stole the weather report again.
+Did you check the hold?
+
+382
+00:20:16,016 --> 00:20:17,550
+Mira lost the radio near the harbor.
+
+383
+00:20:17,842 --> 00:20:20,367
+The captain fixed the weather report in the fog.
+Did you check the hold?
+
+384
+00:20:20,521 --> 00:20:23,835
+Thank you.
+
+385
+00:20:24,006 --> 00:20:26,815
+Mira forgot the weather report without asking.
+
+386
+00:20:27,360 --> 00:20:29,760
+They fixed the old lighthouse near the harbor.
+
+387
+00:20:30,503 --> 00:20:34,347
+The captain forgot a strange light near the harbor.
+
+388
+00:20:35,096 --> 00:20:36,728
+<i>The captain heard a cat in the engine room yesterday.</i>
+
+389
+00:20:37,385 --> 00:20:40,085
+Everyone on deck heard the old lighthouse in the fog.
+
+390
+00:20:40,657 --> 00:20:43,662
+Old Tom heard the spare key near the harbor.
+
+391
+00:20:44,019 --> 00:20:47,272
+Nobody saw the map for no reason.
+Who left the door open?
+
+392
+00:20:47,805 --> 00:20:51,663
+Everyone on deck painted the radio yesterday.
+
+393
+00:20:51,832 --> 00:20:54,055
+Old Tom found the weather report near the harbor.
+Why is it so quiet?
+
+394
+00:20:54,340 --> 00:20:56,782
+Old Tom opened the last biscuit yesterday.
+
+395
+00:20:57,560 --> 00:21:01,591
+We fixed the last biscuit near the harbor.
+
+396
+00:21:01,861 --> 00:21:03,789
+Nobody lost my umbrella in the fog.
+Who left the door open?
+
+397
+00:21:04,398 --> 00:21:08,201
+I opened the weather report near the harbor.
+
+398
+00:21:08,848 --> 00:21:10,886
+- Did you check the hold?
+- Run!
+
+399
+00:21:11,213 --> 00:21:13,516
+Look out!
+
+400
+00:21:13,837 --> 00:21:16,938
+- Who left the door open?
+- Seriously?
+
+401
+00:21:17,735 --> 00:21:20,704
+The captain heard the north gate before dawn.
+Who left the door open?
+
+402
+00:21:21,202 --> 00:21:22,482
+Nobody found the map without asking.
+
+403
+00:21:23,032 --> 00:21:25,644
+- How long until sunrise?
+- Run!
+
+404
+00:21:26,397 --> 00:21:29,420
+The captain found the weather report by accident.
+
+405
+00:21:29,722 --> 00:21:31,708
+The engineer fixed the radio in the fog.
+Who left the door open?
+
+406
+00:21:32,552 --> 00:21:34,458
+Nobody found the weather report for no reason.
+
+407
+00:21:35,008 --> 00:21:37,982
+- Can you hear that?
+- Hold on.
+
+408
+00:21:38,704 --> 00:21:42,689
+Nobody forgot a cat in the engine room twice.
+Why is it so quiet?
+
+409
+00:21:43,272 --> 00:21:46,440
+Old Tom stole the weather report near the harbor.
+
+410
+00:21:47,148 --> 00:21:51,297
+Old Tom fixed the last biscuit yesterday.
+
+411
+00:21:51,651 --> 00:21:53,250
+Everyone on deck found the radio last night.
+Can you hear that?
+
+412
+00:21:53,629 --> 00:21:55,939
+I followed the last biscuit near the harbor.
+
+413
+00:21:56,641 --> 00:21:59,997
+Mira lost the weather report near the harbor.
+Can you hear that?
+
+414
+00:22:00,581 --> 00:22:03,591
+<i>They opened a cat in the engine room before dawn.</i>
+
+415
+00:22:03,880 --> 00:22:07,748
+Seriously?
+
+416
+00:22:07,876 --> 00:22:11,712
+Okay, okay.
+
+417
+00:22:11,824 --> 00:22:13,798
+Everyone on deck found a strange light by accident.
+
+418
+00:22:14,547 --> 00:22:16,974
+- Why is it so quiet?
+- Hold on.
+
+419
+00:22:17,772 --> 00:22:19,023
+Hold on.
+
+420
+00:22:19,922 --> 00:22:22,915
+Nobody saw the old lighthouse near the harbor.
+
+421
+00:22:23,418 --> 00:22:27,455
+- Who left the door open?
+- Fine.
+
+422
+00:22:28,078 --> 00:22:30,850
+Thank you.
+
+423
+00:22:31,159 --> 00:22:35,081
+Old Tom heard my umbrella by accident.
+
+424
+00:22:35,680 --> 00:22:39,486
+- Who left the door open?
+- Seriously?
+
+425
+00:22:39,963 --> 00:22:41,975
+We followed the weather report near the harbor.
+Did you check the hold?
+
+426
+00:22:42,485 --> 00:22:45,400
+- Did you check the hold?
+- Not now.
+
+427
+00:22:45,500 --> 00:22:47,657
+Everyone on deck fixed the weather report near the harbor.
+
+428
+00:22:48,134 --> 00:22:49,718
+- Who left the door open?
+- Hold on.
+
+429
+00:22:49,890 --> 00:22:53,725
+Mira followed the old lighthouse for no reason.
+Who left the door open?
+
+430
+00:22:54,285 --> 00:22:57,116
+The engineer saw the weather report by accident.
+Why is it so quiet?
+
+431
+00:22:57,240 --> 00:22:58,747
+Run!
+
+432
+00:22:59,094 --> 00:23:01,881
+The engineer opened my umbrella without asking.
+
+433
+00:23:02,150 --> 00:23:04,308
+<i>The captain found the north gate without asking.</i>
+
+434
+00:23:04,423 --> 00:23:06,509
+<i>They heard my umbrella again.</i>
+
+435
+00:23:06,631 --> 00:23:07,851
+Mira lost the last biscuit in the fog.
+
+436
+00:23:08,696 --> 00:23:12,078
+Old Tom forgot the map last night.
+Why is it so quiet?
+
+437
+00:23:12,897 --> 00:23:15,155
+The engineer saw the old lighthouse last night.
+
+438
+00:23:15,776 --> 00:23:19,054
+- Why is it so quiet?
+- Okay, okay.
+
+439
+00:23:19,291 --> 00:23:21,207
+<i>Old Tom found the spare key without asking.</i>
+
+440
+00:23:22,020 --> 00:23:24,872
+Nobody opened my umbrella last night.
+
+441
+00:23:25,247 --> 00:23:28,678
+The captain lost the radio again.
+
+442
+00:23:29,086 --> 00:23:32,577
+Old Tom fixed the map before dawn.
+
+443
+00:23:33,339 --> 00:23:37,306
+Look out!
+
+444
+00:23:37,932 --> 00:23:39,497
+The captain followed the radio yesterday.
+
+445
+00:23:40,353 --> 00:23:42,205
+They fixed the last biscuit again.
+How long until sunrise?
+
+446
+00:23:42,900 --> 00:23:46,453
+The captain opened the north gate in the fog.
+
+447
+00:23:46,678 --> 00:23:47,909
+Okay, okay.
+
+448
+00:23:48,434 --> 00:23:52,085
+<i>I opened the last biscuit yesterday.</i>
+
+449
+00:23:52,766 --> 00:23:54,867
+The engineer fixed the north gate without asking.
+Can you hear that?
+
+450
+00:23:55,510 --> 00:23:58,608
+Seriously?
+
+451
+00:23:58,777 --> 00:24:01,712
+Fine.
+
+452
+00:24:02,068 --> 00:24:05,212
+They lost the last biscuit in the fog.
+
+453
+00:24:05,902 --> 00:24:07,135
+Nobody forgot the map last night.
+
+454
+00:24:07,558 --> 00:24:11,599
+They heard the old lighthouse in the fog.
+
+455
+00:24:12,387 --> 00:24:14,248
+They followed a cat in the engine room again.
+
+456
+00:24:14,675 --> 00:24:17,817
+Not now.
+
+457
+00:24:18,152 --> 00:24:21,827
+I stole the last biscuit twice.
+
+458
+00:24:22,505 --> 00:24:26,498
+- Why is it so quiet?
+- Thank you.
+
+459
+00:24:27,381 --> 00:24:30,239
+Old Tom heard a cat in the engine room by accident.
+
+460
+00:24:30,855 --> 00:24:34,380
+They lost the spare key without asking.
+
+461
+00:24:34,641 --> 00:24:37,155
+The captain painted the spare key in the fog.
+How long until sunrise?
+
+462
+00:24:37,844 --> 00:24:39,282
+- Did you check the hold?
+- Fine.
+
+463
+00:24:39,637 --> 00:24:42,734
+<i>Nobody stole the map by accident.</i>
+
+464
+00:24:43,083 --> 00:24:46,038
+They found my umbrella yesterday.
+
+465
+00:24:46,223 --> 00:24:48,619
+Old Tom heard the spare key again.
+Why is it so quiet?
+
+466
+00:24:49,195 --> 00:24:52,004
+We stole the last biscuit before dawn.
+Did you check the hold?
+
+467
+00:24:52,492 --> 00:24:53,981
+Nobody forgot the last biscuit again.
+
+468
+00:24:54,842 --> 00:24:57,403
+I saw a cat in the engine room near the harbor.
+Did you check the hold?
+
+469
+00:24:58,146 --> 00:25:00,781
+Run!
+
+470
+00:25:01,647 --> 00:25:04,376
+The engineer opened the old lighthouse without asking.
+
+471
+00:25:04,685 --> 00:25:07,192
+The engineer heard the north gate last night.
+
+472
+00:25:07,316 --> 00:25:11,116
+I saw the radio twice.
+Who left the door open?
+
+473
+00:25:11,675 --> 00:25:15,511
+The engineer stole the weather report twice.
+Why is it so quiet?
+
+474
+00:25:16,245 --> 00:25:18,455
+Nobody stole the radio in the fog.
+Did you check the hold?
+
+475
+00:25:19,253 --> 00:25:23,291
+Old Tom followed my umbrella without asking.
+
+476
+00:25:23,641 --> 00:25:25,698
+Everyone on deck heard the old lighthouse without asking.
+
+477
+00:25:26,426 --> 00:25:28,316
+The engineer painted the north gate in the fog.
+
+478
+00:25:28,604 --> 00:25:30,148
+We lost the spare key in the fog.
+
+479
+00:25:30,546 --> 00:25:33,088
+The captain painted the last biscuit again.
+Why is it so quiet?
+
+480
+00:25:33,202 --> 00:25:36,347
+The engineer stole the last biscuit yesterday.
+How long until sunrise?
+
+481
+00:25:37,223 --> 00:25:40,713
+Okay, okay.
+
+482
+00:25:41,062 --> 00:25:45,228
+The captain lost a cat in the engine room last night.
+
+483
+00:25:45,344 --> 00:25:49,433
+<i>We painted a cat in the engine room by accident.</i>
+
+484
+00:25:49,925 --> 00:25:53,174
+We painted the weather report before dawn.
+
+485
+00:25:53,976 --> 00:25:56,784
+<i>I heard the map last night.</i>
+
+486
+00:25:57,083 --> 00:25:58,645
+I saw the spare key last night.
+
+487
+00:25:58,950 --> 00:26:01,145
+What?
+
+488
+00:26:01,987 --> 00:26:04,385
+The engineer followed the old lighthouse for no reason.
+
+489
+00:26:04,896 --> 00:26:06,254
+Everyone on deck forgot the north gate yesterday.
+How long until sunrise?
+
+490
+00:26:06,398 --> 00:26:09,822
+The captain lost the weather report twice.
+Why is it so quiet?
+
+491
+00:26:10,463 --> 00:26:12,673
+Thank you.
+
+492
+00:26:12,801 --> 00:26:16,311
+Run!
+
+493
+00:26:16,941 --> 00:26:20,162
+I followed the north gate yesterday.
+How long until sunrise?
+
+494
+00:26:20,832 --> 00:26:24,529
+Not now.
+
+495
+00:26:25,391 --> 00:26:29,389
+Run!
+
+496
+00:26:29,937 --> 00:26:31,992
+Everyone on deck fixed the old lighthouse by accident.
+
+497
+00:26:32,412 --> 00:26:34,879
+The captain forgot the radio in the fog.
+
+498
+00:26:35,651 --> 00:26:37,168
+Nobody found the map in the fog.
+Can you hear that?
+
+499
+00:26:37,631 --> 00:26:39,906
+The engineer fixed the north gate in the fog.
+Can you hear that?
+
+500
+00:26:40,740 --> 00:26:43,085
+Look out!
+
+501
+00:26:43,379 --> 00:26:44,736
+Mira stole my umbrella twice.
+Did you check the hold?
+
+502
+00:26:45,063 --> 00:26:46,936
+Mira lost the north gate for no reason.
+Did you check the hold?
+
+503
+00:26:47,218 --> 00:26:48,919
+We found the weather report near the harbor.
+
+504
+00:26:49,246 --> 00:26:51,665
+Old Tom forgot my umbrella in the fog.
+
+505
+00:26:52,484 --> 00:26:55,199
+I forgot the radio by accident.
+Did you check the hold?
+
+506
+00:26:55,757 --> 00:26:59,829
+Not now.
+
+507
+00:27:00,198 --> 00:27:02,340
+Everyone on deck stole my umbrella before dawn.
+Can you hear that?
+
+508
+00:27:02,877 --> 00:27:06,076
+I lost the old lighthouse again.
+
+509
+00:27:06,939 --> 00:27:09,804
+Old Tom saw the last biscuit again.
+Who left the door open?
+
+510
+00:27:10,565 --> 00:27:13,267
+Nobody forgot a cat in the engine room last night.
+
+511
+00:27:14,106 --> 00:27:16,496
+They fixed my umbrella yesterday.
+Can you hear that?
+
+512
+00:27:16,894 --> 00:27:20,365
+We saw the last biscuit for no reason.
+
+513
+00:27:20,816 --> 00:27:23,850
+- How long until sunrise?
+- What?
+
+514
+00:27:24,131 --> 00:27:25,916
+Fine.
+
+515
+00:27:26,708 --> 00:27:30,337
+<i>They forgot the north gate last night.</i>
+
+516
+00:27:30,993 --> 00:27:34,994
+We lost the spare key twice.
+
+517
+00:27:35,388 --> 00:27:37,956
+The engineer fixed the map twice.
+How long until sunrise?
+
+518
+00:27:38,672 --> 00:27:41,365
+- Did you check the hold?
+- Where are you going?
+
+519
+00:27:41,784 --> 00:27:43,607
+Hold on.
+
+520
+00:27:43,894 --> 00:27:45,296
+The engineer forgot the radio before dawn.
+
+521
+00:27:45,919 --> 00:27:48,400
+You painted a strange light in the fog.
+
+522
+00:27:48,913 --> 00:27:50,932
+They lost the north gate without asking.
+Can you hear that?
+
+523
+00:27:51,746 --> 00:27:53,644
+The engineer heard the weather report twice.
+
+524
+00:27:53,841 --> 00:27:55,872
+We lost the old lighthouse in the fog.
+
+525
+00:27:56,069 --> 00:27:58,014
+We forgot the old lighthouse last night.
+Who left the door open?
+
+526
+00:27:58,450 --> 00:28:00,275
+They lost the north gate in the fog.
+
+527
+00:28:00,726 --> 00:28:02,260
+I heard the old lighthouse again.
+How long until sunrise?
+
+528
+00:28:02,703 --> 00:28:04,896
+- How long until sunrise?
+- Okay, okay.
+
+529
+00:28:05,217 --> 00:28:07,987
+Mira painted the spare key for no reason.
+
+530
+00:28:08,479 --> 00:28:12,254
+The captain opened the last biscuit without asking.
+Why is it so quiet?
+
+531
+00:28:12,933 --> 00:28:14,404
+Old Tom opened a strange light twice.
+Who left the door open?
+
+532
+00:28:15,079 --> 00:28:17,507
+I found the map twice.
+Can you hear that?
+
+533
+00:28:18,127 --> 00:28:19,471
+We found the radio near the harbor.
+
+534
+00:28:19,647 --> 00:28:21,816
+- How long until sunrise?
+- Not now.
+
+535
+00:28:22,129 --> 00:28:24,085
+The captain lost the spare key before dawn.
+How long until sunrise?
+
+536
+00:28:24,850 --> 00:28:27,971
+The engineer forgot a strange light near the harbor.
+
+537
+00:28:28,277 --> 00:28:30,284
+Nobody heard my umbrella twice.
+Can you hear that?
+
+538
+00:28:30,681 --> 00:28:34,387
+I fixed the old lighthouse last night.
+
+539
+00:28:34,681 --> 00:28:36,138
+Nobody fixed the weather report again.
+
+540
+00:28:36,574 --> 00:28:38,153
+Mira forgot the radio near the harbor.
+Did you check the hold?
+
+541
+00:28:38,891 --> 00:28:42,117
+Everyone on deck heard the north gate before dawn.
+
+542
+00:28:42,521 --> 00:28:46,545
+I forgot the map again.
+
+543
+00:28:47,443 --> 00:28:48,923
+- How long until sunrise?
+- Where are you going?
+
+544
+00:28:49,215 --> 00:28:51,814
+- Who left the door open?
+- Look out!
+
+545
+00:28:52,144 --> 00:28:55,532
+Everyone on deck followed the radio for no reason.
+
+546
+00:28:55,703 --> 00:28:58,370
+They followed the last biscuit by accident.
+Can you hear that?
+
+547
+00:28:58,714 --> 00:29:01,047
+They heard the weather report twice.
+
+548
+00:29:01,153 --> 00:29:05,351
+You forgot the old lighthouse for no reason.
+
+549
+00:29:05,715 --> 00:29:07,572
+<i>They fixed the spare key without asking.</i>
+
+550
+00:29:08,118 --> 00:29:11,903
+Okay, okay.
+
+551
+00:29:12,613 --> 00:29:16,131
+- Can you hear that?
+- Where are you going?
+
+552
+00:29:16,415 --> 00:29:20,279
+What?
+
+553
+00:29:20,847 --> 00:29:23,437
+Everyone on deck painted the north gate before dawn.
+
+554
+00:29:24,055 --> 00:29:27,684
+<i>We lost the spare key twice.</i>
+
+555
+00:29:27,865 --> 00:29:31,505
+You found the radio near the harbor.
+
+556
+00:29:32,401 --> 00:29:33,646
+Thank you.
+
+557
+00:29:34,053 --> 00:29:35,674
+Old Tom lost the radio before dawn.
+
+558
+00:29:36,199 --> 00:29:39,132
+Everyone on deck saw the old lighthouse in the fog.
+
+559
+00:29:39,478 --> 00:29:42,892
+The engineer lost the last biscuit near the harbor.
+Did you check the hold?
+
+560
+00:29:43,304 --> 00:29:46,625
+We found the north gate yesterday.
+
+561
+00:29:46,765 --> 00:29:48,049
+The engineer fixed the last biscuit in the fog.
+
+562
+00:29:48,737 --> 00:29:51,575
+The engineer lost the old lighthouse yesterday.
+Who left the door open?
+
+563
+00:29:51,967 --> 00:29:54,674
+Old Tom heard a cat in the engine room last night.
+
+564
+00:29:55,494 --> 00:29:58,229
+Fine.
+
+565
+00:29:58,766 --> 00:30:00,821
+Hold on.
+
+566
+00:30:01,209 --> 00:30:03,261
+The captain lost the map near the harbor.
+
+567
+00:30:03,470 --> 00:30:07,040
+Nobody found a strange light before dawn.
+Why is it so quiet?
+
+568
+00:30:07,341 --> 00:30:11,490
+- Who left the door open?
+- Fine.
+
+569
+00:30:11,930 --> 00:30:15,312
+Mira saw the old lighthouse by accident.
+Why is it so quiet?
+
+570
+00:30:15,600 --> 00:30:17,341
+The captain painted the weather report for no reason.
+
+571
+00:30:17,956 --> 00:30:21,059
+Seriously?
+
+572
+00:30:21,419 --> 00:30:22,723
+Hold on.
+
+573
+00:30:23,123 --> 00:30:25,039
+They heard a cat in the engine room last night.
+
+574
+00:30:25,557 --> 00:30:28,896
+Run!
+
+575
+00:30:29,607 --> 00:30:31,376
+Thank you.
+
+576
+00:30:32,200 --> 00:30:35,784
+Nobody painted a cat in the engine room before dawn.
+How long until sunrise?
+
+577
+00:30:36,462 --> 00:30:39,190
+Mira followed the north gate in the fog.
+
+578
+00:30:39,773 --> 00:30:43,423
+Everyone on deck found a strange light by accident.
+
+579
+00:30:44,153 --> 00:30:46,022
+The engineer stole the spare key for no reason.
+How long until sunrise?
+
+580
+00:30:46,209 --> 00:30:47,501
+Everyone on deck found a cat in the engine room in the fog.
+
+581
+00:30:48,162 --> 00:30:51,019
+You followed the weather report in the fog.
+Why is it so quiet?
+
+582
+00:30:51,782 --> 00:30:55,126
+Look out!
+
+583
+00:30:55,696 --> 00:30:59,225
+The captain opened the map for no reason.
+Can you hear that?
+
+584
+00:30:59,540 --> 00:31:02,997
+I lost a strange light in the fog.
+Did you check the hold?
+
+585
+00:31:03,476 --> 00:31:05,635
+The engineer forgot the old lighthouse for no reason.
+
+586
+00:31:06,024 --> 00:31:08,966
+I opened the weather report last night.
+
+587
+00:31:09,425 --> 00:31:13,282
+The engineer fixed the weather report in the fog.
+Did you check the hold?
+
+588
+00:31:13,809 --> 00:31:16,596
+Where are you going?
+
+589
+00:31:17,298 --> 00:31:20,265
+- Who left the door open?
+- Run!
+
+590
+00:31:20,727 --> 00:31:22,211
+The engineer fixed a strange light by accident.
+Did you check the hold?
+
+591
+00:31:22,575 --> 00:31:26,357
+We heard my umbrella without asking.
+Why is it so quiet?
+
+592
+00:31:26,537 --> 00:31:30,030
+Everyone on deck painted the map by accident.
+How long until sunrise?
+
+593
+00:31:30,648 --> 00:31:34,738
+- How long until sunrise?
+- Okay, okay.
+
+594
+00:31:35,591 --> 00:31:37,984
+We found a strange light for no reason.
+
+595
+00:31:38,361 --> 00:31:40,366
+Everyone on deck stole a cat in the engine room yesterday.
+
+596
+00:31:40,583 --> 00:31:42,660
+They painted the last biscuit for no reason.
+
+597
+00:31:42,773 --> 00:31:46,707
+Nobody opened a strange light before dawn.
+
+598
+00:31:47,211 --> 00:31:48,968
+Nobody forgot my umbrella near the harbor.
+Did you check the hold?
+
+599
+00:31:49,268 --> 00:31:52,066
+They saw my umbrella in the fog.
+Can you hear that?
+
+600
+00:31:52,219 --> 00:31:53,831
+<i>Everyone on deck lost the north gate in the fog.</i>
+
+601
+00:31:54,598 --> 00:31:55,896
+<i>Mira lost the north gate near the harbor.</i>
+
+602
+00:31:56,047 --> 00:31:57,569
+<i>Mira found the radio without asking.</i>
+
+603
+00:31:57,822 --> 00:32:00,060
+The engineer followed the radio again.
+Who left the door open?
+
+604
+00:32:00,203 --> 00:32:03,082
+The engineer painted the radio in the fog.
+How long until sunrise?
+
+605
+00:32:03,256 --> 00:32:05,099
+I found the last biscuit before dawn.
+
+606
+00:32:05,286 --> 00:32:09,127
+Okay, okay.
+
+607
+00:32:09,260 --> 00:32:12,957
+They painted the weather report for no reason.
+Did you check the hold?
+
+608
+00:32:13,440 --> 00:32:15,472
+Mira stole the spare key last night.
+
+609
+00:32:16,289 --> 00:32:18,772
+Nobody fixed a cat in the engine room without asking.
+
+610
+00:32:19,564 --> 00:32:23,330
+Thank you.
+
+611
+00:32:23,784 --> 00:32:25,766
+The captain stole a cat in the engine room for no reason.
+
+612
+00:32:25,943 --> 00:32:28,618
+The engineer painted the map yesterday.
+
+613
+00:32:29,021 --> 00:32:31,109
+Mira saw the spare key twice.
+Can you hear that?
+
+614
+00:32:31,561 --> 00:32:32,925
+You fixed my umbrella twice.
+
+615
+00:32:33,382 --> 00:32:34,705
+- Who left the door open?
+- Okay, okay.
+
+616
+00:32:35,242 --> 00:32:38,158
+You found the old lighthouse again.
+Why is it so quiet?
+
+617
+00:32:38,815 --> 00:32:40,463
+Fine.
+
+618
+00:32:41,233 --> 00:32:42,693
+The engineer lost the spare key last night.
+Did you check the hold?
+
+619
+00:32:42,851 --> 00:32:45,647
+The captain opened the spare key yesterday.
+Who left the door open?
+
+620
+00:32:46,027 --> 00:32:48,221
+Not now.
+
+621
+00:32:49,036 --> 00:32:50,958
+The captain painted the north gate last night.
+
+622
+00:32:51,063 --> 00:32:55,130
+You followed the weather report near the harbor.
+
+623
+00:32:55,235 --> 00:32:57,880
+- Did you check the hold?
+- Fine.
+
+624
+00:32:58,218 --> 00:33:01,021
+The captain found the map last night.
+
+625
+00:33:01,809 --> 00:33:03,310
+I saw the last biscuit twice.
+
+626
+00:33:03,704 --> 00:33:07,089
+I followed the north gate again.
+Can you hear that?
+
+627
+00:33:07,209 --> 00:33:10,349
+The captain found the map twice.
+Did you check the hold?
+
+628
+00:33:11,127 --> 00:33:13,418
+They saw my umbrella before dawn.
+
+629
+00:33:14,003 --> 00:33:17,711
+I fixed the radio last night.
+
+630
+00:33:18,183 --> 00:33:20,876
+I fixed my umbrella in the fog.
+Can you hear that?
+
+631
+00:33:21,147 --> 00:33:23,371
+Mira saw a strange light without asking.
+Why is it so quiet?
+
+632
+00:33:23,655 --> 00:33:26,585
+The engineer opened the last biscuit before dawn.
+
+633
+00:33:27,145 --> 00:33:30,385
+Nobody stole the map yesterday.
+How long until sunrise?
+
+634
+00:33:31,201 --> 00:33:34,479
+Run!
+
+635
+00:33:34,889 --> 00:33:36,364
+Mira forgot the weather report in the fog.
+Did you check the hold?
+
+636
+00:33:36,784 --> 00:33:38,388
+They lost the last biscuit before dawn.
+Why is it so quiet?
+
+637
+00:33:38,488 --> 00:33:41,337
+You fixed the radio for no reason.
+
+638
+00:33:42,072 --> 00:33:44,525
+I heard the last biscuit for no reason.
+
+639
+00:33:45,303 --> 00:33:49,096
+Everyone on deck fixed the radio by accident.
+
+640
+00:33:49,250 --> 00:33:53,300
+- Who left the door open?
+- What?
+
+641
+00:33:53,784 --> 00:33:55,653
+Mira opened a strange light without asking.
+Can you hear that?
+
+642
+00:33:55,889 --> 00:33:57,702
+Everyone on deck painted the weather report by accident.
+
+643
+00:33:58,256 --> 00:34:01,319
+You found the map in the fog.
+Who left the door open?
+
+644
+00:34:02,062 --> 00:34:05,410
+You fixed the spare key in the fog.
+
+645
+00:34:06,093 --> 00:34:07,401
+Not now.
+
+646
+00:34:07,645 --> 00:34:10,767
+Old Tom painted the old lighthouse yesterday.
+
+647
+00:34:11,455 --> 00:34:12,934
+They opened the weather report for no reason.
+Why is it so quiet?
+
+648
+00:34:13,351 --> 00:34:17,205
+The engineer forgot the radio for no reason.
+
+649
+00:34:17,528 --> 00:34:18,808
+They stole a strange light twice.
+Can you hear that?
+
+650
+00:34:19,431 --> 00:34:21,563
+We saw the radio again.
+
+651
+00:34:22,144 --> 00:34:24,678
+Okay, okay.
+
+652
+00:34:24,813 --> 00:34:27,689
+We fixed my umbrella twice.
+
+653
+00:34:28,501 --> 00:34:32,502
+Nobody stole the spare key yesterday.
+
+654
+00:34:32,742 --> 00:34:34,986
+Mira stole a strange light near the harbor.
+
+655
+00:34:35,867 --> 00:34:38,018
+Old Tom forgot my umbrella twice.
+Can you hear that?
+
+656
+00:34:38,379 --> 00:34:42,402
+- How long until sunrise?
+- Look out!
+
+657
+00:34:43,014 --> 00:34:45,378
+The captain heard a strange light for no reason.
+Can you hear that?
+
+658
+00:34:46,162 --> 00:34:49,674
+Everyone on deck heard the north gate without asking.
+
+659
+00:34:49,844 --> 00:34:52,003
+Run!
+
+660
+00:34:52,331 --> 00:34:54,263
+- How long until sunrise?
+- Look out!
+
+661
+00:34:54,555 --> 00:34:56,348
+The engineer opened a cat in the engine room before dawn.
+
+662
+00:34:56,913 --> 00:34:59,396
+Nobody forgot a strange light in the fog.
+Can you hear that?
+
+663
+00:34:59,951 --> 00:35:03,869
+Nobody painted the last biscuit twice.
+Did you check the hold?
+
+664
+00:35:04,506 --> 00:35:08,259
+They lost the radio without asking.
+
+665
+00:35:08,893 --> 00:35:11,241
+Mira stole the weather report for no reason.
+
+666
+00:35:11,578 --> 00:35:13,547
+The captain saw a strange light near the harbor.
+Why is it so quiet?
+
+667
+00:35:14,236 --> 00:35:17,977
+Look out!
+
+668
+00:35:18,829 --> 00:35:22,162
+We followed a strange light again.
+Can you hear that?
+
+669
+00:35:22,714 --> 00:35:26,475
+I found the old lighthouse near the harbor.
+Who left the door open?
+
+670
+00:35:27,023 --> 00:35:29,418
+The captain stole the radio by accident.
+
+671
+00:35:30,249 --> 00:35:32,141
+- Did you check the hold?
+- Run!
+
+672
+00:35:32,257 --> 00:35:35,680
+I found a strange light last night.
+
+673
+00:35:36,025 --> 00:35:37,558
+- Did you check the hold?
+- Seriously?
+
+674
+00:35:38,224 --> 00:35:39,547
+- Why is it so quiet?
+- Not now.
+
+675
+00:35:39,980 --> 00:35:43,013
+Nobody painted the map by accident.
+How long until sunrise?
+
+676
+00:35:43,208 --> 00:35:45,740
+You heard the last biscuit near the harbor.
+Can you hear that?
+
+677
+00:35:46,604 --> 00:35:48,178
+Fine.
+
+678
+00:35:48,355 --> 00:35:50,956
+Mira heard my umbrella for no reason.
+How long until sunrise?
+
+679
+00:35:51,421 --> 00:35:53,435
+Mira heard the last biscuit without asking.
+Did you check the hold?
+
+680
+00:35:53,680 --> 00:35:57,035
+Run!
+
+681
+00:35:57,577 --> 00:36:01,540
+Everyone on deck painted the north gate before dawn.
+
+682
+00:36:01,963 --> 00:36:04,391
+Where are you going?
+
+683
+00:36:04,640 --> 00:36:08,514
+Old Tom opened a strange light again.
+Did you check the hold?
+
+684
+00:36:08,730 --> 00:36:10,858
+You stole my umbrella again.
+How long until sunrise?
+
+685
+00:36:11,740 --> 00:36:13,155
+The captain saw the old lighthouse before dawn.
+
+686
+00:36:13,415 --> 00:36:16,289
+Mira painted my umbrella before dawn.
+
+687
+00:36:16,410 --> 00:36:20,130
+Look out!
+
+688
+00:36:20,891 --> 00:36:24,392
+<i>Mira found the map twice.</i>
+
+689
+00:36:24,531 --> 00:36:27,320
+What?
+
+690
+00:36:28,111 --> 00:36:31,001
+Nobody lost the map by accident.
+Can you hear that?
+
+691
+00:36:31,447 --> 00:36:34,697
+Seriously?
+
+692
+00:36:34,830 --> 00:36:36,348
+We painted the north gate twice.
+
+693
+00:36:36,574 --> 00:36:39,495
+Nobody heard the old lighthouse again.
+
+694
+00:36:40,263 --> 00:36:42,208
+Nobody heard the spare key by accident.
+
+695
+00:36:42,550 --> 00:36:45,419
+They fixed the last biscuit again.
+How long until sunrise?
+
+696
+00:36:45,898 --> 00:36:47,177
+The engineer painted the radio last night.
+
+697
+00:36:48,064 --> 00:36:51,556
+They forgot the old lighthouse near the harbor.
+
+698
+00:36:52,138 --> 00:36:55,454
+- How long until sunrise?
+- Where are you going?
+
+699
+00:36:55,970 --> 00:36:57,729
+You found the radio twice.
+
+700
+00:36:58,462 --> 00:37:01,677
+Hold on.
+
+701
+00:37:02,242 --> 00:37:04,597
+Old Tom followed my umbrella in the fog.
+
+702
+00:37:05,401 --> 00:37:07,818
+You found a strange light by accident.
+
+703
+00:37:08,336 --> 00:37:10,425
+Old Tom saw the map near the harbor.
+
+704
+00:37:10,807 --> 00:37:13,897
+Nobody lost the old lighthouse yesterday.
+Who left the door open?
+
+705
+00:37:14,728 --> 00:37:17,494
+We followed the weather report in the fog.
+How long until sunrise?
+
+706
+00:37:18,281 --> 00:37:21,962
+Run!
+
+707
+00:37:22,417 --> 00:37:26,175
+Everyone on deck forgot the spare key without asking.
+
+708
+00:37:26,405 --> 00:37:27,773
+Nobody stole the weather report again.
+Why is it so quiet?
+
+709
+00:37:28,069 --> 00:37:31,082
+<i>They forgot the spare key again.</i>
+
+710
+00:37:31,358 --> 00:37:33,652
+- Why is it so quiet?
+- Look out!
+
+711
+00:37:34,507 --> 00:37:36,197
+They painted my umbrella without asking.
+Did you check the hold?
+
+712
+00:37:36,703 --> 00:37:40,061
+The engineer opened my umbrella in the fog.
+
+713
+00:37:40,687 --> 00:37:44,594
+The engineer saw a cat in the engine room last night.
+
+714
+00:37:44,837 --> 00:37:47,710
+The engineer saw the north gate last night.
+How long until sunrise?
+
+715
+00:37:48,063 --> 00:37:49,944
+- Did you check the hold?
+- Hold on.
+
+716
+00:37:50,789 --> 00:37:53,906
+The captain followed the spare key near the harbor.
+
+717
+00:37:54,667 --> 00:37:58,861
+We followed the north gate again.
+Why is it so quiet?
+
+718
+00:37:59,604 --> 00:38:01,121
+Hold on.
+
+719
+00:38:01,364 --> 00:38:04,802
+They painted the weather report before dawn.
+
+720
+00:38:05,310 --> 00:38:07,959
+I saw the radio twice.
+
+721
+00:38:08,592 --> 00:38:12,553
+The engineer fixed the old lighthouse without asking.
+
+722
+00:38:13,082 --> 00:38:16,331
+I lost the spare key before dawn.
+
+723
+00:38:17,224 --> 00:38:20,974
+The engineer heard the last biscuit yesterday.
+
+724
+00:38:21,145 --> 00:38:23,753
+<i>You saw my umbrella again.</i>
+
+725
+00:38:24,608 --> 00:38:27,950
+Run!
+
+726
+00:38:28,561 --> 00:38:31,691
+The captain lost the old lighthouse before dawn.
+
+727
+00:38:32,107 --> 00:38:33,507
+Where are you going?
+
+728
+00:38:33,822 --> 00:38:35,149
+- Why is it so quiet?
+- Look out!
+
+729
+00:38:35,884 --> 00:38:38,157
+Mira lost my umbrella yesterday.
+How long until sunrise?
+
+730
+00:38:38,606 --> 00:38:42,717
+Mira fixed the spare key for no reason.
+
+731
+00:38:43,261 --> 00:38:45,042
+Look out!
+
+732
+00:38:45,264 --> 00:38:49,283
+What?
+
+733
+00:38:50,171 --> 00:38:52,170
+- Who left the door open?
+- Hold on.
+
+734
+00:38:52,533 --> 00:38:55,068
+Where are you going?
+
+735
+00:38:55,676 --> 00:38:58,773
+We heard a cat in the engine room in the fog.
+
+736
+00:38:59,174 --> 00:39:02,441
+The captain followed the north gate yesterday.
+
+737
+00:39:02,746 --> 00:39:05,597
+We heard the old lighthouse again.
+How long until sunrise?
+
+738
+00:39:06,342 --> 00:39:08,391
+They heard the old lighthouse last night.
+Who left the door open?
+
+739
+00:39:08,733 --> 00:39:12,331
+They fixed the map by accident.
+
+740
+00:39:12,706 --> 00:39:16,692
+Look out!
+
+741
+00:39:16,994 --> 00:39:18,739
+Mira painted the last biscuit for no reason.
+
+742
+00:39:19,319 --> 00:39:23,483
+Old Tom lost the last biscuit for no reason.
+
+743
+00:39:24,215 --> 00:39:26,532
+We followed the spare key by accident.
+Who left the door open?
+
+744
+00:39:26,695 --> 00:39:30,489
+I found the spare key by accident.
+
+745
+00:39:30,716 --> 00:39:32,363
+They followed the radio last night.
+Who left the door open?
+
+746
+00:39:32,554 --> 00:39:35,511
+- Who left the door open?
+- Run!
+
+747
+00:39:36,280 --> 00:39:37,817
+Old Tom fixed a cat in the engine room again.
+
+748
+00:39:38,414 --> 00:39:41,565
+They stole the old lighthouse again.
+
+749
+00:39:42,171 --> 00:39:46,165
+Look out!
+
+750
+00:39:47,056 --> 00:39:49,620
+Thank you.
+
+751
+00:39:50,305 --> 00:39:53,531
+The captain opened a cat in the engine room for no reason.
+
+752
+00:39:53,851 --> 00:39:56,735
+We followed the last biscuit last night.
+
+753
+00:39:57,369 --> 00:40:01,531
+Old Tom forgot the north gate again.
+
+754
+00:40:01,644 --> 00:40:05,813
+Mira lost the map in the fog.
+
+755
+00:40:06,461 --> 00:40:08,362
+<i>Mira stole my umbrella without asking.</i>
+
+756
+00:40:09,117 --> 00:40:10,371
+Nobody saw the old lighthouse for no reason.
+
+757
+00:40:10,956 --> 00:40:13,637
+Nobody forgot a cat in the engine room twice.
+
+758
+00:40:14,322 --> 00:40:17,157
+I forgot the radio in the fog.
+
+759
+00:40:17,581 --> 00:40:20,689
+The engineer opened the radio in the fog.
+
+760
+00:40:21,028 --> 00:40:24,357
+Mira painted a cat in the engine room by accident.
+
+761
+00:40:24,539 --> 00:40:27,627
+Nobody found a cat in the engine room by accident.
+How long until sunrise?
+
+762
+00:40:28,512 --> 00:40:31,154
+I followed the last biscuit for no reason.
+
+763
+00:40:31,417 --> 00:40:33,306
+We painted the map without asking.
+Did you check the hold?
+
+764
+00:40:33,639 --> 00:40:36,300
+- Who left the door open?
+- Hold on.
+
+765
+00:40:37,111 --> 00:40:39,041
+Nobody fixed a cat in the engine room last night.
+Why is it so quiet?
+
+766
+00:40:39,582 --> 00:40:41,075
+We found the old lighthouse near the harbor.
+
+767
+00:40:41,317 --> 00:40:44,417
+<i>The captain stole the north gate without asking.</i>
+
+768
+00:40:45,113 --> 00:40:46,748
+I fixed the map twice.
+Can you hear that?
+
+769
+00:40:47,174 --> 00:40:48,918
+<i>Everyone on deck saw my umbrella twice.</i>
+
+770
+00:40:49,584 --> 00:40:51,240
+The captain saw a cat in the engine room in the fog.
+How long until sunrise?
+
+771
+00:40:51,859 --> 00:40:55,486
+The engineer lost a cat in the engine room near the harbor.
+Did you check the hold?
+
+772
+00:40:55,765 --> 00:40:58,376
+They painted my umbrella by accident.
+How long until sunrise?
+
+773
+00:40:58,513 --> 00:40:59,728
+We painted a strange light without asking.
+
+774
+00:41:00,382 --> 00:41:04,113
+Everyone on deck forgot the radio twice.
+
+775
+00:41:04,281 --> 00:41:08,092
+I fixed my umbrella again.
+
+776
+00:41:08,836 --> 00:41:11,995
+We fixed the weather report in the fog.
+
+777
+00:41:12,775 --> 00:41:15,856
+Run!
+
+778
+00:41:16,313 --> 00:41:19,543
+Old Tom forgot the last biscuit without asking.
+
+779
+00:41:19,912 --> 00:41:22,216
+- Who left the door open?
+- Not now.
+
+780
+00:41:22,540 --> 00:41:26,072
+I stole a strange light for no reason.
+Did you check the hold?
+
+781
+00:41:26,738 --> 00:41:29,665
+I stole the last biscuit in the fog.
+
+782
+00:41:30,417 --> 00:41:32,341
+The captain painted the map in the fog.
+
+783
+00:41:32,611 --> 00:41:35,039
+Everyone on deck stole the weather report twice.
+Why is it so quiet?
+
+784
+00:41:35,436 --> 00:41:37,974
+Mira forgot the north gate last night.
+Who left the door open?
+
+785
+00:41:38,280 --> 00:41:41,170
+Old Tom heard the old lighthouse again.
+How long until sunrise?
+
+786
+00:41:41,941 --> 00:41:45,228
+The engineer heard the spare key without asking.
+
+787
+00:41:45,963 --> 00:41:47,912
+Not now.
+
+788
+00:41:48,776 --> 00:41:51,446
+The engineer lost the old lighthouse by accident.
+
+789
+00:41:51,769 --> 00:41:53,814
+Nobody forgot the weather report for no reason.
+Can you hear that?
+
+790
+00:41:54,581 --> 00:41:58,333
+Seriously?
+
+791
+00:41:59,142 --> 00:42:00,908
+I heard the radio by accident.
+
+792
+00:42:01,312 --> 00:42:05,193
+We heard my umbrella yesterday.
+
+793
+00:42:05,334 --> 00:42:08,472
+Hold on.
+
+794
+00:42:08,764 --> 00:42:11,596
+Nobody stole the radio in the fog.
+Why is it so quiet?
+
+795
+00:42:11,777 --> 00:42:13,146
+I forgot the radio in the fog.
+Why is it so quiet?
+
+796
+00:42:13,754 --> 00:42:17,897
+They stole the map near the harbor.
+Who left the door open?
+
+797
+00:42:18,607 --> 00:42:20,731
+Everyone on deck painted the weather report again.
+
+798
+00:42:21,512 --> 00:42:24,260
+We forgot a cat in the engine room yesterday.
+Did you check the hold?
+
+799
+00:42:24,551 --> 00:42:28,178
+Old Tom saw the weather report near the harbor.
+Can you hear that?
+
+800
+00:42:29,074 --> 00:42:32,338
+Thank you.
+
+801
+00:42:32,641 --> 00:42:36,611
+The captain opened the spare key without asking.
+
+802
+00:42:37,333 --> 00:42:38,829
+Old Tom stole the old lighthouse before dawn.
+Why is it so quiet?
+
+803
+00:42:39,436 --> 00:42:41,339
+Look out!
+
+804
+00:42:41,642 --> 00:42:44,386
+You stole my umbrella again.
+Did you check the hold?
+
+805
+00:42:45,024 --> 00:42:48,989
+Mira painted the map before dawn.
+Who left the door open?
+
+806
+00:42:49,139 --> 00:42:50,815
+Nobody forgot the map before dawn.
+Can you hear that?
+
+807
+00:42:51,079 --> 00:42:53,817
+We heard a cat in the engine room twice.
+Who left the door open?
+
+808
+00:42:54,425 --> 00:42:57,749
+The engineer followed the old lighthouse again.
+Did you check the hold?
+
+809
+00:42:57,967 --> 00:43:00,494
+Hold on.
+
+810
+00:43:00,872 --> 00:43:02,562
+The engineer opened a cat in the engine room for no reason.
+
+811
+00:43:02,955 --> 00:43:05,013
+Look out!
+
+812
+00:43:05,241 --> 00:43:09,400
+Old Tom fixed the map for no reason.
+
+813
+00:43:09,597 --> 00:43:11,954
+<i>You lost my umbrella yesterday.</i>
+
+814
+00:43:12,663 --> 00:43:15,699
+I heard my umbrella twice.
+Who left the door open?
+
+815
+00:43:16,375 --> 00:43:18,526
+Everyone on deck found the old lighthouse by accident.
+
+816
+00:43:19,191 --> 00:43:22,174
+Mira saw a cat in the engine room yesterday.
+Did you check the hold?
+
+817
+00:43:22,825 --> 00:43:24,608
+- How long until sunrise?
+- Look out!
+
+818
+00:43:25,466 --> 00:43:29,043
+Everyone on deck painted the last biscuit near the harbor.
+
+819
+00:43:29,645 --> 00:43:32,857
+Mira heard the north gate before dawn.
+
+820
+00:43:33,662 --> 00:43:35,406
+The engineer saw the map again.
+Can you hear that?
+
+821
+00:43:35,801 --> 00:43:39,296
+Mira lost the spare key before dawn.
+Why is it so quiet?
+
+822
+00:43:39,853 --> 00:43:43,869
+<i>You saw the north gate twice.</i>
+
+823
+00:43:44,160 --> 00:43:45,561
+The engineer followed the map in the fog.
+
+824
+00:43:46,285 --> 00:43:50,303
+Nobody saw a strange light near the harbor.
+
+825
+00:43:50,720 --> 00:43:52,071
+Old Tom lost my umbrella last night.
+Did you check the hold?
+
+826
+00:43:52,861 --> 00:43:54,259
+Mira found the radio by accident.
+
+827
+00:43:55,075 --> 00:43:59,060
+Mira found the last biscuit last night.
+Did you check the hold?
+
+828
+00:43:59,382 --> 00:44:01,355
+They painted my umbrella before dawn.
+
+829
+00:44:02,104 --> 00:44:03,982
+You found the spare key again.
+
+830
+00:44:04,399 --> 00:44:08,069
+The engineer painted the spare key near the harbor.
+Who left the door open?
+
+831
+00:44:08,860 --> 00:44:10,910
+Hold on.
+
+832
+00:44:11,562 --> 00:44:15,455
+They found my umbrella before dawn.
+Why is it so quiet?
+
+833
+00:44:16,130 --> 00:44:17,428
+Everyone on deck followed the radio before dawn.
+Can you hear that?
+
+834
+00:44:17,787 --> 00:44:19,480
+Nobody painted the north gate before dawn.
+How long until sunrise?
+
+835
+00:44:19,923 --> 00:44:21,124
+- Did you check the hold?
+- What?
+
+836
+00:44:21,421 --> 00:44:23,364
+<i>The captain followed the map in the fog.</i>
+
+837
+00:44:24,125 --> 00:44:28,039
+The captain lost the last biscuit last night.
+
+838
+00:44:28,737 --> 00:44:31,902
+You lost the weather report twice.
+Did you check the hold?
+
+839
+00:44:32,530 --> 00:44:36,729
+Mira painted the north gate last night.
+
+840
+00:44:36,946 --> 00:44:40,811
+I heard the weather report near the harbor.
+Who left the door open?
+
+841
+00:44:41,005 --> 00:44:42,989
+Seriously?
+
+842
+00:44:43,496 --> 00:44:47,018
+Old Tom fixed a strange light twice.
+How long until sunrise?
+
+843
+00:44:47,352 --> 00:44:50,883
+Nobody followed the spare key before dawn.
+Who left the door open?
+
+844
+00:44:51,298 --> 00:44:54,454
+I opened the old lighthouse near the harbor.
+
+845
+00:44:55,266 --> 00:44:57,063
+We opened the last biscuit last night.
+
+846
+00:44:57,426 --> 00:44:59,958
+- How long until sunrise?
+- Okay, okay.
+
+847
+00:45:00,701 --> 00:45:03,089
+Thank you.
+
+848
+00:45:03,430 --> 00:45:06,383
+- Why is it so quiet?
+- Hold on.
+
+849
+00:45:06,809 --> 00:45:08,137
+<i>Nobody heard the last biscuit again.</i>
+
+850
+00:45:08,933 --> 00:45:12,362
+The captain fixed the old lighthouse yesterday.
+Who left the door open?
+
+851
+00:45:13,150 --> 00:45:16,421
+You lost the radio for no reason.
+
+852
+00:45:17,176 --> 00:45:18,439
+- Who left the door open?
+- Okay, okay.
+
+853
+00:45:19,031 --> 00:45:21,275
+- Did you check the hold?
+- Run!
+
+854
+00:45:21,780 --> 00:45:23,227
+Fine.
+
+855
+00:45:23,726 --> 00:45:25,579
+Everyone on deck found the radio by accident.
+Can you hear that?
+
+856
+00:45:26,352 --> 00:45:28,719
+Where are you going?
+
+857
+00:45:29,169 --> 00:45:31,042
+Everyone on deck opened the north gate by accident.
+
+858
+00:45:31,549 --> 00:45:35,188
+I lost the north gate again.
+
+859
+00:45:35,307 --> 00:45:38,283
+- Did you check the hold?
+- Fine.
+
+860
+00:45:38,738 --> 00:45:40,249
+Thank you.
+
+861
+00:45:40,776 --> 00:45:44,620
+Old Tom fixed the weather report yesterday.
+
+862
+00:45:45,272 --> 00:45:48,588
+Run!
+
+863
+00:45:49,224 --> 00:45:50,751
+They lost a cat in the engine room in the fog.
+
+864
+00:45:50,946 --> 00:45:53,577
+Hold on.
+
+865
+00:45:53,730 --> 00:45:55,208
+Fine.
+
+866
+00:45:56,090 --> 00:45:57,480
+Mira found my umbrella yesterday.
+How long until sunrise?
+
+867
+00:45:57,695 --> 00:46:01,851
+Okay, okay.
+
+868
+00:46:02,589 --> 00:46:05,427
+Old Tom followed a cat in the engine room without asking.
+
+869
+00:46:05,814 --> 00:46:08,832
+Everyone on deck lost the spare key near the harbor.
+Who left the door open?
+
+870
+00:46:09,634 --> 00:46:12,250
+The captain found the radio near the harbor.
+
+871
+00:46:12,856 --> 00:46:14,819
+Nobody stole a strange light without asking.
+
+872
+00:46:15,462 --> 00:46:19,377
+Mira painted the radio without asking.
+
+873
+00:46:20,009 --> 00:46:23,045
+- Why is it so quiet?
+- Okay, okay.
+
+874
+00:46:23,301 --> 00:46:24,540
+Nobody forgot the spare key without asking.
+Why is it so quiet?
+
+875
+00:46:24,972 --> 00:46:27,939
+Old Tom followed the last biscuit last night.
+
+876
+00:46:28,406 --> 00:46:30,347
+Nobody found the spare key twice.
+Did you check the hold?
+
+877
+00:46:30,748 --> 00:46:32,365
+Old Tom stole the map in the fog.
+Why is it so quiet?
+
+878
+00:46:32,664 --> 00:46:34,974
+You stole the map near the harbor.
+Did you check the hold?
+
+879
+00:46:35,370 --> 00:46:37,974
+Mira lost the old lighthouse without asking.
+How long until sunrise?
+
+880
+00:46:38,670 --> 00:46:40,615
+What?
+
+881
+00:46:40,842 --> 00:46:42,680
+Mira painted the map before dawn.
+
+882
+00:46:42,982 --> 00:46:44,450
+The engineer followed the map last night.
+Did you check the hold?
+
+883
+00:46:45,108 --> 00:46:49,269
+Nobody heard the weather report last night.
+How long until sunrise?
+
+884
+00:46:49,383 --> 00:46:51,951
+I opened a strange light last night.
+Did you check the hold?
+
+885
+00:46:52,260 --> 00:46:55,575
+We heard the last biscuit near the harbor.
+Did you check the hold?
+
+886
+00:46:56,038 --> 00:46:59,849
+- Did you check the hold?
+- Not now.
+
+887
+00:47:00,662 --> 00:47:02,816
+Everyone on deck saw the weather report yesterday.
+How long until sunrise?
+
+888
+00:47:03,480 --> 00:47:07,359
+<i>You saw the map before dawn.</i>
+
+889
+00:47:07,538 --> 00:47:08,854
+- Who left the door open?
+- Where are you going?
+
+890
+00:47:09,189 --> 00:47:10,856
+Fine.
+
+891
+00:47:11,414 --> 00:47:14,512
+You fixed the spare key last night.
+Who left the door open?
+
+892
+00:47:15,250 --> 00:47:16,880
+We fixed the last biscuit before dawn.
+Why is it so quiet?
+
+893
+00:47:17,008 --> 00:47:18,450
+The engineer followed my umbrella in the fog.
+
+894
+00:47:18,986 --> 00:47:21,288
+Old Tom saw the weather report before dawn.
+
+895
+00:47:21,490 --> 00:47:23,042
+We lost a strange light without asking.
+Why is it so quiet?
+
+896
+00:47:23,718 --> 00:47:25,448
+Old Tom painted the old lighthouse without asking.
+Can you hear that?
+
+897
+00:47:26,304 --> 00:47:30,102
+Everyone on deck saw my umbrella by accident.
+Why is it so quiet?
+
+898
+00:47:30,508 --> 00:47:34,662
+Not now.
+
+899
+00:47:35,236 --> 00:47:37,496
+I heard the north gate in the fog.
+
+900
+00:47:38,348 --> 00:47:41,884
+Hold on.
+
+901
+00:47:42,728 --> 00:47:44,979
+They followed the last biscuit again.
+
+902
+00:47:45,734 --> 00:47:47,590
+Everyone on deck fixed my umbrella in the fog.
+How long until sunrise?
+
+903
+00:47:47,812 --> 00:47:51,844
+Thank you.
+
+904
+00:47:52,656 --> 00:47:56,666
+We found a strange light without asking.
+Can you hear that?
+
+905
+00:47:57,188 --> 00:47:59,989
+You painted the weather report again.
+Did you check the hold?
+
+906
+00:48:00,714 --> 00:48:03,992
+We found my umbrella twice.
+Did you check the hold?
+
+907
+00:48:04,723 --> 00:48:07,529
+We followed the radio without asking.
+
+908
+00:48:07,937 --> 00:48:11,778
+Everyone on deck forgot the weather report near the harbor.
+Did you check the hold?
+
+909
+00:48:12,265 --> 00:48:13,578
+They heard the map before dawn.
+
+910
+00:48:13,824 --> 00:48:17,181
+Everyone on deck followed the spare key near the harbor.
+
+911
+00:48:17,721 --> 00:48:19,725
+You fixed the spare key twice.
+Why is it so quiet?
+
+912
+00:48:20,159 --> 00:48:21,386
+The engineer heard the spare key last night.
+
+913
+00:48:22,084 --> 00:48:25,098
+What?
+
+914
+00:48:25,384 --> 00:48:28,718
+Hold on.
+
+915
+00:48:29,611 --> 00:48:32,235
+You found the map yesterday.
+Can you hear that?
+
+916
+00:48:32,968 --> 00:48:37,003
+The engineer opened the old lighthouse last night.
+
+917
+00:48:37,194 --> 00:48:39,277
+Mira forgot the spare key before dawn.
+
+918
+00:48:39,580 --> 00:48:41,748
+<i>The engineer fixed the map twice.</i>
+
+919
+00:48:42,408 --> 00:48:43,665
+<i>The engineer stole a cat in the engine room twice.</i>
+
+920
+00:48:44,160 --> 00:48:46,933
+- Can you hear that?
+- What?
+
+921
+00:48:47,191 --> 00:48:49,848
+<i>We painted a strange light in the fog.</i>
+
+922
+00:48:50,084 --> 00:48:53,426
+You stole the map without asking.
+
+923
+00:48:53,640 --> 00:48:55,490
+- Can you hear that?
+- What?
+
+924
+00:48:55,689 --> 00:48:57,249
+Mira fixed the radio for no reason.
+
+925
+00:48:57,989 --> 00:48:59,328
+I followed the spare key by accident.
+Did you check the hold?
+
+926
+00:49:00,078 --> 00:49:04,094
+Seriously?
+
+927
+00:49:04,373 --> 00:49:06,063
+Everyone on deck followed my umbrella in the fog.
+Can you hear that?
+
+928
+00:49:06,809 --> 00:49:08,610
+I heard the weather report again.
+
+929
+00:49:08,930 --> 00:49:11,451
+We forgot the last biscuit by accident.
+
+930
+00:49:12,042 --> 00:49:15,170
+The engineer forgot the old lighthouse before dawn.
+
+931
+00:49:15,712 --> 00:49:17,359
+- Why is it so quiet?
+- Okay, okay.
+
+932
+00:49:17,925 --> 00:49:21,289
+Mira forgot a cat in the engine room by accident.
+
+933
+00:49:21,599 --> 00:49:24,430
+- Did you check the hold?
+- Thank you.
+
+934
+00:49:25,264 --> 00:49:26,498
+Old Tom saw the weather report in the fog.
+
+935
+00:49:26,610 --> 00:49:28,247
+Old Tom fixed the spare key in the fog.
+
+936
+00:49:28,368 --> 00:49:30,233
+Okay, okay.
+
+937
+00:49:30,595 --> 00:49:33,915
+You heard the old lighthouse yesterday.
+How long until sunrise?
+
+938
+00:49:34,809 --> 00:49:36,967
+The engineer followed my umbrella before dawn.
+Who left the door open?
+
+939
+00:49:37,101 --> 00:49:39,314
+The engineer opened the last biscuit again.
+Can you hear that?
+
+940
+00:49:39,613 --> 00:49:43,675
+I lost the weather report without asking.
+
+941
+00:49:44,276 --> 00:49:48,174
+They stole the last biscuit without asking.
+Did you check the hold?
+
+942
+00:49:48,907 --> 00:49:50,471
+<i>I followed the last biscuit by accident.</i>
+
+943
+00:49:51,277 --> 00:49:54,703
+Mira found the weather report by accident.
+
+944
+00:49:55,191 --> 00:49:58,269
+The captain stole the north gate without asking.
+
+945
+00:49:58,437 --> 00:50:00,140
+Thank you.
+
+946
+00:50:00,936 --> 00:50:04,361
+They followed the north gate before dawn.
+
+947
+00:50:04,941 --> 00:50:06,460
+They stole the north gate for no reason.
+
+948
+00:50:07,176 --> 00:50:09,722
+- Did you check the hold?
+- Run!
+
+949
+00:50:09,872 --> 00:50:11,415
+Everyone on deck stole the map without asking.
+
+950
+00:50:11,911 --> 00:50:14,571
+We found the old lighthouse near the harbor.
+
+951
+00:50:15,136 --> 00:50:17,285
+Everyone on deck heard the weather report in the fog.
+
+952
+00:50:18,148 --> 00:50:20,883
+I saw the spare key in the fog.
+
+953
+00:50:20,999 --> 00:50:25,160
+We forgot the north gate before dawn.
+
+954
+00:50:25,564 --> 00:50:26,947
+<i>Nobody painted the last biscuit near the harbor.</i>
+
+955
+00:50:27,606 --> 00:50:29,969
+We opened the north gate without asking.
+
+956
+00:50:30,694 --> 00:50:32,220
+The engineer fixed a strange light twice.
+Why is it so quiet?
+
+957
+00:50:32,778 --> 00:50:34,729
+The engineer followed the radio before dawn.
+
+958
+00:50:35,539 --> 00:50:38,250
+They forgot the old lighthouse twice.
+
+959
+00:50:38,674 --> 00:50:40,184
+Seriously?
+
+960
+00:50:40,814 --> 00:50:43,069
+The engineer opened a cat in the engine room without asking.
+
+961
+00:50:43,176 --> 00:50:44,379
+I saw the spare key yesterday.
+
+962
+00:50:44,616 --> 00:50:46,446
+Old Tom opened the spare key twice.
+
+963
+00:50:46,902 --> 00:50:48,188
+Look out!
+
+964
+00:50:48,833 --> 00:50:52,798
+Okay, okay.
+
+965
+00:50:53,514 --> 00:50:56,676
+Nobody opened the spare key again.
+Did you check the hold?
+
+966
+00:50:57,415 --> 00:51:01,022
+Nobody lost the last biscuit for no reason.
+
+967
+00:51:01,418 --> 00:51:03,254
+Thank you.
+
+968
+00:51:03,664 --> 00:51:07,743
+They heard a cat in the engine room again.
+How long until sunrise?
+
+969
+00:51:08,047 --> 00:51:11,360
+Everyone on deck forgot a cat in the engine room near the harbor.
+Did you check the hold?
+
+970
+00:51:12,226 --> 00:51:13,447
+Mira followed a strange light again.
+
+971
+00:51:14,090 --> 00:51:18,180
+I lost the radio twice.
+
+972
+00:51:18,396 --> 00:51:21,758
+Old Tom forgot a cat in the engine room without asking.
+
+973
+00:51:22,598 --> 00:51:24,892
+We found the weather report without asking.
+Did you check the hold?
+
+974
+00:51:25,696 --> 00:51:27,807
+The captain found the old lighthouse again.
+Did you check the hold?
+
+975
+00:51:28,170 --> 00:51:30,869
+The engineer fixed the radio in the fog.
+Why is it so quiet?
+
+976
+00:51:31,505 --> 00:51:35,057
+Nobody followed my umbrella before dawn.
+How long until sunrise?
+
+977
+00:51:35,850 --> 00:51:38,916
+Okay, okay.
+
+978
+00:51:39,381 --> 00:51:43,043
+Okay, okay.
+
+979
+00:51:43,815 --> 00:51:45,224
+You heard the map without asking.
+
+980
+00:51:46,070 --> 00:51:47,340
+Mira painted a strange light yesterday.
+Who left the door open?
+
+981
+00:51:47,856 --> 00:51:51,760
+The captain forgot a cat in the engine room in the fog.
+
+982
+00:51:52,360 --> 00:51:54,455
+Not now.
+
+983
+00:51:55,169 --> 00:51:58,032
+<i>Mira lost a cat in the engine room near the harbor.</i>
+
+984
+00:51:58,512 --> 00:52:02,671
+I painted my umbrella for no reason.
+
+985
+00:52:03,008 --> 00:52:05,844
+Not now.
+
+986
+00:52:06,649 --> 00:52:10,738
+Not now.
+
+987
+00:52:11,450 --> 00:52:12,662
+We painted the north gate by accident.
+
+988
+00:52:13,155 --> 00:52:15,182
+Hold on.
+
+989
+00:52:15,894 --> 00:52:18,457
+Mira stole the map without asking.
+How long until sunrise?
+
+990
+00:52:18,757 --> 00:52:21,691
+I followed the weather report for no reason.
+Why is it so quiet?
+
+991
+00:52:22,474 --> 00:52:25,990
+<i>You painted my umbrella again.</i>
+
+992
+00:52:26,540 --> 00:52:28,680
+The captain saw the old lighthouse without asking.
+
+993
+00:52:29,375 --> 00:52:31,725
+Nobody stole a cat in the engine room for no reason.
+
+994
+00:52:32,591 --> 00:52:35,310
+Fine.
+
+995
+00:52:35,457 --> 00:52:38,881
+The captain forgot a cat in the engine room without asking.
+
+996
+00:52:39,572 --> 00:52:42,478
+The captain heard the map before dawn.
+
+997
+00:52:42,728 --> 00:52:45,338
+I heard the spare key before dawn.
+How long until sunrise?
+
+998
+00:52:46,209 --> 00:52:47,919
+Run!
+
+999
+00:52:48,774 --> 00:52:51,312
+I lost the radio by accident.
+Who left the door open?
+
+1000
+00:52:52,136 --> 00:52:56,107
+Nobody found the old lighthouse last night.
+Why is it so quiet?
+
+1001
+00:52:56,546 --> 00:52:58,132
+<i>The captain opened a strange light again.</i>
+
+1002
+00:52:58,765 --> 00:53:02,584
+The captain saw the spare key by accident.
+Did you check the hold?
+
+1003
+00:53:03,214 --> 00:53:05,812
+Hold on.
+
+1004
+00:53:06,500 --> 00:53:10,230
+Mira heard a cat in the engine room in the fog.
+Who left the door open?
+
+1005
+00:53:10,894 --> 00:53:14,986
+Everyone on deck fixed the map twice.
+How long until sunrise?
+
+1006
+00:53:15,140 --> 00:53:18,087
+The engineer found the weather report for no reason.
+
+1007
+00:53:18,681 --> 00:53:21,750
+Okay, okay.
+
+1008
+00:53:22,388 --> 00:53:25,958
+We lost the spare key near the harbor.
+
+1009
+00:53:26,283 --> 00:53:29,061
+Nobody opened the radio near the harbor.
+
+1010
+00:53:29,402 --> 00:53:31,265
+Nobody fixed the radio before dawn.
+
+1011
+00:53:31,609 --> 00:53:35,207
+I fixed the weather report before dawn.
+Who left the door open?
+
+1012
+00:53:35,707 --> 00:53:38,785
+Run!
+
+1013
+00:53:39,060 --> 00:53:41,002
+Everyone on deck followed a strange light for no reason.
+Can you hear that?
+
+1014
+00:53:41,412 --> 00:53:45,492
+Mira followed the north gate by accident.
+Why is it so quiet?
+
+1015
+00:53:46,388 --> 00:53:50,232
+You heard the old lighthouse last night.
+
+1016
+00:53:50,995 --> 00:53:53,869
+They forgot the radio in the fog.
+
+1017
+00:53:54,517 --> 00:53:56,903
+We found the north gate in the fog.
+Can you hear that?
+
+1018
+00:53:57,732 --> 00:53:59,019
+Hold on.
+
+1019
+00:53:59,785 --> 00:54:02,341
+Old Tom forgot the spare key again.
+
+1020
+00:54:03,003 --> 00:54:07,050
+Seriously?
+
+1021
+00:54:07,424 --> 00:54:10,174
+The captain followed the map yesterday.
+
+1022
+00:54:10,728 --> 00:54:12,334
+Where are you going?
+
+1023
+00:54:12,966 --> 00:54:15,429
+Nobody opened my umbrella by accident.
+Can you hear that?
+
+1024
+00:54:16,220 --> 00:54:18,414
+Old Tom heard my umbrella twice.
+How long until sunrise?
+
+1025
+00:54:18,832 --> 00:54:21,588
+Everyone on deck fixed the map for no reason.
+
+1026
+00:54:22,280 --> 00:54:25,532
+You opened a cat in the engine room yesterday.
+Did you check the hold?
+
+1027
+00:54:26,219 --> 00:54:30,068
+Nobody painted the old lighthouse twice.
+
+1028
+00:54:30,785 --> 00:54:34,506
+They heard the spare key for no reason.
+Can you hear that?
+
+1029
+00:54:34,821 --> 00:54:38,269
+We saw the spare key last night.
+Can you hear that?
+
+1030
+00:54:38,783 --> 00:54:42,617
+<i>Nobody forgot the old lighthouse for no reason.</i>
+
+1031
+00:54:43,121 --> 00:54:47,040
+- Who left the door open?
+- What?
+
+1032
+00:54:47,508 --> 00:54:50,985
+We stole the last biscuit for no reason.
+Who left the door open?
+
+1033
+00:54:51,295 --> 00:54:54,862
+Old Tom opened the weather report again.
+
+1034
+00:54:55,531 --> 00:54:58,779
+I painted a cat in the engine room twice.
+Can you hear that?
+
+1035
+00:54:59,080 --> 00:55:03,228
+Fine.
+
+1036
+00:55:03,916 --> 00:55:06,057
+Mira opened the weather report yesterday.
+Why is it so quiet?
+
+1037
+00:55:06,828 --> 00:55:08,549
+We stole a cat in the engine room again.
+
+1038
+00:55:09,168 --> 00:55:11,063
+We opened a strange light without asking.
+
+1039
+00:55:11,231 --> 00:55:14,175
+Thank you.
+
+1040
+00:55:14,536 --> 00:55:17,786
+- How long until sunrise?
+- Hold on.
+
+1041
+00:55:18,519 --> 00:55:22,339
+Mira opened the old lighthouse for no reason.
+Why is it so quiet?
+
+1042
+00:55:22,628 --> 00:55:26,048
+You followed the north gate before dawn.
+
+1043
+00:55:26,273 --> 00:55:28,189
+Old Tom painted a cat in the engine room before dawn.
+
+1044
+00:55:28,714 --> 00:55:31,991
+Okay, okay.
+
+1045
+00:55:32,823 --> 00:55:35,194
+They lost the radio without asking.
+
+1046
+00:55:35,307 --> 00:55:36,581
+The captain followed the radio in the fog.
+Why is it so quiet?
+
+1047
+00:55:37,395 --> 00:55:41,312
+They lost the radio twice.
+How long until sunrise?
+
+1048
+00:55:41,471 --> 00:55:45,371
+Look out!
+
+1049
+00:55:46,028 --> 00:55:50,141
+Old Tom painted the old lighthouse twice.
+How long until sunrise?
+
+1050
+00:55:50,455 --> 00:55:53,685
+Everyone on deck lost my umbrella last night.
+
+1051
+00:55:54,469 --> 00:55:58,344
+The captain saw the radio twice.
+
+1052
+00:55:58,736 --> 00:56:00,493
+You saw the spare key yesterday.
+
+1053
+00:56:01,308 --> 00:56:05,184
+- Who left the door open?
+- Thank you.
+
+1054
+00:56:05,398 --> 00:56:09,271
+You heard the weather report in the fog.
+
+1055
+00:56:09,771 --> 00:56:13,323
+The captain found the north gate last night.
+
+1056
+00:56:14,166 --> 00:56:17,800
+Old Tom stole the spare key without asking.
+Can you hear that?
+
+1057
+00:56:18,321 --> 00:56:20,849
+- How long until sunrise?
+- Not now.
+
+1058
+00:56:21,180 --> 00:56:22,398
+Where are you going?
+
+1059
+00:56:22,721 --> 00:56:25,500
+They forgot the spare key in the fog.
+Can you hear that?
+
+1060
+00:56:25,632 --> 00:56:28,077
+Look out!
+
+1061
+00:56:28,656 --> 00:56:31,729
+Everyone on deck forgot my umbrella for no reason.
+Can you hear that?
+
+1062
+00:56:32,420 --> 00:56:33,848
+Seriously?
+
+1063
+00:56:34,506 --> 00:56:38,261
+The engineer fixed the last biscuit before dawn.
+Why is it so quiet?
+
+1064
+00:56:38,420 --> 00:56:42,351
+Old Tom saw my umbrella without asking.
+
+1065
+00:56:42,534 --> 00:56:45,120
+Old Tom painted a cat in the engine room in the fog.
+Can you hear that?
+
+1066
+00:56:45,501 --> 00:56:49,365
+The engineer painted the north gate before dawn.
+How long until sunrise?
+
+1067
+00:56:50,018 --> 00:56:53,101
+They painted a strange light yesterday.
+
+1068
+00:56:53,399 --> 00:56:57,343
+Everyone on deck painted the map for no reason.
+
+1069
+00:56:57,576 --> 00:56:59,623
+We lost a strange light near the harbor.
+
+1070
+00:57:00,359 --> 00:57:04,215
+Everyone on deck stole the spare key last night.
+
+1071
+00:57:04,979 --> 00:57:06,975
+The captain lost the north gate last night.
+
+1072
+00:57:07,828 --> 00:57:09,273
+- Can you hear that?
+- Okay, okay.
+
+1073
+00:57:10,060 --> 00:57:13,439
+They followed the weather report before dawn.
+How long until sunrise?
+
+1074
+00:57:13,621 --> 00:57:17,038
+You fixed the weather report by accident.
+
+1075
+00:57:17,398 --> 00:57:20,858
+<i>The captain found the north gate by accident.</i>
+
+1076
+00:57:21,118 --> 00:57:23,818
+You saw the north gate last night.
+
+1077
+00:57:24,069 --> 00:57:26,585
+- Who left the door open?
+- Seriously?
+
+1078
+00:57:27,358 --> 00:57:31,496
+I heard the weather report by accident.
+Why is it so quiet?
+
+1079
+00:57:31,761 --> 00:57:33,927
+I painted the north gate twice.
+
+1080
+00:57:34,248 --> 00:57:38,261
+Mira stole a cat in the engine room twice.
+
+1081
+00:57:39,033 --> 00:57:42,226
+You stole a cat in the engine room by accident.
+
+1082
+00:57:42,475 --> 00:57:43,847
+- Did you check the hold?
+- Look out!
+
+1083
+00:57:44,216 --> 00:57:47,000
+You heard the last biscuit for no reason.
+Why is it so quiet?
+
+1084
+00:57:47,115 --> 00:57:50,922
+Everyone on deck painted the old lighthouse yesterday.
+
+1085
+00:57:51,281 --> 00:57:55,199
+Look out!
+
+1086
+00:57:55,364 --> 00:57:58,305
+They found my umbrella before dawn.
+Did you check the hold?
+
+1087
+00:57:58,475 --> 00:58:00,828
+Everyone on deck painted the map again.
+
+1088
+00:58:00,933 --> 00:58:03,156
+We stole the map by accident.
+
+1089
+00:58:03,307 --> 00:58:06,454
+Old Tom found the north gate without asking.
+Can you hear that?
+
+1090
+00:58:06,947 --> 00:58:10,106
+- How long until sunrise?
+- Not now.
+
+1091
+00:58:10,597 --> 00:58:14,407
+The engineer stole the last biscuit for no reason.
+
+1092
+00:58:14,566 --> 00:58:16,415
+The engineer fixed a cat in the engine room in the fog.
+Who left the door open?
+
+1093
+00:58:16,825 --> 00:58:19,003
+Hold on.
+
+1094
+00:58:19,217 --> 00:58:22,577
+You heard the map last night.
+
+1095
+00:58:22,677 --> 00:58:26,675
+You opened the last biscuit without asking.
+
+1096
+00:58:26,979 --> 00:58:29,531
+Okay, okay.
+
+1097
+00:58:29,737 --> 00:58:32,687
+The engineer followed the old lighthouse again.
+
+1098
+00:58:32,977 --> 00:58:36,219
+Nobody found the map before dawn.
+
+1099
+00:58:36,444 --> 00:58:39,539
+Nobody heard the north gate again.
+
+1100
+00:58:39,772 --> 00:58:43,381
+I painted a strange light for no reason.
+Did you check the hold?
+
+1101
+00:58:44,114 --> 00:58:45,860
+You opened the old lighthouse without asking.
+
+1102
+00:58:46,730 --> 00:58:48,069
+The engineer opened a strange light without asking.
+Why is it so quiet?
+
+1103
+00:58:48,282 --> 00:58:50,165
+The engineer forgot the spare key twice.
+Can you hear that?
+
+1104
+00:58:50,635 --> 00:58:52,183
+The captain heard the old lighthouse before dawn.
+
+1105
+00:58:53,033 --> 00:58:54,447
+Old Tom fixed a cat in the engine room again.
+
+1106
+00:58:54,880 --> 00:58:56,440
+You found the spare key before dawn.
+
+1107
+00:58:57,211 --> 00:58:59,029
+<i>Old Tom found the radio twice.</i>
+
+1108
+00:58:59,379 --> 00:59:02,931
+Run!
+
+1109
+00:59:03,545 --> 00:59:07,397
+Everyone on deck followed the weather report in the fog.
+Who left the door open?
+
+1110
+00:59:07,759 --> 00:59:09,625
+<i>Old Tom forgot the spare key in the fog.</i>
+
+1111
+00:59:09,732 --> 00:59:12,018
+We painted the map last night.
+Did you check the hold?
+
+1112
+00:59:12,904 --> 00:59:15,814
+<i>Old Tom opened a strange light by accident.</i>
+
+1113
+00:59:16,381 --> 00:59:17,930
+The captain heard a strange light by accident.
+
+1114
+00:59:18,642 --> 00:59:21,903
+Old Tom found the last biscuit for no reason.
+Who left the door open?
+
+1115
+00:59:22,334 --> 00:59:24,120
+You lost a cat in the engine room for no reason.
+
+1116
+00:59:24,232 --> 00:59:26,446
+I heard the map for no reason.
+Did you check the hold?
+
+1117
+00:59:26,757 --> 00:59:29,196
+Old Tom saw the north gate in the fog.
+
+1118
+00:59:29,667 --> 00:59:33,646
+I stole the north gate again.
+
+1119
+00:59:34,286 --> 00:59:38,283
+You fixed the radio last night.
+
+1120
+00:59:39,166 --> 00:59:40,681
+Nobody painted the north gate without asking.
+How long until sunrise?
+
+1121
+00:59:40,831 --> 00:59:44,945
+The captain lost my umbrella by accident.
+Who left the door open?
+
+1122
+00:59:45,331 --> 00:59:47,850
+<i>The captain heard the radio by accident.</i>
+
+1123
+00:59:48,572 --> 00:59:52,664
+Everyone on deck followed the weather report by accident.
+Did you check the hold?
+
+1124
+00:59:53,363 --> 00:59:54,869
+We fixed the last biscuit in the fog.
+
+1125
+00:59:55,654 --> 00:59:58,617
+Old Tom followed a strange light before dawn.
+Did you check the hold?
+
+1126
+00:59:59,154 --> 01:00:00,936
+<i>You found my umbrella for no reason.</i>
+
+1127
+01:00:01,078 --> 01:00:04,582
+Mira fixed the old lighthouse last night.
+
+1128
+01:00:04,684 --> 01:00:06,284
+Run!
+
+1129
+01:00:06,404 --> 01:00:09,452
+What?
+
+1130
+01:00:09,644 --> 01:00:12,039
+Nobody forgot the weather report by accident.
+
+1131
+01:00:12,452 --> 01:00:14,054
+The captain followed the old lighthouse without asking.
+Can you hear that?
+
+1132
+01:00:14,565 --> 01:00:17,306
+<i>You opened the map again.</i>
+
+1133
+01:00:17,916 --> 01:00:20,386
+Everyone on deck heard the weather report last night.
+Who left the door open?
+
+1134
+01:00:21,110 --> 01:00:25,226
+Nobody heard the last biscuit without asking.
+Did you check the hold?
+
+1135
+01:00:25,396 --> 01:00:29,153
+Mira stole the last biscuit without asking.
+
+1136
+01:00:29,504 --> 01:00:32,989
+We opened the spare key before dawn.
+How long until sunrise?
+
+1137
+01:00:33,401 --> 01:00:35,026
+- Did you check the hold?
+- Hold on.
+
+1138
+01:00:35,677 --> 01:00:37,286
+Everyone on deck lost a cat in the engine room yesterday.
+Why is it so quiet?
+
+1139
+01:00:37,625 --> 01:00:40,787
+The captain forgot the spare key for no reason.
+Why is it so quiet?
+
+1140
+01:00:41,298 --> 01:00:44,135
+Run!
+
+1141
+01:00:45,033 --> 01:00:48,611
+Old Tom forgot a strange light before dawn.
+
+1142
+01:00:48,890 --> 01:00:51,758
+You stole my umbrella again.
+
+1143
+01:00:52,378 --> 01:00:54,846
+Nobody forgot the spare key in the fog.
+Why is it so quiet?
+
+1144
+01:00:55,214 --> 01:00:57,405
+- How long until sunrise?
+- Not now.
+
+1145
+01:00:57,741 --> 01:01:00,358
+Nobody lost the weather report in the fog.
+
+1146
+01:01:01,237 --> 01:01:02,592
+We opened the map last night.
+
+1147
+01:01:02,702 --> 01:01:06,538
+Where are you going?
+
+1148
+01:01:07,357 --> 01:01:10,745
+Okay, okay.
+
+1149
+01:01:11,465 --> 01:01:14,153
+Run!
+
+1150
+01:01:14,319 --> 01:01:18,149
+- Can you hear that?
+- Hold on.
+
+1151
+01:01:18,432 --> 01:01:20,384
+Nobody heard the old lighthouse before dawn.
+Did you check the hold?
+
+1152
+01:01:20,913 --> 01:01:25,024
+Old Tom opened my umbrella yesterday.
+
+1153
+01:01:25,799 --> 01:01:29,141
+The engineer found the weather report twice.
+Why is it so quiet?
+
+1154
+01:01:29,595 --> 01:01:32,845
+The engineer lost the spare key yesterday.
+
+1155
+01:01:33,611 --> 01:01:35,189
+Old Tom followed the last biscuit in the fog.
+
+1156
+01:01:35,744 --> 01:01:39,819
+The engineer saw a strange light before dawn.
+How long until sunrise?
+
+1157
+01:01:40,294 --> 01:01:41,507
+Mira followed my umbrella in the fog.
+
+1158
+01:01:41,623 --> 01:01:45,159
+I stole the weather report last night.
+Did you check the hold?
+
+1159
+01:01:45,619 --> 01:01:47,791
+What?
+
+1160
+01:01:48,284 --> 01:01:50,830
+Nobody found a cat in the engine room in the fog.
+Who left the door open?
+
+1161
+01:01:51,174 --> 01:01:54,246
+Hold on.
+
+1162
+01:01:54,832 --> 01:01:57,418
+Mira saw a strange light yesterday.
+
+1163
+01:01:57,860 --> 01:02:00,887
+- Can you hear that?
+- Run!
+
+1164
+01:02:01,436 --> 01:02:03,357
+What?
+
+1165
+01:02:04,110 --> 01:02:07,424
+Mira found the north gate without asking.
+
+1166
+01:02:07,990 --> 01:02:09,368
+Old Tom lost the map by accident.
+
+1167
+01:02:09,601 --> 01:02:11,395
+- How long until sunrise?
+- Look out!
+
+1168
+01:02:12,062 --> 01:02:13,455
+They forgot the radio yesterday.
+Can you hear that?
+
+1169
+01:02:14,285 --> 01:02:15,555
+I forgot the radio near the harbor.
+
+1170
+01:02:16,093 --> 01:02:20,183
+<i>The engineer heard the radio twice.</i>
+
+1171
+01:02:20,864 --> 01:02:24,115
+The captain lost the spare key before dawn.
+
+1172
+01:02:24,711 --> 01:02:26,985
+- Did you check the hold?
+- Run!
+
+1173
+01:02:27,152 --> 01:02:29,120
+The engineer forgot a cat in the engine room before dawn.
+Why is it so quiet?
+
+1174
+01:02:29,498 --> 01:02:33,124
+I fixed the old lighthouse before dawn.
+
+1175
+01:02:33,621 --> 01:02:35,836
+The captain stole the last biscuit without asking.
+
+1176
+01:02:35,956 --> 01:02:39,531
+Thank you.
+
+1177
+01:02:40,116 --> 01:02:43,674
+- How long until sunrise?
+- Hold on.
+
+1178
+01:02:44,392 --> 01:02:48,325
+I stole the north gate near the harbor.
+
+1179
+01:02:48,554 --> 01:02:49,959
+<i>Old Tom heard the map last night.</i>
+
+1180
+01:02:50,711 --> 01:02:52,800
+I heard the map for no reason.
+Why is it so quiet?
+
+1181
+01:02:52,945 --> 01:02:55,536
+Everyone on deck heard my umbrella by accident.
+
+1182
+01:02:55,860 --> 01:02:57,372
+I followed the map near the harbor.
+
+1183
+01:02:58,193 --> 01:03:01,695
+Where are you going?
+
+1184
+01:03:02,525 --> 01:03:04,627
+Nobody heard the map yesterday.
+How long until sunrise?
+
+1185
+01:03:04,728 --> 01:03:06,007
+The captain found the map near the harbor.
+
+1186
+01:03:06,484 --> 01:03:08,303
+Old Tom opened the weather report by accident.
+
+1187
+01:03:08,689 --> 01:03:12,233
+They stole a strange light again.
+Did you check the hold?
+
+1188
+01:03:12,892 --> 01:03:16,863
+- How long until sunrise?
+- Run!
+
+1189
+01:03:17,278 --> 01:03:18,687
+Hold on.
+
+1190
+01:03:19,497 --> 01:03:22,722
+I heard the north gate yesterday.
+
+1191
+01:03:23,298 --> 01:03:26,359
+Nobody heard the map yesterday.
+
+1192
+01:03:26,735 --> 01:03:30,043
+Everyone on deck found the spare key without asking.
+
+1193
+01:03:30,342 --> 01:03:34,488
+The captain opened a strange light near the harbor.
+
+1194
+01:03:35,103 --> 01:03:38,141
+Mira followed the map by accident.
+Did you check the hold?
+
+1195
+01:03:38,526 --> 01:03:40,416
+Everyone on deck stole the weather report again.
+
+1196
+01:03:40,980 --> 01:03:44,591
+<i>The captain opened my umbrella for no reason.</i>
+
+1197
+01:03:44,874 --> 01:03:48,103
+The engineer stole the weather report by accident.
+
+1198
+01:03:48,494 --> 01:03:52,561
+The engineer found my umbrella for no reason.
+Can you hear that?
+
+1199
+01:03:52,929 --> 01:03:55,553
+I stole the radio last night.
+
+1200
+01:03:56,395 --> 01:03:59,410
+The engineer saw the north gate for no reason.
+Who left the door open?
+
+1201
+01:03:59,570 --> 01:04:00,977
+- Who left the door open?
+- Seriously?
+
+1202
+01:04:01,744 --> 01:04:05,199
+Hold on.
+
+1203
+01:04:05,515 --> 01:04:07,293
+- Did you check the hold?
+- Hold on.
+
+1204
+01:04:08,021 --> 01:04:10,380
+Nobody saw my umbrella for no reason.
+
+1205
+01:04:10,721 --> 01:04:13,600
+Old Tom opened a cat in the engine room near the harbor.
+
+1206
+01:04:13,749 --> 01:04:16,675
+We heard the weather report near the harbor.
+
+1207
+01:04:17,208 --> 01:04:18,475
+Okay, okay.
+
+1208
+01:04:18,942 --> 01:04:23,009
+Look out!
+
+1209
+01:04:23,210 --> 01:04:26,239
+What?
+
+1210
+01:04:27,108 --> 01:04:28,402
+You stole a strange light for no reason.
+Did you check the hold?
+
+1211
+01:04:28,688 --> 01:04:32,547
+Look out!
+
+1212
+01:04:33,063 --> 01:04:35,917
+I opened the old lighthouse yesterday.
+
+1213
+01:04:36,107 --> 01:04:40,113
+<i>Everyone on deck fixed the north gate yesterday.</i>
+
+1214
+01:04:40,288 --> 01:04:42,657
+I forgot the radio twice.
+
+1215
+01:04:42,973 --> 01:04:46,481
+They forgot a cat in the engine room twice.
+
+1216
+01:04:46,933 --> 01:04:49,336
+You painted a cat in the engine room in the fog.
+
+1217
+01:04:49,508 --> 01:04:52,336
+The captain followed a cat in the engine room without asking.
+How long until sunrise?
+
+1218
+01:04:52,944 --> 01:04:56,565
+The engineer stole the old lighthouse before dawn.
+
+1219
+01:04:57,072 --> 01:04:58,552
+- How long until sunrise?
+- Okay, okay.
+
+1220
+01:04:58,852 --> 01:05:00,203
+- Did you check the hold?
+- Where are you going?
+
+1221
+01:05:00,321 --> 01:05:03,522
+Everyone on deck painted a strange light last night.
+Who left the door open?
+
+1222
+01:05:04,266 --> 01:05:07,685
+Nobody lost the weather report before dawn.
+Did you check the hold?
+
+1223
+01:05:08,501 --> 01:05:10,981
+They stole the spare key near the harbor.
+How long until sunrise?
+
+1224
+01:05:11,295 --> 01:05:14,448
+Everyone on deck lost the weather report near the harbor.
+Can you hear that?
+
+1225
+01:05:15,273 --> 01:05:16,646
+We opened the weather report before dawn.
+Can you hear that?
+
+1226
+01:05:16,916 --> 01:05:20,302
+- How long until sunrise?
+- Fine.
+
+1227
+01:05:20,478 --> 01:05:22,814
+We heard the radio again.
+Can you hear that?
+
+1228
+01:05:23,652 --> 01:05:25,552
+Mira heard the weather report before dawn.
+
+1229
+01:05:26,440 --> 01:05:28,752
+- Who left the door open?
+- Thank you.
+
+1230
+01:05:29,258 --> 01:05:32,275
+<i>You heard the old lighthouse before dawn.</i>
+
+1231
+01:05:33,088 --> 01:05:35,122
+We forgot a cat in the engine room twice.
+
+1232
+01:05:35,597 --> 01:05:39,413
+Old Tom saw the old lighthouse again.
+
+1233
+01:05:39,610 --> 01:05:43,131
+Old Tom found a cat in the engine room again.
+
+1234
+01:05:43,638 --> 01:05:46,012
+Everyone on deck opened my umbrella last night.
+
+1235
+01:05:46,581 --> 01:05:48,108
+Thank you.
+
+1236
+01:05:48,528 --> 01:05:51,386
+You saw the old lighthouse before dawn.
+Why is it so quiet?
+
+1237
+01:05:52,076 --> 01:05:55,929
+Everyone on deck saw the map last night.
+Who left the door open?
+
+1238
+01:05:56,570 --> 01:05:58,531
+You painted the radio for no reason.
+Did you check the hold?
+
+1239
+01:05:59,005 --> 01:06:00,723
+We forgot a cat in the engine room in the fog.
+How long until sunrise?
+
+1240
+01:06:01,008 --> 01:06:04,766
+Mira saw the spare key yesterday.
+How long until sunrise?
+
+1241
+01:06:04,901 --> 01:06:08,040
+<i>The captain painted the north gate by accident.</i>
+
+1242
+01:06:08,925 --> 01:06:10,601
+The captain heard the weather report by accident.
+
+1243
+01:06:10,949 --> 01:06:14,503
+<i>We found my umbrella last night.</i>
+
+1244
+01:06:14,757 --> 01:06:18,108
+The engineer followed the weather report without asking.
+Who left the door open?
+
+1245
+01:06:18,415 --> 01:06:19,718
+Nobody lost the weather report yesterday.
+Who left the door open?
+
+1246
+01:06:20,074 --> 01:06:21,742
+- Can you hear that?
+- Seriously?
+
+1247
+01:06:22,484 --> 01:06:26,385
+The captain heard the last biscuit without asking.
+
+1248
+01:06:26,724 --> 01:06:28,746
+The captain forgot my umbrella yesterday.
+
+1249
+01:06:29,331 --> 01:06:32,106
+Old Tom stole the last biscuit twice.
+
+1250
+01:06:32,582 --> 01:06:34,864
+- How long until sunrise?
+- Seriously?
+
+1251
+01:06:35,097 --> 01:06:37,877
+The engineer opened the weather report again.
+
+1252
+01:06:38,480 --> 01:06:39,939
+The captain lost the map without asking.
+Can you hear that?
+
+1253
+01:06:40,574 --> 01:06:43,741
+We followed my umbrella by accident.
+
+1254
+01:06:43,912 --> 01:06:45,405
+<i>Old Tom painted the old lighthouse twice.</i>
+
+1255
+01:06:46,116 --> 01:06:47,644
+The captain found my umbrella for no reason.
+Did you check the hold?
+
+1256
+01:06:48,074 --> 01:06:49,510
+<i>I stole a strange light by accident.</i>
+
+1257
+01:06:50,010 --> 01:06:52,667
+Old Tom heard the weather report for no reason.
+
+1258
+01:06:52,940 --> 01:06:55,686
+Mira followed the old lighthouse last night.
+Did you check the hold?
+
+1259
+01:06:56,229 --> 01:06:57,676
+Look out!
+
+1260
+01:06:58,129 --> 01:07:00,582
+Fine.
+
+1261
+01:07:01,029 --> 01:07:04,019
+Old Tom followed the old lighthouse again.
+
+1262
+01:07:04,213 --> 01:07:06,379
+The engineer painted a cat in the engine room for no reason.
+
+1263
+01:07:06,668 --> 01:07:10,255
+You saw my umbrella without asking.
+Did you check the hold?
+
+1264
+01:07:10,557 --> 01:07:13,895
+<i>Old Tom painted my umbrella before dawn.</i>
+
+1265
+01:07:14,735 --> 01:07:18,890
+Mira opened the last biscuit last night.
+How long until sunrise?
+
+1266
+01:07:19,445 --> 01:07:20,649
+Old Tom followed the north gate twice.
+
+1267
+01:07:21,450 --> 01:07:23,434
+Mira lost the spare key without asking.
+
+1268
+01:07:23,778 --> 01:07:26,325
+Old Tom saw the old lighthouse by accident.
+How long until sunrise?
+
+1269
+01:07:26,484 --> 01:07:30,104
+I painted the north gate before dawn.
+
+1270
+01:07:30,380 --> 01:07:32,149
+Hold on.
+
+1271
+01:07:32,323 --> 01:07:33,924
+Old Tom painted the north gate without asking.
+Who left the door open?
+
+1272
+01:07:34,336 --> 01:07:36,421
+The engineer heard a cat in the engine room before dawn.
+
+1273
+01:07:37,074 --> 01:07:38,785
+Mira saw the weather report without asking.
+
+1274
+01:07:39,462 --> 01:07:42,730
+- How long until sunrise?
+- Okay, okay.
+
+1275
+01:07:43,457 --> 01:07:47,140
+Nobody lost my umbrella without asking.
+
+1276
+01:07:47,790 --> 01:07:49,975
+They heard my umbrella for no reason.
+Can you hear that?
+
+1277
+01:07:50,445 --> 01:07:54,384
+- Did you check the hold?
+- Seriously?
+
+1278
+01:07:55,101 --> 01:07:58,435
+- Can you hear that?
+- Look out!
+
+1279
+01:07:58,835 --> 01:08:01,016
+<i>Old Tom opened a strange light yesterday.</i>
+
+1280
+01:08:01,690 --> 01:08:04,512
+I found the weather report again.
+
+1281
+01:08:05,105 --> 01:08:06,876
+- Can you hear that?
+- Run!
+
+1282
+01:08:07,197 --> 01:08:10,997
+Old Tom forgot the last biscuit again.
+Why is it so quiet?
+
+1283
+01:08:11,811 --> 01:08:14,516
+Old Tom followed the map before dawn.
+Did you check the hold?
+
+1284
+01:08:15,273 --> 01:08:17,303
+<i>Everyone on deck heard my umbrella again.</i>
+
+1285
+01:08:17,911 --> 01:08:21,851
+Nobody lost a strange light last night.
+How long until sunrise?
+
+1286
+01:08:22,661 --> 01:08:26,448
+Where are you going?
+
+1287
+01:08:27,102 --> 01:08:30,654
+You forgot the north gate near the harbor.
+Who left the door open?
+
+1288
+01:08:31,029 --> 01:08:34,303
+- Can you hear that?
+- Thank you.
+
+1289
+01:08:34,433 --> 01:08:36,882
+They found my umbrella yesterday.
+
+1290
+01:08:37,084 --> 01:08:40,994
+Okay, okay.
+
+1291
+01:08:41,661 --> 01:08:43,877
+- Can you hear that?
+- Not now.
+
+1292
+01:08:44,235 --> 01:08:46,699
+- Why is it so quiet?
+- Run!
+
+1293
+01:08:46,947 --> 01:08:49,712
+Everyone on deck fixed the weather report without asking.
+Why is it so quiet?
+
+1294
+01:08:50,339 --> 01:08:53,986
+You stole a cat in the engine room by accident.
+
+1295
+01:08:54,098 --> 01:08:55,354
+<i>We heard the radio twice.</i>
+
+1296
+01:08:55,465 --> 01:08:58,080
+Nobody painted the spare key yesterday.
+Did you check the hold?
+
+1297
+01:08:58,888 --> 01:09:00,848
+Everyone on deck heard the north gate yesterday.
+Who left the door open?
+
+1298
+01:09:01,712 --> 01:09:03,410
+They found a cat in the engine room near the harbor.
+Did you check the hold?
+
+1299
+01:09:03,899 --> 01:09:07,284
+Thank you.
+
+1300
+01:09:07,667 --> 01:09:11,043
+Hold on.
+
+1301
+01:09:11,449 --> 01:09:14,806
+We painted my umbrella last night.
+
+1302
+01:09:14,940 --> 01:09:16,581
+I forgot a strange light twice.
+
+1303
+01:09:17,215 --> 01:09:19,079
+Okay, okay.
+
+1304
+01:09:19,731 --> 01:09:21,923
+Nobody opened the radio for no reason.
+
+1305
+01:09:22,543 --> 01:09:25,132
+We saw a cat in the engine room before dawn.
+
+1306
+01:09:25,281 --> 01:09:27,362
+Nobody painted my umbrella without asking.
+How long until sunrise?
+
+1307
+01:09:28,257 --> 01:09:29,535
+The engineer fixed the weather report again.
+Why is it so quiet?
+
+1308
+01:09:30,385 --> 01:09:33,495
+Nobody fixed a cat in the engine room for no reason.
+Can you hear that?
+
+1309
+01:09:33,731 --> 01:09:36,788
+The captain stole the north gate by accident.
+Can you hear that?
+
+1310
+01:09:37,627 --> 01:09:39,249
+Mira followed a strange light yesterday.
+
+1311
+01:09:39,365 --> 01:09:42,419
+We found my umbrella before dawn.
+Did you check the hold?
+
+1312
+01:09:42,838 --> 01:09:44,675
+Everyone on deck heard the old lighthouse by accident.
+Why is it so quiet?
+
+1313
+01:09:45,203 --> 01:09:48,993
+<i>They stole the last biscuit in the fog.</i>
+
+1314
+01:09:49,163 --> 01:09:53,208
+Everyone on deck fixed my umbrella twice.
+
+1315
+01:09:53,337 --> 01:09:54,918
+We followed a cat in the engine room for no reason.
+Did you check the hold?
+
+1316
+01:09:55,453 --> 01:09:57,845
+Nobody found the spare key again.
+
+1317
+01:09:58,072 --> 01:10:00,036
+The engineer heard the last biscuit before dawn.
+Why is it so quiet?
+
+1318
+01:10:00,184 --> 01:10:02,748
+The engineer lost the spare key before dawn.
+Can you hear that?
+
+1319
+01:10:03,289 --> 01:10:07,471
+Seriously?
+
+1320
+01:10:08,264 --> 01:10:10,990
+You lost the last biscuit again.
+Did you check the hold?
+
+1321
+01:10:11,396 --> 01:10:15,411
+Old Tom lost the old lighthouse without asking.
+
+1322
+01:10:16,203 --> 01:10:20,056
+They found the weather report last night.
+
+1323
+01:10:20,304 --> 01:10:21,819
+Look out!
+
+1324
+01:10:22,098 --> 01:10:23,355
+You painted a strange light without asking.
+Who left the door open?
+
+1325
+01:10:24,184 --> 01:10:27,044
+Mira painted the old lighthouse near the harbor.
+Did you check the hold?
+
+1326
+01:10:27,207 --> 01:10:30,412
+We saw the old lighthouse last night.
+Can you hear that?
+
+1327
+01:10:31,099 --> 01:10:35,116
+I lost the map in the fog.
+How long until sunrise?
+
+1328
+01:10:35,604 --> 01:10:39,141
+Okay, okay.
+
+1329
+01:10:39,641 --> 01:10:41,197
+Everyone on deck opened my umbrella before dawn.
+
+1330
+01:10:41,595 --> 01:10:44,228
+You found the map again.
+Can you hear that?
+
+1331
+01:10:44,694 --> 01:10:45,901
+Where are you going?
+
+1332
+01:10:46,590 --> 01:10:49,659
+We painted a strange light yesterday.
+How long until sunrise?
+
+1333
+01:10:49,811 --> 01:10:53,237
+We heard the map in the fog.
+
+1334
+01:10:53,862 --> 01:10:55,164
+The captain saw the spare key without asking.
+
+1335
+01:10:55,979 --> 01:10:58,722
+Everyone on deck stole a cat in the engine room twice.
+
+1336
+01:10:59,134 --> 01:11:02,210
+They painted the map before dawn.
+Can you hear that?
+
+1337
+01:11:02,464 --> 01:11:05,654
+They painted the last biscuit near the harbor.
+
+1338
+01:11:06,038 --> 01:11:08,161
+Old Tom lost a strange light by accident.
+How long until sunrise?
+
+1339
+01:11:09,060 --> 01:11:11,614
+Nobody lost the map in the fog.
+
+1340
+01:11:11,757 --> 01:11:13,873
+Nobody fixed the north gate for no reason.
+Why is it so quiet?
+
+1341
+01:11:14,088 --> 01:11:16,788
+You stole a cat in the engine room for no reason.
+How long until sunrise?
+
+1342
+01:11:17,157 --> 01:11:18,550
+Everyone on deck painted the map yesterday.
+
+1343
+01:11:19,032 --> 01:11:20,465
+The captain followed the map by accident.
+
+1344
+01:11:21,064 --> 01:11:23,227
+We fixed the spare key twice.
+
+1345
+01:11:23,508 --> 01:11:25,503
+We painted the north gate yesterday.
+
+1346
+01:11:25,627 --> 01:11:29,021
+Hold on.
+
+1347
+01:11:29,156 --> 01:11:32,363
+- Who left the door open?
+- What?
+
+1348
+01:11:32,667 --> 01:11:35,481
+The engineer fixed the last biscuit last night.
+
+1349
+01:11:35,794 --> 01:11:37,795
+- Can you hear that?
+- Where are you going?
+
+1350
+01:11:38,187 --> 01:11:40,349
+They stole the spare key by accident.
+
+1351
+01:11:40,672 --> 01:11:43,294
+You lost the last biscuit in the fog.
+
+1352
+01:11:43,500 --> 01:11:45,346
+Not now.
+
+1353
+01:11:45,666 --> 01:11:47,227
+Not now.
+
+1354
+01:11:48,077 --> 01:11:51,070
+- Why is it so quiet?
+- Look out!
+
+1355
+01:11:51,822 --> 01:11:54,708
+<i>The captain forgot a cat in the engine room by accident.</i>
+
+1356
+01:11:55,153 --> 01:11:57,251
+Mira stole the weather report without asking.
+
+1357
+01:11:57,942 --> 01:12:00,585
+Run!
+
+1358
+01:12:00,916 --> 01:12:04,000
+The captain found a cat in the engine room near the harbor.
+Did you check the hold?
+
+1359
+01:12:04,765 --> 01:12:08,525
+We opened the map near the harbor.
+How long until sunrise?
+
+1360
+01:12:08,676 --> 01:12:10,943
+<i>I stole the weather report yesterday.</i>
+
+1361
+01:12:11,750 --> 01:12:15,507
+<i>Old Tom heard a strange light again.</i>
+
+1362
+01:12:15,766 --> 01:12:19,039
+- Why is it so quiet?
+- What?
+
+1363
+01:12:19,379 --> 01:12:22,027
+They painted the old lighthouse twice.
+
+1364
+01:12:22,549 --> 01:12:25,782
+- Why is it so quiet?
+- Thank you.
+
+1365
+01:12:26,493 --> 01:12:27,929
+Mira saw a cat in the engine room in the fog.
+
+1366
+01:12:28,088 --> 01:12:31,222
+What?
+
+1367
+01:12:32,006 --> 01:12:35,551
+Old Tom followed my umbrella yesterday.
+
+1368
+01:12:36,375 --> 01:12:40,286
+<i>Everyone on deck stole the last biscuit for no reason.</i>
+
+1369
+01:12:41,144 --> 01:12:43,683
+Mira lost the spare key again.
+
+1370
+01:12:44,127 --> 01:12:46,240
+We heard my umbrella last night.
+
+1371
+01:12:47,125 --> 01:12:50,267
+We forgot the old lighthouse yesterday.
+
+1372
+01:12:50,660 --> 01:12:53,990
+- How long until sunrise?
+- What?
+
+1373
+01:12:54,485 --> 01:12:55,861
+<i>We opened the north gate in the fog.</i>
+
+1374
+01:12:56,311 --> 01:12:58,077
+Where are you going?
+
+1375
+01:12:58,644 --> 01:13:02,357
+The captain painted the map by accident.
+Who left the door open?
+
+1376
+01:13:03,108 --> 01:13:04,455
+Not now.
+
+1377
+01:13:04,850 --> 01:13:06,748
+You found the north gate last night.
+
+1378
+01:13:07,025 --> 01:13:09,133
+They painted my umbrella twice.
+Can you hear that?
+
+1379
+01:13:09,917 --> 01:13:12,378
+Mira heard the map near the harbor.
+
+1380
+01:13:13,183 --> 01:13:14,973
+I stole the old lighthouse without asking.
+
+1381
+01:13:15,645 --> 01:13:18,911
+Nobody painted the last biscuit by accident.
+
+1382
+01:13:19,455 --> 01:13:22,069
+Nobody followed a strange light for no reason.
+
+1383
+01:13:22,821 --> 01:13:26,175
+<i>I opened the last biscuit in the fog.</i>
+
+1384
+01:13:26,938 --> 01:13:30,505
+Mira forgot the last biscuit without asking.
+Did you check the hold?
+
+1385
+01:13:30,925 --> 01:13:32,271
+They found the weather report without asking.
+
+1386
+01:13:33,036 --> 01:13:36,905
+The captain forgot the map without asking.
+
+1387
+01:13:37,711 --> 01:13:40,287
+I heard the weather report by accident.
+
+1388
+01:13:40,449 --> 01:13:43,221
+The engineer lost the radio for no reason.
+How long until sunrise?
+
+1389
+01:13:43,655 --> 01:13:45,459
+I fixed the radio again.
+Who left the door open?
+
+1390
+01:13:46,257 --> 01:13:48,019
+We opened my umbrella twice.
+Who left the door open?
+
+1391
+01:13:48,606 --> 01:13:52,451
+Where are you going?
+
+1392
+01:13:52,888 --> 01:13:56,624
+Run!
+
+1393
+01:13:56,846 --> 01:13:59,996
+I opened the last biscuit without asking.
+
+1394
+01:14:00,520 --> 01:14:03,458
+Hold on.
+
+1395
+01:14:04,314 --> 01:14:06,484
+I fixed the radio yesterday.
+Can you hear that?
+
+1396
+01:14:06,957 --> 01:14:08,554
+Everyone on deck forgot the radio last night.
+Why is it so quiet?
+
+1397
+01:14:08,668 --> 01:14:12,213
+Mira stole a strange light twice.
+How long until sunrise?
+
+1398
+01:14:12,892 --> 01:14:14,572
+- Did you check the hold?
+- Hold on.
+
+1399
+01:14:15,273 --> 01:14:18,240
+They found the north gate near the harbor.
+Can you hear that?
+
+1400
+01:14:18,739 --> 01:14:20,977
+<i>Mira found the map before dawn.</i>
+
+1401
+01:14:21,499 --> 01:14:24,119
+Nobody painted a cat in the engine room by accident.
+
+1402
+01:14:24,783 --> 01:14:26,733
+They fixed the north gate for no reason.
+
+1403
+01:14:26,852 --> 01:14:29,288
+- Why is it so quiet?
+- Seriously?
+
+1404
+01:14:29,755 --> 01:14:33,918
+You painted the spare key before dawn.
+Why is it so quiet?
+
+1405
+01:14:34,480 --> 01:14:37,207
+Hold on.
+
+1406
+01:14:37,935 --> 01:14:40,504
+What?
+
+1407
+01:14:41,365 --> 01:14:44,016
+- Did you check the hold?
+- Look out!
+
+1408
+01:14:44,406 --> 01:14:47,141
+- Why is it so quiet?
+- Where are you going?
+
+1409
+01:14:47,242 --> 01:14:48,653
+Nobody fixed a strange light yesterday.
+Who left the door open?
+
+1410
+01:14:49,183 --> 01:14:52,353
+You followed a cat in the engine room yesterday.
+How long until sunrise?
+
+1411
+01:14:52,769 --> 01:14:55,462
+Where are you going?
+
+1412
+01:14:56,173 --> 01:14:58,550
+Old Tom lost a strange light near the harbor.
+
+1413
+01:14:58,823 --> 01:15:00,151
+I opened the last biscuit without asking.
+Can you hear that?
+
+1414
+01:15:00,795 --> 01:15:02,437
+Fine.
+
+1415
+01:15:03,311 --> 01:15:06,206
+I opened a cat in the engine room in the fog.
+Why is it so quiet?
+
+1416
+01:15:06,459 --> 01:15:08,434
+The captain fixed a cat in the engine room twice.
+Can you hear that?
+
+1417
+01:15:08,612 --> 01:15:11,647
+Where are you going?
+
+1418
+01:15:12,409 --> 01:15:14,075
+Old Tom stole a strange light yesterday.
+
+1419
+01:15:14,208 --> 01:15:18,051
+The captain stole the old lighthouse in the fog.
+
+1420
+01:15:18,663 --> 01:15:20,118
+<i>They saw my umbrella without asking.</i>
+
+1421
+01:15:20,313 --> 01:15:24,002
+You heard a cat in the engine room twice.
+
+1422
+01:15:24,393 --> 01:15:28,561
+Nobody lost the radio by accident.
+Can you hear that?
+
+1423
+01:15:29,259 --> 01:15:31,749
+They saw the weather report again.
+
+1424
+01:15:32,097 --> 01:15:34,382
+Okay, okay.
+
+1425
+01:15:34,905 --> 01:15:38,755
+<i>We saw my umbrella yesterday.</i>
+
+1426
+01:15:39,542 --> 01:15:42,646
+Look out!
+
+1427
+01:15:43,491 --> 01:15:46,503
+We heard the spare key again.
+
+1428
+01:15:47,199 --> 01:15:50,788
+They forgot the last biscuit again.
+Why is it so quiet?
+
+1429
+01:15:50,948 --> 01:15:54,332
+I followed the map near the harbor.
+
+1430
+01:15:54,477 --> 01:15:56,051
+The engineer found the last biscuit near the harbor.
+
+1431
+01:15:56,478 --> 01:15:59,927
+The engineer lost my umbrella before dawn.
+
+1432
+01:16:00,583 --> 01:16:03,638
+- Can you hear that?
+- Seriously?
+
+1433
+01:16:03,790 --> 01:16:06,847
+Mira fixed the weather report last night.
+Who left the door open?
+
+1434
+01:16:07,265 --> 01:16:10,641
+Mira fixed the weather report near the harbor.
+
+1435
+01:16:10,934 --> 01:16:14,465
+Old Tom saw the weather report yesterday.
+How long until sunrise?
+
+1436
+01:16:15,114 --> 01:16:17,231
+We lost the old lighthouse for no reason.
+
+1437
+01:16:17,785 --> 01:16:21,945
+Old Tom forgot the radio twice.
+Can you hear that?
+
+1438
+01:16:22,605 --> 01:16:24,722
+- Can you hear that?
+- Hold on.
+
+1439
+01:16:25,600 --> 01:16:28,343
+Nobody painted the spare key twice.
+
+1440
+01:16:28,700 --> 01:16:31,716
+You found the map again.
+
+1441
+01:16:31,831 --> 01:16:35,039
+Mira fixed a cat in the engine room yesterday.
+
+1442
+01:16:35,450 --> 01:16:38,493
+Everyone on deck opened the radio without asking.
+
+1443
+01:16:39,083 --> 01:16:41,380
+I opened my umbrella yesterday.
+Did you check the hold?
+
+1444
+01:16:41,805 --> 01:16:44,616
+Not now.
+
+1445
+01:16:45,138 --> 01:16:48,165
+<i>The engineer saw the north gate again.</i>
+
+1446
+01:16:48,882 --> 01:16:52,261
+- Can you hear that?
+- Where are you going?
+
+1447
+01:16:52,627 --> 01:16:55,866
+Hold on.
+
+1448
+01:16:56,006 --> 01:16:59,378
+Where are you going?
+
+1449
+01:16:59,610 --> 01:17:03,290
+I fixed the map without asking.
+
+1450
+01:17:03,469 --> 01:17:05,738
+Hold on.
+
+1451
+01:17:06,150 --> 01:17:08,029
+Everyone on deck lost the weather report without asking.
+
+1452
+01:17:08,348 --> 01:17:11,107
+Old Tom forgot the spare key last night.
+How long until sunrise?
+
+1453
+01:17:11,716 --> 01:17:15,481
+Okay, okay.
+
+1454
+01:17:16,011 --> 01:17:19,981
+Old Tom fixed the spare key in the fog.
+
+1455
+01:17:20,690 --> 01:17:23,349
+The engineer heard the north gate before dawn.
+
+1456
+01:17:24,209 --> 01:17:26,504
+Fine.
+
+1457
+01:17:27,194 --> 01:17:28,670
+I saw the weather report before dawn.
+
+1458
+01:17:29,071 --> 01:17:32,944
+- Can you hear that?
+- Hold on.
+
+1459
+01:17:33,549 --> 01:17:36,785
+<i>Everyone on deck followed the map by accident.</i>
+
+1460
+01:17:37,637 --> 01:17:39,572
+The engineer saw the north gate by accident.
+Why is it so quiet?
+
+1461
+01:17:39,796 --> 01:17:42,765
+The captain found a strange light last night.
+
+1462
+01:17:42,956 --> 01:17:45,309
+They followed the last biscuit before dawn.
+Who left the door open?
+
+1463
+01:17:45,652 --> 01:17:49,566
+- Did you check the hold?
+- Seriously?
+
+1464
+01:17:49,675 --> 01:17:52,752
+You fixed the last biscuit yesterday.
+
+1465
+01:17:53,642 --> 01:17:56,698
+Not now.
+
+1466
+01:17:57,518 --> 01:17:59,358
+- Why is it so quiet?
+- Where are you going?
+
+1467
+01:17:59,843 --> 01:18:01,220
+They forgot the spare key yesterday.
+
+1468
+01:18:01,604 --> 01:18:03,104
+The engineer fixed the radio near the harbor.
+How long until sunrise?
+
+1469
+01:18:03,895 --> 01:18:06,600
+Nobody fixed my umbrella before dawn.
+How long until sunrise?
+
+1470
+01:18:06,711 --> 01:18:08,615
+<i>I forgot my umbrella near the harbor.</i>
+
+1471
+01:18:09,394 --> 01:18:12,010
+The engineer followed the old lighthouse in the fog.
+
+1472
+01:18:12,648 --> 01:18:14,937
+Everyone on deck stole the north gate last night.
+
+1473
+01:18:15,061 --> 01:18:17,904
+We opened the north gate without asking.
+
+1474
+01:18:18,405 --> 01:18:20,452
+We forgot the last biscuit by accident.
+Who left the door open?
+
+1475
+01:18:20,710 --> 01:18:23,884
+Thank you.
+
+1476
+01:18:24,380 --> 01:18:27,743
+Nobody followed the north gate before dawn.
+
+1477
+01:18:28,328 --> 01:18:31,018
+Nobody followed the old lighthouse in the fog.
+
+1478
+01:18:31,386 --> 01:18:34,195
+The captain heard a cat in the engine room without asking.
+
+1479
+01:18:34,981 --> 01:18:36,818
+- Why is it so quiet?
+- What?
+
+1480
+01:18:37,295 --> 01:18:40,749
+I opened the weather report without asking.
+
+1481
+01:18:41,077 --> 01:18:42,953
+I heard the last biscuit without asking.
+Did you check the hold?
+
+1482
+01:18:43,068 --> 01:18:46,565
+Look out!
+
+1483
+01:18:46,857 --> 01:18:49,238
+They lost the map without asking.
+Did you check the hold?
+
+1484
+01:18:49,913 --> 01:18:51,620
+Run!
+
+1485
+01:18:52,439 --> 01:18:56,272
+The engineer forgot the map near the harbor.
+How long until sunrise?
+
+1486
+01:18:56,646 --> 01:19:00,462
+You heard the map without asking.
+Why is it so quiet?
+
+1487
+01:19:00,766 --> 01:19:02,727
+They painted a strange light for no reason.
+
+1488
+01:19:03,484 --> 01:19:06,229
+Nobody followed the map again.
+
+1489
+01:19:07,097 --> 01:19:10,594
+- Did you check the hold?
+- Fine.
+
+1490
+01:19:10,841 --> 01:19:14,714
+Mira fixed the map without asking.
+Why is it so quiet?
+
+1491
+01:19:15,138 --> 01:19:16,466
+- Can you hear that?
+- Okay, okay.
+
+1492
+01:19:16,734 --> 01:19:18,687
+Seriously?
+
+1493
+01:19:19,462 --> 01:19:21,638
+Nobody stole my umbrella without asking.
+Why is it so quiet?
+
+1494
+01:19:22,136 --> 01:19:24,979
+Where are you going?
+
+1495
+01:19:25,873 --> 01:19:28,640
+Nobody found a strange light without asking.
+
+1496
+01:19:29,139 --> 01:19:33,073
+- Why is it so quiet?
+- Fine.
+
+1497
+01:19:33,587 --> 01:19:37,760
+They lost the radio twice.
+
+1498
+01:19:38,295 --> 01:19:42,074
+Old Tom stole a cat in the engine room before dawn.
+
+1499
+01:19:42,435 --> 01:19:45,079
+Run!
+
+1500
+01:19:45,635 --> 01:19:48,716
+Where are you going?
+
+1501
+01:19:49,475 --> 01:19:53,430
+Mira stole the weather report before dawn.
+
+1502
+01:19:54,317 --> 01:19:58,123
+Okay, okay.
+
+1503
+01:19:58,926 --> 01:20:00,639
+They found the old lighthouse last night.
+Why is it so quiet?
+
+1504
+01:20:01,423 --> 01:20:04,341
+You stole a strange light again.
+
+1505
+01:20:04,614 --> 01:20:07,613
+They stole a strange light yesterday.
+Can you hear that?
+
+1506
+01:20:08,415 --> 01:20:10,900
+- Who left the door open?
+- What?
+
+1507
+01:20:11,578 --> 01:20:13,238
+Everyone on deck stole the weather report again.
+
+1508
+01:20:13,357 --> 01:20:15,896
+<i>Nobody opened the weather report again.</i>
+
+1509
+01:20:16,122 --> 01:20:18,115
+I opened the old lighthouse without asking.
+Can you hear that?
+
+1510
+01:20:18,957 --> 01:20:21,814
+- Can you hear that?
+- Okay, okay.
+
+1511
+01:20:22,164 --> 01:20:23,404
+The engineer painted my umbrella before dawn.
+
+1512
+01:20:24,073 --> 01:20:28,242
+What?
+
+1513
+01:20:28,472 --> 01:20:32,625
+I forgot a cat in the engine room by accident.
+Did you check the hold?
+
+1514
+01:20:33,005 --> 01:20:34,413
+Where are you going?
+
+1515
+01:20:35,227 --> 01:20:38,979
+The engineer lost the weather report before dawn.
+
+1516
+01:20:39,179 --> 01:20:41,382
+I fixed the last biscuit by accident.
+How long until sunrise?
+
+1517
+01:20:41,482 --> 01:20:44,635
+They opened the spare key for no reason.
+
+1518
+01:20:44,881 --> 01:20:47,802
+Nobody saw a cat in the engine room in the fog.
+
+1519
+01:20:48,277 --> 01:20:49,901
+Where are you going?
+
+1520
+01:20:50,688 --> 01:20:53,454
+You found the north gate last night.
+Can you hear that?
+
+1521
+01:20:53,717 --> 01:20:56,964
+The engineer heard the spare key twice.
+Who left the door open?
+
+1522
+01:20:57,633 --> 01:21:00,239
+We forgot the radio before dawn.
+Did you check the hold?
+
+1523
+01:21:00,564 --> 01:21:03,782
+The engineer heard a strange light last night.
+
+1524
+01:21:04,553 --> 01:21:07,479
+Nobody followed a cat in the engine room last night.
+Can you hear that?
+
+1525
+01:21:07,891 --> 01:21:10,492
+Hold on.
+
+1526
+01:21:11,364 --> 01:21:13,116
+They opened the old lighthouse in the fog.
+
+1527
+01:21:13,974 --> 01:21:17,510
+I painted a cat in the engine room near the harbor.
+Why is it so quiet?
+
+1528
+01:21:17,829 --> 01:21:21,036
+Hold on.
+
+1529
+01:21:21,868 --> 01:21:25,323
+The captain found my umbrella for no reason.
+Why is it so quiet?
+
+1530
+01:21:25,572 --> 01:21:28,939
+Old Tom opened the last biscuit near the harbor.
+Why is it so quiet?
+
+1531
+01:21:29,636 --> 01:21:33,422
+- How long until sunrise?
+- Look out!
+
+1532
+01:21:34,027 --> 01:21:35,712
+- Can you hear that?
+- Run!
+
+1533
+01:21:35,878 --> 01:21:38,357
+We found a strange light last night.
+
+1534
+01:21:38,782 --> 01:21:41,199
+The engineer opened the north gate near the harbor.
+
+1535
+01:21:41,456 --> 01:21:45,218
+They forgot my umbrella in the fog.
+
+1536
+01:21:45,322 --> 01:21:46,596
+- Who left the door open?
+- Okay, okay.
+
+1537
+01:21:47,462 --> 01:21:49,029
+What?
+
+1538
+01:21:49,643 --> 01:21:51,656
+Run!
+
+1539
+01:21:52,333 --> 01:21:54,404
+The engineer lost the map last night.
+Why is it so quiet?
+
+1540
+01:21:54,917 --> 01:21:58,426
+We painted a cat in the engine room before dawn.
+
+1541
+01:21:58,758 --> 01:22:02,373
+The engineer lost the old lighthouse in the fog.
+Did you check the hold?
+
+1542
+01:22:02,797 --> 01:22:06,130
+<i>Everyone on deck painted the weather report for no reason.</i>
+
+1543
+01:22:06,898 --> 01:22:09,481
+They followed my umbrella in the fog.
+How long until sunrise?
+
+1544
+01:22:10,055 --> 01:22:13,388
+<i>You followed a cat in the engine room again.</i>
+
+1545
+01:22:13,881 --> 01:22:15,210
+Mira opened the weather report for no reason.
+Who left the door open?
+
+1546
+01:22:15,961 --> 01:22:19,205
+The captain stole a cat in the engine room again.
+
+1547
+01:22:20,002 --> 01:22:23,576
+Mira fixed my umbrella in the fog.
+Why is it so quiet?
+
+1548
+01:22:24,372 --> 01:22:26,486
+They fixed a strange light before dawn.
+Can you hear that?
+
+1549
+01:22:26,823 --> 01:22:28,726
+Old Tom followed the last biscuit again.
+Did you check the hold?
+
+1550
+01:22:29,321 --> 01:22:32,835
+Mira followed a strange light by accident.
+Can you hear that?
+
+1551
+01:22:33,673 --> 01:22:35,258
+Old Tom opened the weather report again.
+
+1552
+01:22:36,008 --> 01:22:37,684
+Old Tom saw my umbrella twice.
+Did you check the hold?
+
+1553
+01:22:38,000 --> 01:22:40,498
+They forgot the map yesterday.
+
+1554
+01:22:41,144 --> 01:22:42,952
+We lost the radio yesterday.
+Did you check the hold?
+
+1555
+01:22:43,431 --> 01:22:46,313
+We lost the map again.
+Why is it so quiet?
+
+1556
+01:22:46,490 --> 01:22:49,822
+- Can you hear that?
+- Hold on.
+
+1557
+01:22:50,493 --> 01:22:52,436
+Everyone on deck painted the weather report before dawn.
+
+1558
+01:22:52,630 --> 01:22:55,805
+Thank you.
+
+1559
+01:22:56,696 --> 01:23:00,717
+Nobody fixed the north gate yesterday.
+
+1560
+01:23:01,401 --> 01:23:03,062
+Not now.
+
+1561
+01:23:03,778 --> 01:23:07,942
+- Why is it so quiet?
+- Run!
+
+1562
+01:23:08,684 --> 01:23:11,466
+We saw the map near the harbor.
+Did you check the hold?
+
+1563
+01:23:11,996 --> 01:23:14,392
+Everyone on deck saw the spare key yesterday.
+Why is it so quiet?
+
+1564
+01:23:14,779 --> 01:23:17,928
+You saw the spare key without asking.
+Why is it so quiet?
+
+1565
+01:23:18,789 --> 01:23:20,322
+<i>The engineer lost the map yesterday.</i>
+
+1566
+01:23:21,119 --> 01:23:23,360
+You lost my umbrella yesterday.
+Why is it so quiet?
+
+1567
+01:23:23,651 --> 01:23:24,987
+- Why is it so quiet?
+- Thank you.
+
+1568
+01:23:25,461 --> 01:23:28,002
+Everyone on deck followed the map again.
+
+1569
+01:23:28,742 --> 01:23:29,997
+The engineer found my umbrella in the fog.
+
+1570
+01:23:30,214 --> 01:23:32,735
+The engineer lost the weather report yesterday.
+Why is it so quiet?
+
+1571
+01:23:33,082 --> 01:23:36,204
+Nobody heard the map again.
+Why is it so quiet?
+
+1572
+01:23:36,392 --> 01:23:38,019
+Mira fixed the radio twice.
+Can you hear that?
+
+1573
+01:23:38,755 --> 01:23:40,710
+<i>I opened my umbrella yesterday.</i>
+
+1574
+01:23:40,953 --> 01:23:44,190
+Mira opened the radio before dawn.
+
+1575
+01:23:44,719 --> 01:23:48,314
+You stole the north gate by accident.
+
+1576
+01:23:48,489 --> 01:23:50,626
+You lost the weather report for no reason.
+
+1577
+01:23:50,907 --> 01:23:54,048
+- Why is it so quiet?
+- Where are you going?
+
+1578
+01:23:54,193 --> 01:23:56,103
+Not now.
+
+1579
+01:23:56,523 --> 01:23:59,984
+Fine.
+
+1580
+01:24:00,192 --> 01:24:01,900
+Okay, okay.
+
+1581
+01:24:02,687 --> 01:24:04,523
+<i>Everyone on deck opened the last biscuit before dawn.</i>
+
+1582
+01:24:04,672 --> 01:24:08,357
+Hold on.
+
+1583
+01:24:09,076 --> 01:24:12,309
+Seriously?
+
+1584
+01:24:12,756 --> 01:24:16,638
+Look out!
+
+1585
+01:24:16,744 --> 01:24:19,060
+We followed the last biscuit by accident.
+
+1586
+01:24:19,674 --> 01:24:23,306
+Nobody followed the north gate for no reason.
+
+1587
+01:24:24,202 --> 01:24:27,451
+Everyone on deck stole the spare key last night.
+
+1588
+01:24:28,233 --> 01:24:31,373
+I stole the radio in the fog.
+
+1589
+01:24:31,857 --> 01:24:35,491
+Okay, okay.
+
+1590
+01:24:35,633 --> 01:24:39,209
+Mira found the old lighthouse near the harbor.
+
+1591
+01:24:39,621 --> 01:24:43,628
+Run!
+
+1592
+01:24:44,046 --> 01:24:46,973
+The captain followed the north gate near the harbor.
+
+1593
+01:24:47,402 --> 01:24:48,655
+Run!
+
+1594
+01:24:48,909 --> 01:24:51,197
+<i>Mira opened the north gate before dawn.</i>
+
+1595
+01:24:52,017 --> 01:24:54,874
+Where are you going?
+
+1596
+01:24:55,659 --> 01:24:58,970
+The engineer painted the weather report last night.
+
+1597
+01:24:59,531 --> 01:25:02,879
+Where are you going?
+
+1598
+01:25:03,061 --> 01:25:05,887
+Everyone on deck stole the old lighthouse near the harbor.
+
+1599
+01:25:06,272 --> 01:25:08,984
+<i>The captain followed the radio by accident.</i>
+
+1600
+01:25:09,285 --> 01:25:11,761
+The engineer forgot a cat in the engine room last night.
+Did you check the hold?
+
+1601
+01:25:11,955 --> 01:25:14,444
+We lost a cat in the engine room by accident.
+
+1602
+01:25:15,164 --> 01:25:17,213
+We heard the map for no reason.
+Did you check the hold?
+
+1603
+01:25:17,650 --> 01:25:20,607
+<i>The engineer followed the last biscuit for no reason.</i>
+
+1604
+01:25:20,731 --> 01:25:22,819
+Mira stole the map last night.
+
+1605
+01:25:23,608 --> 01:25:24,896
+Everyone on deck saw a strange light for no reason.
+Can you hear that?
+
+1606
+01:25:25,631 --> 01:25:27,584
+Fine.
+
+1607
+01:25:28,316 --> 01:25:30,515
+Old Tom fixed a strange light by accident.
+
+1608
+01:25:31,030 --> 01:25:32,277
+Nobody opened the north gate without asking.
+Why is it so quiet?
+
+1609
+01:25:32,920 --> 01:25:35,095
+They lost my umbrella yesterday.
+
+1610
+01:25:35,835 --> 01:25:38,320
+Hold on.
+
+1611
+01:25:39,025 --> 01:25:42,762
+Old Tom lost a strange light for no reason.
+Did you check the hold?
+
+1612
+01:25:42,925 --> 01:25:44,231
+Not now.
+
+1613
+01:25:44,925 --> 01:25:48,936
+We painted the radio without asking.
+
+1614
+01:25:49,327 --> 01:25:52,107
+- Why is it so quiet?
+- Thank you.
+
+1615
+01:25:52,880 --> 01:25:54,780
+I stole the map without asking.
+
+1616
+01:25:55,004 --> 01:25:57,725
+Seriously?
+
+1617
+01:25:58,212 --> 01:26:02,054
+Okay, okay.
+
+1618
+01:26:02,397 --> 01:26:05,708
+<i>Old Tom painted the map before dawn.</i>
+
+1619
+01:26:06,513 --> 01:26:10,551
+Everyone on deck found a strange light near the harbor.
+
+1620
+01:26:10,968 --> 01:26:12,825
+Mira forgot a strange light before dawn.
+
+1621
+01:26:13,217 --> 01:26:17,074
+The captain forgot the last biscuit twice.
+
+1622
+01:26:17,883 --> 01:26:19,359
+Everyone on deck forgot the map without asking.
+How long until sunrise?
+
+1623
+01:26:19,579 --> 01:26:21,229
+We forgot the map last night.
+
+1624
+01:26:21,393 --> 01:26:23,861
+- Can you hear that?
+- Okay, okay.
+
+1625
+01:26:24,083 --> 01:26:25,744
+Fine.
+
+1626
+01:26:26,345 --> 01:26:29,701
+Nobody lost a strange light by accident.
+
+1627
+01:26:30,599 --> 01:26:33,921
+- Can you hear that?
+- Not now.
+
+1628
+01:26:34,082 --> 01:26:37,000
+Look out!
+
+1629
+01:26:37,776 --> 01:26:41,181
+We stole the map in the fog.
+
+1630
+01:26:41,945 --> 01:26:43,225
+Not now.
+
+1631
+01:26:43,984 --> 01:26:47,418
+Old Tom fixed the radio before dawn.
+
+1632
+01:26:48,169 --> 01:26:51,064
+You fixed a strange light last night.
+
+1633
+01:26:51,219 --> 01:26:53,961
+Old Tom opened the map in the fog.
+
+1634
+01:26:54,646 --> 01:26:58,633
+<i>We saw the spare key for no reason.</i>
+
+1635
+01:26:59,071 --> 01:27:01,456
+- Can you hear that?
+- Fine.
+
+1636
+01:27:02,317 --> 01:27:03,689
+Everyone on deck found the old lighthouse by accident.
+
+1637
+01:27:04,206 --> 01:27:05,464
+- How long until sunrise?
+- Look out!
+
+1638
+01:27:05,991 --> 01:27:07,736
+I fixed my umbrella near the harbor.
+
+1639
+01:27:08,433 --> 01:27:12,024
+You saw the map by accident.
+Why is it so quiet?
+
+1640
+01:27:12,559 --> 01:27:15,687
+They painted the map near the harbor.
+
+1641
+01:27:16,055 --> 01:27:18,389
+Mira saw the spare key by accident.
+
+1642
+01:27:18,870 --> 01:27:20,919
+<i>They saw my umbrella before dawn.</i>
+
+1643
+01:27:21,029 --> 01:27:22,341
+The captain forgot the weather report again.
+
+1644
+01:27:23,196 --> 01:27:25,278
+- Why is it so quiet?
+- Hold on.
+
+1645
+01:27:25,423 --> 01:27:26,969
+They followed my umbrella last night.
+
+1646
+01:27:27,820 --> 01:27:29,782
+Where are you going?
+
+1647
+01:27:30,185 --> 01:27:31,857
+The captain lost a strange light last night.
+
+1648
+01:27:32,405 --> 01:27:35,790
+Everyone on deck fixed the north gate last night.
+How long until sunrise?
+
+1649
+01:27:36,094 --> 01:27:38,074
+Hold on.
+
+1650
+01:27:38,416 --> 01:27:42,377
+- Who left the door open?
+- Okay, okay.
+
+1651
+01:27:42,655 --> 01:27:44,178
+Nobody painted the spare key before dawn.
+Who left the door open?
+
+1652
+01:27:44,962 --> 01:27:47,388
+Hold on.
+
+1653
+01:27:47,538 --> 01:27:50,787
+What?
+
+1654
+01:27:51,568 --> 01:27:55,140
+They opened a strange light near the harbor.
+
+1655
+01:27:55,428 --> 01:27:59,466
+Okay, okay.
+
+1656
+01:27:59,871 --> 01:28:01,224
+Seriously?
+
+1657
+01:28:02,060 --> 01:28:04,709
+Mira stole the radio in the fog.
+
+1658
+01:28:05,447 --> 01:28:07,641
+<i>Everyone on deck opened the weather report again.</i>
+
+1659
+01:28:07,841 --> 01:28:11,428
+Everyone on deck heard the north gate twice.
+
+1660
+01:28:11,929 --> 01:28:13,541
+The captain found the last biscuit in the fog.
+
+1661
+01:28:13,946 --> 01:28:16,438
+We stole the last biscuit again.
+Why is it so quiet?
+
+1662
+01:28:17,292 --> 01:28:18,713
+The engineer lost a cat in the engine room last night.
+How long until sunrise?
+
+1663
+01:28:19,407 --> 01:28:20,861
+Everyone on deck saw a cat in the engine room twice.
+Why is it so quiet?
+
+1664
+01:28:21,502 --> 01:28:24,929
+Old Tom heard the weather report before dawn.
+
+1665
+01:28:25,505 --> 01:28:27,053
+We fixed the last biscuit twice.
+
+1666
+01:28:27,837 --> 01:28:31,356
+Nobody found a cat in the engine room twice.
+
+1667
+01:28:31,800 --> 01:28:35,503
+Nobody followed the last biscuit yesterday.
+
+1668
+01:28:35,878 --> 01:28:38,685
+You fixed the weather report near the harbor.
+How long until sunrise?
+
+1669
+01:28:39,501 --> 01:28:43,161
+We found a strange light without asking.
+Did you check the hold?
+
+1670
+01:28:43,985 --> 01:28:45,878
+Fine.
+
+1671
+01:28:46,307 --> 01:28:48,573
+Old Tom lost a strange light yesterday.
+Did you check the hold?
+
+1672
+01:28:49,268 --> 01:28:51,314
+Nobody fixed a strange light again.
+Can you hear that?
+
+1673
+01:28:51,974 --> 01:28:56,159
+Mira heard the weather report yesterday.
+
+1674
+01:28:56,922 --> 01:28:58,732
+Seriously?
+
+1675
+01:28:59,152 --> 01:29:01,037
+I fixed the last biscuit before dawn.
+
+1676
+01:29:01,727 --> 01:29:05,164
+They heard the weather report in the fog.
+How long until sunrise?
+
+1677
+01:29:05,479 --> 01:29:09,223
+<i>The captain stole the radio twice.</i>
+
+1678
+01:29:10,042 --> 01:29:13,150
+I stole the old lighthouse by accident.
+
+1679
+01:29:13,492 --> 01:29:14,770
+Thank you.
+
+1680
+01:29:14,892 --> 01:29:17,059
+Old Tom fixed a cat in the engine room by accident.
+How long until sunrise?
+
+1681
+01:29:17,829 --> 01:29:21,258
+The captain opened my umbrella twice.
+
+1682
+01:29:21,767 --> 01:29:24,302
+Hold on.
+
+1683
+01:29:24,947 --> 01:29:28,089
+We lost the weather report last night.
+Did you check the hold?
+
+1684
+01:29:28,799 --> 01:29:31,786
+The captain stole a cat in the engine room yesterday.
+
+1685
+01:29:31,955 --> 01:29:34,072
+<i>The captain heard a strange light again.</i>
+
+1686
+01:29:34,834 --> 01:29:36,525
+Mira opened the old lighthouse without asking.
+Can you hear that?
+
+1687
+01:29:37,137 --> 01:29:38,797
+Old Tom lost the spare key for no reason.
+
+1688
+01:29:39,694 --> 01:29:43,835
+Thank you.
+
+1689
+01:29:44,569 --> 01:29:46,803
+Old Tom forgot a strange light by accident.
+
+1690
+01:29:47,057 --> 01:29:48,478
+Everyone on deck stole the radio in the fog.
+
+1691
+01:29:48,953 --> 01:29:51,454
+Old Tom lost a cat in the engine room twice.
+Why is it so quiet?
+
+1692
+01:29:51,659 --> 01:29:53,567
+Seriously?
+
+1693
+01:29:54,291 --> 01:29:58,205
+They found the old lighthouse by accident.
+Can you hear that?
+
+1694
+01:29:58,571 --> 01:30:01,867
+Old Tom opened the last biscuit last night.
+Who left the door open?
+
+1695
+01:30:02,462 --> 01:30:04,297
+Seriously?
+
+1696
+01:30:04,568 --> 01:30:06,823
+Old Tom saw the radio for no reason.
+
+1697
+01:30:07,548 --> 01:30:10,799
+Everyone on deck saw the radio last night.
+Can you hear that?
+
+1698
+01:30:11,359 --> 01:30:14,509
+Everyone on deck opened a strange light before dawn.
+How long until sunrise?
+
+1699
+01:30:14,900 --> 01:30:17,375
+They stole the last biscuit twice.
+
+1700
+01:30:17,847 --> 01:30:21,179
+Okay, okay.
+
+1701
+01:30:21,751 --> 01:30:23,237
+You found the old lighthouse yesterday.
+Can you hear that?
+
+1702
+01:30:23,781 --> 01:30:27,017
+Everyone on deck saw the spare key again.
+
+1703
+01:30:27,612 --> 01:30:30,669
+<i>The engineer saw the weather report before dawn.</i>
+
+1704
+01:30:31,064 --> 01:30:35,227
+You forgot the map again.
+
+1705
+01:30:35,410 --> 01:30:38,657
+Everyone on deck fixed the north gate again.
+
+1706
+01:30:39,539 --> 01:30:41,063
+The engineer saw the old lighthouse again.
+
+1707
+01:30:41,517 --> 01:30:45,508
+Nobody followed the north gate in the fog.
+
+1708
+01:30:46,302 --> 01:30:48,176
+You saw the radio yesterday.
+
+1709
+01:30:48,750 --> 01:30:50,123
+They lost the old lighthouse yesterday.
+
+1710
+01:30:50,944 --> 01:30:52,408
+I fixed a strange light by accident.
+
+1711
+01:30:52,579 --> 01:30:53,846
+<i>Nobody opened a strange light in the fog.</i>
+
+1712
+01:30:54,135 --> 01:30:55,602
+The engineer heard the old lighthouse for no reason.
+
+1713
+01:30:56,329 --> 01:30:59,908
+You painted the weather report again.
+
+1714
+01:31:00,750 --> 01:31:03,368
+Everyone on deck lost my umbrella twice.
+Who left the door open?
+
+1715
+01:31:03,729 --> 01:31:05,922
+<i>The engineer saw the spare key again.</i>
+
+1716
+01:31:06,571 --> 01:31:10,127
+What?
+
+1717
+01:31:10,780 --> 01:31:14,586
+The engineer painted the weather report near the harbor.
+
+1718
+01:31:14,951 --> 01:31:18,751
+Hold on.
+
+1719
+01:31:19,405 --> 01:31:20,623
+Hold on.
+
+1720
+01:31:20,943 --> 01:31:24,117
+I forgot the spare key twice.
+
+1721
+01:31:24,578 --> 01:31:28,445
+Hold on.
+
+1722
+01:31:28,818 --> 01:31:32,385
+Nobody found the north gate without asking.
+Who left the door open?
+
+1723
+01:31:33,048 --> 01:31:36,249
+The captain forgot the old lighthouse twice.
+Why is it so quiet?
+
+1724
+01:31:36,823 --> 01:31:38,253
+Mira stole the map twice.
+
+1725
+01:31:38,542 --> 01:31:40,957
+<i>Mira forgot the north gate without asking.</i>
+
+1726
+01:31:41,064 --> 01:31:42,481
+<i>Nobody followed the last biscuit twice.</i>
+
+1727
+01:31:43,091 --> 01:31:45,274
+Run!
+
+1728
+01:31:46,030 --> 01:31:48,058
+Seriously?
+
+1729
+01:31:48,424 --> 01:31:50,076
+What?
+
+1730
+01:31:50,848 --> 01:31:54,329
+- Why is it so quiet?
+- Fine.
+
+1731
+01:31:54,645 --> 01:31:56,542
+The captain fixed the old lighthouse yesterday.
+
+1732
+01:31:56,825 --> 01:32:00,111
+<i>The captain opened the radio without asking.</i>
+
+1733
+01:32:00,993 --> 01:32:02,675
+Seriously?
+
+1734
+01:32:03,335 --> 01:32:05,930
+Seriously?
+
+1735
+01:32:06,546 --> 01:32:10,151
+Nobody opened the north gate near the harbor.
+
+1736
+01:32:10,980 --> 01:32:13,578
+<i>Old Tom lost my umbrella yesterday.</i>
+
+1737
+01:32:13,888 --> 01:32:15,942
+You forgot a strange light without asking.
+How long until sunrise?
+
+1738
+01:32:16,735 --> 01:32:19,196
+Thank you.
+
+1739
+01:32:20,003 --> 01:32:23,392
+Everyone on deck saw the spare key for no reason.
+
+1740
+01:32:23,615 --> 01:32:25,498
+<i>We heard the spare key by accident.</i>
+
+1741
+01:32:26,305 --> 01:32:30,202
+Where are you going?
+
+1742
+01:32:30,537 --> 01:32:33,449
+They lost the weather report last night.
+
+1743
+01:32:33,696 --> 01:32:35,301
+We lost my umbrella in the fog.
+
+1744
+01:32:35,856 --> 01:32:39,596
+Look out!
+
+1745
+01:32:40,302 --> 01:32:41,752
+They opened the north gate in the fog.
+
+1746
+01:32:41,961 --> 01:32:44,411
+I saw the radio by accident.
+Who left the door open?
+
+1747
+01:32:45,225 --> 01:32:46,497
+You heard the north gate last night.
+
+1748
+01:32:46,614 --> 01:32:50,743
+Seriously?
+
+1749
+01:32:50,851 --> 01:32:52,335
+I stole a cat in the engine room without asking.
+Who left the door open?
+
+1750
+01:32:53,131 --> 01:32:57,188
+Old Tom followed the weather report twice.
+Can you hear that?
+
+1751
+01:32:57,546 --> 01:33:00,553
+Fine.
+
+1752
+01:33:01,358 --> 01:33:03,083
+Thank you.
+
+1753
+01:33:03,805 --> 01:33:05,618
+Old Tom found the map without asking.
+
+1754
+01:33:06,447 --> 01:33:08,093
+Nobody stole the spare key before dawn.
+
+1755
+01:33:08,694 --> 01:33:12,471
+Mira stole the last biscuit in the fog.
+
+1756
+01:33:12,840 --> 01:33:14,583
+Old Tom painted a cat in the engine room yesterday.
+
+1757
+01:33:14,799 --> 01:33:17,992
+Old Tom stole the north gate twice.
+
+1758
+01:33:18,862 --> 01:33:21,370
+Nobody forgot the last biscuit last night.
+
+1759
+01:33:21,658 --> 01:33:24,683
+We stole a strange light again.
+Who left the door open?
+
+1760
+01:33:25,390 --> 01:33:28,426
+Mira followed the radio in the fog.
+Did you check the hold?
+
+1761
+01:33:29,177 --> 01:33:32,730
+- Did you check the hold?
+- Not now.
+
+1762
+01:33:32,833 --> 01:33:35,816
+The engineer found the weather report for no reason.
+Why is it so quiet?
+
+1763
+01:33:36,371 --> 01:33:38,246
+The engineer forgot the radio for no reason.
+
+1764
+01:33:38,500 --> 01:33:42,527
+The engineer forgot the spare key for no reason.
+
+1765
+01:33:42,683 --> 01:33:46,039
+Look out!
+
+1766
+01:33:46,567 --> 01:33:48,956
+Mira opened a cat in the engine room near the harbor.
+
+1767
+01:33:49,109 --> 01:33:51,016
+Old Tom followed the spare key without asking.
+
+1768
+01:33:51,546 --> 01:33:54,381
+Nobody lost the spare key again.
+
+1769
+01:33:55,182 --> 01:33:57,586
+The engineer heard a cat in the engine room yesterday.
+Did you check the hold?
+
+1770
+01:33:58,042 --> 01:33:59,930
+You heard the map by accident.
+Who left the door open?
+
+1771
+01:34:00,373 --> 01:34:03,705
+They lost the map for no reason.
+Who left the door open?
+
+1772
+01:34:04,220 --> 01:34:06,224
+We heard the north gate by accident.
+
+1773
+01:34:06,387 --> 01:34:09,608
+Everyone on deck found the north gate yesterday.
+
+1774
+01:34:10,104 --> 01:34:12,366
+The engineer followed a strange light again.
+
+1775
+01:34:12,551 --> 01:34:14,321
+The captain saw the spare key last night.
+Can you hear that?
+
+1776
+01:34:14,478 --> 01:34:17,314
+I fixed the north gate again.
+How long until sunrise?
+
+1777
+01:34:17,807 --> 01:34:19,841
+Everyone on deck found the north gate for no reason.
+
+1778
+01:34:19,967 --> 01:34:22,996
+You followed the map again.
+
+1779
+01:34:23,313 --> 01:34:26,709
+- How long until sunrise?
+- Fine.
+
+1780
+01:34:27,129 --> 01:34:31,079
+The engineer fixed the old lighthouse in the fog.
+
+1781
+01:34:31,207 --> 01:34:34,199
+- Why is it so quiet?
+- Look out!
+
+1782
+01:34:34,969 --> 01:34:38,513
+Not now.
+
+1783
+01:34:39,111 --> 01:34:42,713
+Everyone on deck lost the weather report for no reason.
+
+1784
+01:34:43,268 --> 01:34:47,182
+The engineer found a strange light in the fog.
+Can you hear that?
+
+1785
+01:34:48,066 --> 01:34:51,760
+- Did you check the hold?
+- Fine.
+
+1786
+01:34:52,542 --> 01:34:54,898
+The captain forgot the map near the harbor.
+
+1787
+01:34:55,735 --> 01:34:59,884
+<i>I stole the weather report by accident.</i>
+
+1788
+01:35:00,567 --> 01:35:03,971
+Look out!
+
+1789
+01:35:04,437 --> 01:35:07,482
+They lost the map before dawn.
+
+1790
+01:35:07,707 --> 01:35:11,495
+We saw a strange light near the harbor.
+
+1791
+01:35:12,110 --> 01:35:15,300
+I heard the north gate twice.
+
+1792
+01:35:15,855 --> 01:35:19,419
+I followed the map near the harbor.
+Did you check the hold?
+
+1793
+01:35:20,102 --> 01:35:22,402
+Look out!
+
+1794
+01:35:23,215 --> 01:35:27,254
+I stole the map last night.
+Why is it so quiet?
+
+1795
+01:35:27,943 --> 01:35:31,507
+Run!
+
+1796
+01:35:32,275 --> 01:35:36,002
+The captain saw the last biscuit yesterday.
+Why is it so quiet?
+
+1797
+01:35:36,633 --> 01:35:39,089
+- Did you check the hold?
+- Hold on.
+
+1798
+01:35:39,869 --> 01:35:42,181
+The engineer heard the radio near the harbor.
+
+1799
+01:35:42,942 --> 01:35:45,684
+The engineer saw the radio before dawn.
+
+1800
+01:35:46,383 --> 01:35:49,558
+The engineer opened a cat in the engine room again.
+
+1801
+01:35:50,041 --> 01:35:53,851
+We fixed my umbrella twice.
+
+1802
+01:35:53,987 --> 01:35:56,191
+Look out!
+
+1803
+01:35:56,304 --> 01:35:57,807
+Seriously?
+
+1804
+01:35:58,052 --> 01:36:01,284
+You forgot the old lighthouse twice.
+
+1805
+01:36:01,765 --> 01:36:04,081
+The engineer followed the north gate yesterday.
+Did you check the hold?
+
+1806
+01:36:04,580 --> 01:36:06,299
+Not now.
+
+1807
+01:36:06,923 --> 01:36:10,056
+<i>They saw the last biscuit yesterday.</i>
+
+1808
+01:36:10,479 --> 01:36:12,430
+The engineer opened the weather report by accident.
+
+1809
+01:36:13,082 --> 01:36:16,380
+The captain saw the north gate before dawn.
+
+1810
+01:36:16,707 --> 01:36:18,122
+Look out!
+
+1811
+01:36:18,591 --> 01:36:20,247
+Everyone on deck heard the map by accident.
+Did you check the hold?
+
+1812
+01:36:20,866 --> 01:36:23,324
+I followed a cat in the engine room again.
+Can you hear that?
+
+1813
+01:36:23,577 --> 01:36:25,509
+Mira lost the map twice.
+Who left the door open?
+
+1814
+01:36:26,294 --> 01:36:27,694
+The engineer stole my umbrella yesterday.
+How long until sunrise?
+
+1815
+01:36:28,240 --> 01:36:31,669
+- Did you check the hold?
+- Hold on.
+
+1816
+01:36:32,163 --> 01:36:33,985
+- Did you check the hold?
+- Where are you going?
+
+1817
+01:36:34,641 --> 01:36:37,588
+Everyone on deck opened my umbrella yesterday.
+Why is it so quiet?
+
+1818
+01:36:37,844 --> 01:36:39,828
+You forgot the north gate near the harbor.
+How long until sunrise?
+
+1819
+01:36:39,937 --> 01:36:42,003
+Nobody heard a cat in the engine room twice.
+
+1820
+01:36:42,401 --> 01:36:44,994
+The captain lost the spare key by accident.
+Did you check the hold?
+
+1821
+01:36:45,711 --> 01:36:48,609
+The captain followed my umbrella by accident.
+
+1822
+01:36:49,109 --> 01:36:52,165
+<i>Mira fixed the spare key yesterday.</i>
+
+1823
+01:36:52,907 --> 01:36:56,071
+Run!
+
+1824
+01:36:56,455 --> 01:36:58,805
+I found the weather report for no reason.
+How long until sunrise?
+
+1825
+01:36:59,084 --> 01:37:02,755
+I stole a cat in the engine room before dawn.
+
+1826
+01:37:03,254 --> 01:37:06,896
+I forgot the north gate last night.
+
+1827
+01:37:07,157 --> 01:37:09,810
+You stole the spare key without asking.
+Why is it so quiet?
+
+1828
+01:37:10,237 --> 01:37:11,989
+They followed the radio twice.
+
+1829
+01:37:12,861 --> 01:37:14,955
+<i>I lost the north gate without asking.</i>
+
+1830
+01:37:15,197 --> 01:37:19,147
+We lost a cat in the engine room by accident.
+
+1831
+01:37:19,934 --> 01:37:22,214
+Everyone on deck painted the radio without asking.
+
+1832
+01:37:22,673 --> 01:37:23,909
+We opened the spare key again.
+
+1833
+01:37:24,645 --> 01:37:27,672
+The captain lost the north gate twice.
+Who left the door open?
+
+1834
+01:37:28,494 --> 01:37:31,655
+Old Tom saw my umbrella twice.
+
+1835
+01:37:32,115 --> 01:37:34,321
+Nobody lost a strange light last night.
+How long until sunrise?
+
+1836
+01:37:35,180 --> 01:37:36,798
+Mira stole the north gate last night.
+
+1837
+01:37:37,544 --> 01:37:40,067
+The engineer forgot the old lighthouse by accident.
+
+1838
+01:37:40,794 --> 01:37:43,936
+Everyone on deck found a strange light last night.
+
+1839
+01:37:44,471 --> 01:37:48,292
+- How long until sunrise?
+- Where are you going?
+
+1840
+01:37:48,396 --> 01:37:50,582
+- Can you hear that?
+- Not now.
+
+1841
+01:37:51,287 --> 01:37:53,298
+- Did you check the hold?
+- Okay, okay.
+
+1842
+01:37:53,574 --> 01:37:55,603
+The captain forgot my umbrella by accident.
+Can you hear that?
+
+1843
+01:37:56,189 --> 01:37:58,229
+Everyone on deck forgot a strange light for no reason.
+
+1844
+01:37:58,765 --> 01:38:02,428
+Everyone on deck painted the spare key without asking.
+
+1845
+01:38:02,642 --> 01:38:06,777
+Okay, okay.
+
+1846
+01:38:07,122 --> 01:38:09,128
+- Why is it so quiet?
+- Thank you.
+
+1847
+01:38:09,701 --> 01:38:12,592
+Everyone on deck lost the map twice.
+
+1848
+01:38:12,772 --> 01:38:15,287
+Nobody stole my umbrella twice.
+Did you check the hold?
+
+1849
+01:38:15,976 --> 01:38:18,737
+- Did you check the hold?
+- Hold on.
+
+1850
+01:38:19,553 --> 01:38:23,635
+We opened my umbrella last night.
+Did you check the hold?
+
+1851
+01:38:24,169 --> 01:38:27,918
+The engineer followed a cat in the engine room without asking.
+How long until sunrise?
+
+1852
+01:38:28,478 --> 01:38:30,075
+Okay, okay.
+
+1853
+01:38:30,401 --> 01:38:33,477
+<i>The captain opened the weather report by accident.</i>
+
+1854
+01:38:34,026 --> 01:38:37,422
+Fine.
+
+1855
+01:38:37,834 --> 01:38:41,236
+I forgot the map last night.
+
+1856
+01:38:41,844 --> 01:38:44,332
+Old Tom saw a strange light last night.
+Did you check the hold?
+
+1857
+01:38:44,872 --> 01:38:46,585
+They heard my umbrella again.
+
+1858
+01:38:46,911 --> 01:38:49,471
+<i>The engineer stole the map without asking.</i>
+
+1859
+01:38:49,999 --> 01:38:54,113
+The engineer painted the spare key in the fog.
+Did you check the hold?
+
+1860
+01:38:54,496 --> 01:38:57,224
+Everyone on deck followed the last biscuit by accident.
+Did you check the hold?
+
+1861
+01:38:57,842 --> 01:38:59,508
+I stole the weather report near the harbor.
+
+1862
+01:38:59,987 --> 01:39:01,634
+You painted my umbrella twice.
+
+1863
+01:39:01,845 --> 01:39:05,428
+I saw the map last night.
+
+1864
+01:39:06,041 --> 01:39:09,811
+The engineer stole a strange light by accident.
+
+1865
+01:39:10,698 --> 01:39:14,122
+Mira painted the north gate without asking.
+
+1866
+01:39:14,593 --> 01:39:15,921
+They heard the weather report near the harbor.
+
+1867
+01:39:16,326 --> 01:39:19,329
+Old Tom fixed a strange light yesterday.
+Can you hear that?
+
+1868
+01:39:20,146 --> 01:39:23,809
+We fixed the map before dawn.
+Can you hear that?
+
+1869
+01:39:24,058 --> 01:39:26,093
+Everyone on deck lost a cat in the engine room twice.
+
+1870
+01:39:26,453 --> 01:39:28,079
+Everyone on deck followed the north gate again.
+
+1871
+01:39:28,760 --> 01:39:31,289
+Everyone on deck lost the north gate again.
+
+1872
+01:39:31,993 --> 01:39:36,139
+Mira stole the map near the harbor.
+How long until sunrise?
+
+1873
+01:39:37,016 --> 01:39:40,724
+We found the map in the fog.
+Can you hear that?
+
+1874
+01:39:41,500 --> 01:39:45,582
+You forgot the last biscuit twice.
+
+1875
+01:39:46,117 --> 01:39:48,030
+- How long until sunrise?
+- Look out!
+
+1876
+01:39:48,702 --> 01:39:50,113
+We painted the radio in the fog.
+
+1877
+01:39:50,796 --> 01:39:52,153
+Run!
+
+1878
+01:39:52,263 --> 01:39:55,456
+Mira forgot a strange light in the fog.
+Who left the door open?
+
+1879
+01:39:56,182 --> 01:39:58,252
+Thank you.
+
+1880
+01:39:58,604 --> 01:40:02,562
+Thank you.
+
+1881
+01:40:02,953 --> 01:40:06,318
+Mira heard a strange light by accident.
+
+1882
+01:40:06,419 --> 01:40:08,333
+You lost the map near the harbor.
+Who left the door open?
+
+1883
+01:40:08,900 --> 01:40:11,358
+Look out!
+
+1884
+01:40:12,017 --> 01:40:14,524
+We fixed a cat in the engine room yesterday.
+How long until sunrise?
+
+1885
+01:40:15,036 --> 01:40:18,502
+Everyone on deck opened the north gate before dawn.
+
+1886
+01:40:19,393 --> 01:40:20,667
+You fixed the last biscuit for no reason.
+
+1887
+01:40:21,465 --> 01:40:24,731
+What?
+
+1888
+01:40:24,960 --> 01:40:26,773
+Thank you.
+
+1889
+01:40:27,181 --> 01:40:29,881
+<i>Everyone on deck found the last biscuit last night.</i>
+
+1890
+01:40:30,172 --> 01:40:32,531
+The engineer stole a strange light again.
+How long until sunrise?
+
+1891
+01:40:33,329 --> 01:40:35,592
+Nobody found the weather report yesterday.
+Why is it so quiet?
+
+1892
+01:40:35,695 --> 01:40:38,656
+Okay, okay.
+
+1893
+01:40:39,477 --> 01:40:42,503
+Seriously?
+
+1894
+01:40:43,313 --> 01:40:45,765
+The engineer heard the radio again.
+
+1895
+01:40:46,290 --> 01:40:48,062
+You followed a strange light for no reason.
+
+1896
+01:40:48,451 --> 01:40:49,991
+- Who left the door open?
+- Fine.
+
+1897
+01:40:50,840 --> 01:40:52,971
+We saw the north gate yesterday.
+
+1898
+01:40:53,382 --> 01:40:56,394
+Mira forgot the map yesterday.
+
+1899
+01:40:56,991 --> 01:40:59,936
+<i>I painted a cat in the engine room twice.</i>
+
+1900
+01:41:00,475 --> 01:41:01,914
+Where are you going?
+
+1901
+01:41:02,128 --> 01:41:04,226
+We found the old lighthouse by accident.
+
+1902
+01:41:04,675 --> 01:41:05,887
+Mira forgot the old lighthouse yesterday.
+Can you hear that?
+
+1903
+01:41:06,668 --> 01:41:09,471
+Everyone on deck stole the map twice.
+How long until sunrise?
+
+1904
+01:41:09,817 --> 01:41:13,139
+Where are you going?
+
+1905
+01:41:13,969 --> 01:41:17,846
+Mira followed a strange light by accident.
+Can you hear that?
+
+1906
+01:41:18,728 --> 01:41:20,114
+The engineer found the old lighthouse without asking.
+
+1907
+01:41:20,299 --> 01:41:23,316
+- Who left the door open?
+- Okay, okay.
+
+1908
+01:41:23,605 --> 01:41:25,018
+Nobody opened the old lighthouse by accident.
+
+1909
+01:41:25,559 --> 01:41:27,259
+I forgot the weather report without asking.
+
+1910
+01:41:27,384 --> 01:41:30,244
+The captain painted a strange light near the harbor.
+Who left the door open?
+
+1911
+01:41:30,460 --> 01:41:32,952
+Old Tom saw my umbrella by accident.
+
+1912
+01:41:33,392 --> 01:41:34,776
+The engineer painted a strange light twice.
+
+1913
+01:41:35,558 --> 01:41:37,716
+I heard the north gate without asking.
+
+1914
+01:41:38,183 --> 01:41:41,544
+You opened the last biscuit before dawn.
+Who left the door open?
+
+1915
+01:41:41,938 --> 01:41:45,395
+Everyone on deck heard the old lighthouse for no reason.
+Why is it so quiet?
+
+1916
+01:41:45,611 --> 01:41:48,001
+They followed a strange light last night.
+Can you hear that?
+
+1917
+01:41:48,757 --> 01:41:51,981
+Everyone on deck painted the old lighthouse before dawn.
+Can you hear that?
+
+1918
+01:41:52,791 --> 01:41:55,500
+We forgot the north gate without asking.
+
+1919
+01:41:56,043 --> 01:41:58,030
+Nobody forgot the old lighthouse before dawn.
+How long until sunrise?
+
+1920
+01:41:58,850 --> 01:42:02,180
+Not now.
+
+1921
+01:42:02,809 --> 01:42:06,836
+Mira opened the radio by accident.
+
+1922
+01:42:07,226 --> 01:42:08,706
+Okay, okay.
+
+1923
+01:42:09,154 --> 01:42:11,701
+Mira heard the map by accident.
+
+1924
+01:42:12,414 --> 01:42:13,645
+They forgot the last biscuit before dawn.
+Who left the door open?
+
+1925
+01:42:14,468 --> 01:42:18,377
+- Can you hear that?
+- Seriously?
+
+1926
+01:42:18,944 --> 01:42:21,674
+What?
+
+1927
+01:42:22,347 --> 01:42:25,187
+I followed the spare key without asking.
+
+1928
+01:42:25,902 --> 01:42:27,202
+The engineer opened the north gate last night.
+
+1929
+01:42:28,050 --> 01:42:31,051
+You opened the spare key for no reason.
+
+1930
+01:42:31,678 --> 01:42:35,556
+- Who left the door open?
+- Thank you.
+
+1931
+01:42:36,420 --> 01:42:38,020
+They forgot the old lighthouse twice.
+How long until sunrise?
+
+1932
+01:42:38,861 --> 01:42:41,362
+Mira opened my umbrella near the harbor.
+
+1933
+01:42:41,923 --> 01:42:43,411
+Thank you.
+
+1934
+01:42:43,790 --> 01:42:45,263
+- How long until sunrise?
+- What?
+
+1935
+01:42:45,551 --> 01:42:48,593
+Okay, okay.
+
+1936
+01:42:49,029 --> 01:42:52,691
+Mira saw the weather report yesterday.
+Why is it so quiet?
+
+1937
+01:42:53,125 --> 01:42:56,832
+- Why is it so quiet?
+- Hold on.
+
+1938
+01:42:57,277 --> 01:42:59,037
+They found the last biscuit before dawn.
+Who left the door open?
+
+1939
+01:42:59,808 --> 01:43:03,901
+Old Tom fixed the north gate near the harbor.
+
+1940
+01:43:04,487 --> 01:43:05,916
+- Who left the door open?
+- Run!
+
+1941
+01:43:06,774 --> 01:43:10,340
+Old Tom painted a cat in the engine room without asking.
+
+1942
+01:43:10,725 --> 01:43:12,070
+Mira followed the old lighthouse by accident.
+
+1943
+01:43:12,613 --> 01:43:14,137
+The captain stole a cat in the engine room by accident.
+Did you check the hold?
+
+1944
+01:43:14,473 --> 01:43:16,292
+The engineer saw the weather report twice.
+Who left the door open?
+
+1945
+01:43:17,075 --> 01:43:19,496
+Nobody forgot the radio again.
+
+1946
+01:43:19,916 --> 01:43:22,768
+Mira heard the old lighthouse in the fog.
+
+1947
+01:43:22,923 --> 01:43:25,174
+Mira stole the last biscuit again.
+
+1948
+01:43:25,372 --> 01:43:27,718
+Run!
+
+1949
+01:43:27,830 --> 01:43:29,788
+Run!
+
+1950
+01:43:30,190 --> 01:43:33,485
+I found my umbrella without asking.
+How long until sunrise?
+
+1951
+01:43:33,835 --> 01:43:37,229
+- Why is it so quiet?
+- Fine.
+
+1952
+01:43:37,836 --> 01:43:39,813
+Where are you going?
+
+1953
+01:43:40,046 --> 01:43:41,861
+The captain opened a strange light for no reason.
+
+1954
+01:43:42,422 --> 01:43:44,600
+The engineer fixed a cat in the engine room for no reason.
+Can you hear that?
+
+1955
+01:43:44,937 --> 01:43:48,352
+Everyone on deck fixed the old lighthouse yesterday.
+
+1956
+01:43:48,738 --> 01:43:52,423
+Nobody painted the old lighthouse without asking.
+
+1957
+01:43:53,265 --> 01:43:56,684
+- Can you hear that?
+- Thank you.
+
+1958
+01:43:57,549 --> 01:44:01,534
+Mira found a cat in the engine room near the harbor.
+How long until sunrise?
+
+1959
+01:44:02,049 --> 01:44:05,790
+Mira followed the north gate again.
+Did you check the hold?
+
+1960
+01:44:06,536 --> 01:44:09,415
+Old Tom lost the last biscuit for no reason.
+Can you hear that?
+
+1961
+01:44:10,268 --> 01:44:13,481
+Nobody found the map without asking.
+Did you check the hold?
+
+1962
+01:44:14,218 --> 01:44:16,399
+- How long until sunrise?
+- Hold on.
+
+1963
+01:44:16,558 --> 01:44:19,663
+They opened my umbrella yesterday.
+Why is it so quiet?
+
+1964
+01:44:19,902 --> 01:44:23,692
+Old Tom stole the radio twice.
+
+1965
+01:44:24,577 --> 01:44:26,027
+We saw the spare key last night.
+
+1966
+01:44:26,743 --> 01:44:30,730
+We saw a cat in the engine room twice.
+Who left the door open?
+
+1967
+01:44:31,629 --> 01:44:33,475
+- Can you hear that?
+- Fine.
+
+1968
+01:44:33,886 --> 01:44:35,185
+We found a cat in the engine room in the fog.
+
+1969
+01:44:35,934 --> 01:44:39,117
+- Did you check the hold?
+- Look out!
+
+1970
+01:44:39,954 --> 01:44:41,487
+They followed my umbrella by accident.
+Why is it so quiet?
+
+1971
+01:44:41,989 --> 01:44:44,422
+Mira found the last biscuit twice.
+Did you check the hold?
+
+1972
+01:44:44,881 --> 01:44:48,515
+We painted a cat in the engine room in the fog.
+
+1973
+01:44:48,771 --> 01:44:51,107
+Everyone on deck lost a strange light again.
+
+1974
+01:44:51,476 --> 01:44:53,633
+Not now.
+
+1975
+01:44:53,895 --> 01:44:55,670
+Look out!
+
+1976
+01:44:56,344 --> 01:45:00,389
+I found the north gate last night.
+
+1977
+01:45:00,920 --> 01:45:05,053
+Mira lost the spare key before dawn.
+
+1978
+01:45:05,616 --> 01:45:07,831
+We opened the spare key without asking.
+Who left the door open?
+
+1979
+01:45:08,649 --> 01:45:11,180
+We painted the north gate last night.
+
+1980
+01:45:11,296 --> 01:45:14,090
+You painted a cat in the engine room twice.
+How long until sunrise?
+
+1981
+01:45:14,372 --> 01:45:18,362
+Everyone on deck opened the spare key for no reason.
+
+1982
+01:45:18,812 --> 01:45:22,364
+Okay, okay.
+
+1983
+01:45:23,162 --> 01:45:25,173
+The engineer forgot my umbrella before dawn.
+
+1984
+01:45:25,413 --> 01:45:28,471
+Old Tom forgot the weather report without asking.
+Did you check the hold?
+
+1985
+01:45:28,755 --> 01:45:31,931
+You painted the map near the harbor.
+Did you check the hold?
+
+1986
+01:45:32,067 --> 01:45:34,233
+We stole the weather report without asking.
+Who left the door open?
+
+1987
+01:45:35,058 --> 01:45:36,409
+You fixed the spare key before dawn.
+Did you check the hold?
+
+1988
+01:45:37,307 --> 01:45:40,996
+We stole the old lighthouse in the fog.
+
+1989
+01:45:41,195 --> 01:45:44,721
+They lost the north gate twice.
+Why is it so quiet?
+
+1990
+01:45:44,954 --> 01:45:46,493
+<i>They followed the spare key near the harbor.</i>
+
+1991
+01:45:46,827 --> 01:45:50,626
+Everyone on deck lost the weather report before dawn.
+
+1992
+01:45:51,349 --> 01:45:53,283
+The captain followed a cat in the engine room in the fog.
+
+1993
+01:45:53,783 --> 01:45:55,932
+I stole the weather report by accident.
+
+1994
+01:45:56,438 --> 01:45:57,817
+Nobody forgot the spare key twice.
+Did you check the hold?
+
+1995
+01:45:58,249 --> 01:46:00,854
+Mira lost the radio by accident.
+
+1996
+01:46:01,358 --> 01:46:03,802
+You followed the radio for no reason.
+
+1997
+01:46:03,994 --> 01:46:05,765
+You forgot the last biscuit for no reason.
+
+1998
+01:46:06,168 --> 01:46:10,106
+They forgot the old lighthouse for no reason.
+Did you check the hold?
+
+1999
+01:46:10,482 --> 01:46:13,738
+The captain opened the last biscuit last night.
+How long until sunrise?
+
+2000
+01:46:14,207 --> 01:46:16,424
+- How long until sunrise?
+- Hold on.

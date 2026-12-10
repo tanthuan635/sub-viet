@@ -6,3 +6,6 @@ dist
 !.vscode/extensions.json
 .DS_Store
 coverage
+
+# Cấu hình Claude Code cá nhân
+.claude/settings.local.json

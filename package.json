@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "typecheck": "vue-tsc -b",
     "test": "vitest",
-    "test:run": "vitest run"
+    "test:run": "vitest run",
+    "gen:fixture": "node scripts/gen-long-srt.mjs"
   },
   "dependencies": {
     "@tanstack/vue-virtual": "^3.13.60",
